@@ -1,0 +1,51 @@
+{
+  "source": "0a819d703a35b966abb32b861cf6e00f64df92253ceba0017d403cbc9e8982b9",
+  "audit": "d335a938c1448d50c0713024e271e0ae1ed4cdb6e536c5ae170d135f7d56dceb",
+  "renderer": "01cb7ed637a5902bc93b32a80c8a642d96d5001ecd84a4a69b60df60623c1a7b",
+  "geometry": "c60d773e8ace6b095a3e5a8049d155a42d37945c45b4e92953c36790681078ed",
+  "phase_yx": [
+    0.73486328125,
+    0.736328125
+  ],
+  "tiles": {
+    "calibration": {
+      "tiles": 4,
+      "voxels": 1835008,
+      "before": 1271152,
+      "after": 0,
+      "exact_after": 4
+    },
+    "remaining": {
+      "tiles": 60,
+      "voxels": 27525120,
+      "before": 19917058,
+      "after": 0,
+      "exact_after": 60
+    }
+  },
+  "exact_scores_vs_previous_archive": true,
+  "original": {
+    "t2": true,
+    "prediction_seal": "b0108409da2d0b05160deb4efae810187aa62ff80de48c094aed0ae55f447243",
+    "arrays_equal": false,
+    "voxel_count": 29360128,
+    "changed": 21188210,
+    "peak": 184,
+    "gray_mae": 1.9668745313371931,
+    "score_mae": 0.019605555509926376,
+    "flips": 34587,
+    "control_code": "000b948ca8c194455db2b0b043aa7db3cb3d4d6d9171924120b7542c431cec7f"
+  },
+  "centered": {
+    "t2": true,
+    "prediction_seal": "0db024c007aa8ebf80c203c6bafdc82a46009dd7f654126ef0cda8780ef93f62",
+    "arrays_equal": true,
+    "voxel_count": 29360128,
+    "changed": 0,
+    "peak": 0,
+    "gray_mae": 0.0,
+    "score_mae": 0.0,
+    "flips": 0,
+    "control_code": "000b948ca8c194455db2b0b043aa7db3cb3d4d6d9171924120b7542c431cec7f"
+  }
+}

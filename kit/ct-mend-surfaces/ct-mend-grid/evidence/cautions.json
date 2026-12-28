@@ -1,0 +1,374 @@
+{
+  "814": {
+    "6": {
+      "nodes": 37,
+      "compression": 0.03019931971363915,
+      "converged": true,
+      "peak": 13.13592993470905,
+      "warn": true
+    },
+    "7": {
+      "nodes": 35,
+      "compression": -0.0065475005547746545,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "8": {
+      "nodes": 64,
+      "compression": 0.004965149612584652,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "9": {
+      "nodes": 43,
+      "compression": 0.0042026004913646164,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "10": {
+      "nodes": 30,
+      "compression": 0.02225458223184451,
+      "converged": true,
+      "peak": 8.817324808439176,
+      "warn": false
+    },
+    "11": {
+      "nodes": 102,
+      "compression": -0.07409964358703969,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "12": {
+      "nodes": 87,
+      "compression": 0.03319251324576089,
+      "converged": true,
+      "peak": 29.250265527106063,
+      "warn": true
+    },
+    "14": {
+      "nodes": 48,
+      "compression": -0.0031270412100258826,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "16": {
+      "nodes": 269,
+      "compression": -0.04366969706126944,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "17": {
+      "nodes": 28,
+      "compression": 0.034400588734848525,
+      "converged": true,
+      "peak": 11.597718244812064,
+      "warn": true
+    },
+    "18": {
+      "nodes": 55,
+      "compression": 0.014236541896570254,
+      "converged": true,
+      "peak": 8.223789168714623,
+      "warn": false
+    },
+    "20": {
+      "nodes": 44,
+      "compression": -0.010538060996250764,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "24": {
+      "nodes": 88,
+      "compression": -0.00372984328328535,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "25": {
+      "nodes": 41,
+      "compression": -0.031700652128432205,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "26": {
+      "nodes": 82,
+      "compression": -0.02228691027817542,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "27": {
+      "nodes": 93,
+      "compression": 0.010710666758564413,
+      "converged": true,
+      "peak": 6.842979740975637,
+      "warn": false
+    },
+    "28": {
+      "nodes": 71,
+      "compression": 0.014274284654798353,
+      "converged": true,
+      "peak": 6.408102904438509,
+      "warn": false
+    },
+    "29": {
+      "nodes": 39,
+      "compression": 0.0034878620525806148,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "30": {
+      "nodes": 41,
+      "compression": 0.0028896976305781696,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "31": {
+      "nodes": 99,
+      "compression": -0.0445265674509393,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "32": {
+      "nodes": 38,
+      "compression": 0.007539800882131242,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "33": {
+      "nodes": 43,
+      "compression": -0.007575789597311144,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "34": {
+      "nodes": 43,
+      "compression": 0.0077087472653199485,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    }
+  },
+  "1447": {
+    "1": {
+      "nodes": 10,
+      "compression": -0.049589183624808464,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "2": {
+      "nodes": 25,
+      "compression": -0.036411033042268115,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "3": {
+      "nodes": 73,
+      "compression": -0.01975323789203498,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "4": {
+      "nodes": 23,
+      "compression": 0.01863005523156641,
+      "converged": true,
+      "peak": 5.97144605746811,
+      "warn": false
+    },
+    "5": {
+      "nodes": 137,
+      "compression": 0.03568575954159198,
+      "converged": true,
+      "peak": 31.99091303212379,
+      "warn": true
+    },
+    "6": {
+      "nodes": 4,
+      "compression": -0.08249919619933671,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "7": {
+      "nodes": 20,
+      "compression": 0.012028884438410603,
+      "converged": true,
+      "peak": 6.513924756069842,
+      "warn": false
+    },
+    "8": {
+      "nodes": 5,
+      "compression": 0.04574420602027529,
+      "converged": true,
+      "peak": 1.6962324799099493,
+      "warn": false
+    }
+  },
+  "500": {
+    "1": {
+      "nodes": 169,
+      "compression": 0.009631444761612484,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "2": {
+      "nodes": 137,
+      "compression": 0.004757053630958796,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "3": {
+      "nodes": 105,
+      "compression": 0.0011116521255375433,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "4": {
+      "nodes": 73,
+      "compression": -0.0010902828864212122,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "5": {
+      "nodes": 121,
+      "compression": 0.009049652043753242,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "7": {
+      "nodes": 49,
+      "compression": 0.00023952531728477222,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "8": {
+      "nodes": 21,
+      "compression": 0.003155259163286628,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "9": {
+      "nodes": 25,
+      "compression": 0.00092807567537595,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "10": {
+      "nodes": 23,
+      "compression": 0.01712497023990517,
+      "converged": true,
+      "peak": 3.2367483258559115,
+      "warn": false
+    },
+    "11": {
+      "nodes": 20,
+      "compression": 0.00028880835099132085,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "12": {
+      "nodes": 10,
+      "compression": -0.0003285182711907919,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "14": {
+      "nodes": 4,
+      "compression": 0.0009453210607910933,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    }
+  },
+  "139": {
+    "1": {
+      "nodes": 89,
+      "compression": 0.0012064993128563795,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "2": {
+      "nodes": 73,
+      "compression": 0.006615757745297157,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "3": {
+      "nodes": 49,
+      "compression": 0.003162296034644685,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "4": {
+      "nodes": 73,
+      "compression": 0.0036688315152209605,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "5": {
+      "nodes": 49,
+      "compression": 0.0006853574025126319,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "6": {
+      "nodes": 89,
+      "compression": 0.0015064543158209154,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "7": {
+      "nodes": 49,
+      "compression": 0.008505778495263572,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "8": {
+      "nodes": 89,
+      "compression": 0.003483495930571734,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    },
+    "9": {
+      "nodes": 73,
+      "compression": 0.0024784349783780746,
+      "converged": null,
+      "peak": null,
+      "warn": false
+    }
+  }
+}

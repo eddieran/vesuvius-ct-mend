@@ -1,0 +1,3506 @@
+{
+  "revision": 1,
+  "control": {
+    "t2": false,
+    "prediction_seal": "2ed9b3bc2fcf72a700a165f62fb3fbc529567c0ed1eaedb126b03b8a002cb60d",
+    "arrays_equal": true,
+    "voxel_count": 29360128,
+    "changed": 0,
+    "peak": 0,
+    "gray_mae": 0.0,
+    "score_mae": 0.0,
+    "flips": 0,
+    "control_code": "000b948ca8c194455db2b0b043aa7db3cb3d4d6d9171924120b7542c431cec7f"
+  },
+  "sites": [
+    {
+      "index": 0,
+      "y": 130,
+      "x": 111,
+      "shape": "disc5",
+      "nodes": 89,
+      "allow": {
+        "vc": true,
+        "prior": true,
+        "mend": true,
+        "gapfill": true
+      },
+      "ct": {
+        "v2": {
+          "nodes": 89,
+          "support": 0.7353829741477966,
+          "min_step": 19.71802989761558,
+          "max_step": 20.345573999366515,
+          "max_move": 3.500983255775968,
+          "max_update": 0.5074369521996552,
+          "min_cos": 0.9912746137770578,
+          "min_area": 394.7009740766852,
+          "reject": [],
+          "curvature_p95": 2.6043144724886944,
+          "ct_boost": 0.0,
+          "change_from_v1": 0.33174129287160314
+        },
+        "risk": {
+          "rim_peak": 2.3197104633139047,
+          "rim_mean": 0.6413027504943531,
+          "reach": 5.385164807134504,
+          "bend_sd": 1.1509547348975844,
+          "score": 0.3099040466487647,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "samples": 1440000,
+      "missing": [],
+      "gapfill_note": "ok",
+      "geometry": {
+        "mend": {
+          "n": 89,
+          "sse": 130.3958265185356,
+          "rmse": 1.210422094261205,
+          "peak": 2.6775629724671464,
+          "outliers": 0,
+          "surface_sse": 127.89608986472572,
+          "surface_rmse": 1.198763828942627,
+          "forward_peak": 2.6558743584116495,
+          "backward_peak": 2.676039841775639
+        },
+        "vc": {
+          "n": 89,
+          "sse": 813.8089557290077,
+          "rmse": 3.02389167314038,
+          "peak": 8.090196208560842,
+          "outliers": 17,
+          "surface_sse": 804.1316460729129,
+          "surface_rmse": 3.005858784861177,
+          "forward_peak": 8.006492736236721,
+          "backward_peak": 8.056562048587748
+        },
+        "gapfill": {
+          "n": 89,
+          "sse": 350.841950237751,
+          "rmse": 1.9854582304077393,
+          "peak": 4.931447659484795,
+          "outliers": 4,
+          "surface_sse": 339.2662451156316,
+          "surface_rmse": 1.9524293283491998,
+          "forward_peak": 4.801493909819405,
+          "backward_peak": 4.769355236097132
+        },
+        "prior": {
+          "n": 89,
+          "sse": 172.74974489212036,
+          "rmse": 1.3932007642742614,
+          "peak": 3.339954619770364,
+          "outliers": 0,
+          "surface_sse": 170.0068616739224,
+          "surface_rmse": 1.3820960375496212,
+          "forward_peak": 3.3097343681694493,
+          "backward_peak": 3.338899830688223
+        }
+      },
+      "ink": {
+        "pixels": 35600,
+        "supervised": 10197,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 646,
+              "mae": 0.016059588528750987
+            },
+            "vs_archive": {
+              "flips": 646,
+              "mae": 0.016059588528750987
+            },
+            "supervision": {
+              "tp": 7577,
+              "fp": 700,
+              "fn": 703,
+              "tn": 1217,
+              "precision": 0.9154282952760662,
+              "recall": 0.9150966183574879,
+              "f05": 0.9153619406591282
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 1331,
+              "mae": 0.026418415486310305
+            },
+            "vs_archive": {
+              "flips": 1331,
+              "mae": 0.026418415486310305
+            },
+            "supervision": {
+              "tp": 7709,
+              "fp": 457,
+              "fn": 571,
+              "tn": 1460,
+              "precision": 0.9440362478569679,
+              "recall": 0.9310386473429951,
+              "f05": 0.9414077764751856
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 660,
+              "mae": 0.019270829557953926
+            },
+            "vs_archive": {
+              "flips": 660,
+              "mae": 0.019270829557953926
+            },
+            "supervision": {
+              "tp": 7355,
+              "fp": 939,
+              "fn": 925,
+              "tn": 978,
+              "precision": 0.8867856281649386,
+              "recall": 0.8882850241545893,
+              "f05": 0.8870851022771131
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 500,
+              "mae": 0.0180463683174065
+            },
+            "vs_archive": {
+              "flips": 500,
+              "mae": 0.0180463683174065
+            },
+            "supervision": {
+              "tp": 7432,
+              "fp": 751,
+              "fn": 848,
+              "tn": 1166,
+              "precision": 0.908224367591348,
+              "recall": 0.8975845410628019,
+              "f05": 0.9060762703598947
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 686,
+              "tn": 1070,
+              "precision": 0.8996564388105674,
+              "recall": 0.9171497584541063,
+              "f05": 0.9031015127009799
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 686,
+              "tn": 1070,
+              "precision": 0.8996564388105674,
+              "recall": 0.9171497584541063,
+              "f05": 0.9031015127009799
+            }
+          }
+        }
+      }
+    },
+    {
+      "index": 1,
+      "y": 130,
+      "x": 128,
+      "shape": "gap3",
+      "nodes": 73,
+      "allow": {
+        "vc": true,
+        "prior": true,
+        "mend": true,
+        "gapfill": true
+      },
+      "ct": {
+        "v2": {
+          "nodes": 73,
+          "support": 0.796931266784668,
+          "min_step": 19.682122236926013,
+          "max_step": 20.328623091939413,
+          "max_move": 4.0553794780737755,
+          "max_update": 0.6087112752330301,
+          "min_cos": 0.983725571163671,
+          "min_area": 391.25478042221295,
+          "reject": [],
+          "curvature_p95": 3.6664989451762064,
+          "ct_boost": 0.0,
+          "change_from_v1": 0.49032601753686755
+        },
+        "risk": {
+          "rim_peak": 2.587545681055612,
+          "rim_mean": 0.5763599008750132,
+          "reach": 4.0,
+          "bend_sd": 1.4544859113448783,
+          "score": 0.29089718226897565,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "samples": 1300000,
+      "missing": [],
+      "gapfill_note": "ok",
+      "geometry": {
+        "mend": {
+          "n": 73,
+          "sse": 49.93957209587097,
+          "rmse": 0.8271056325166081,
+          "peak": 1.8908269001999967,
+          "outliers": 0,
+          "surface_sse": 45.16855349059074,
+          "surface_rmse": 0.7866049250356141,
+          "forward_peak": 1.8757685339357746,
+          "backward_peak": 1.8852821831270972
+        },
+        "vc": {
+          "n": 73,
+          "sse": 519.753874361515,
+          "rmse": 2.6683170889427745,
+          "peak": 6.879036191095364,
+          "outliers": 11,
+          "surface_sse": 506.2738327571176,
+          "surface_rmse": 2.633487798144167,
+          "forward_peak": 6.853559824174725,
+          "backward_peak": 6.820370547287689
+        },
+        "gapfill": {
+          "n": 73,
+          "sse": 286.0855807065964,
+          "rmse": 1.97964152250467,
+          "peak": 4.573336293801822,
+          "outliers": 2,
+          "surface_sse": 273.7609639307702,
+          "surface_rmse": 1.9365304518216253,
+          "forward_peak": 4.560483024669481,
+          "backward_peak": 4.3908517124634585
+        },
+        "prior": {
+          "n": 73,
+          "sse": 166.93544840812683,
+          "rmse": 1.5122126055865583,
+          "peak": 3.342638419230397,
+          "outliers": 0,
+          "surface_sse": 162.16313700913238,
+          "surface_rmse": 1.4904404837971692,
+          "forward_peak": 3.3284172427229657,
+          "backward_peak": 3.331893161134886
+        }
+      },
+      "ink": {
+        "pixels": 29200,
+        "supervised": 20825,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.005586652770536403
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.005586652770536403
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 24,
+              "tn": 20801,
+              "precision": null,
+              "recall": 0.0,
+              "f05": 0.0
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.013292036343314877
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.013292036343314877
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 24,
+              "tn": 20801,
+              "precision": null,
+              "recall": 0.0,
+              "f05": 0.0
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.008663104464848564
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.008663104464848564
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 24,
+              "tn": 20801,
+              "precision": null,
+              "recall": 0.0,
+              "f05": 0.0
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.007072470897987281
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.007072470897987281
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 24,
+              "tn": 20801,
+              "precision": null,
+              "recall": 0.0,
+              "f05": 0.0
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 24,
+              "tn": 20801,
+              "precision": null,
+              "recall": 0.0,
+              "f05": 0.0
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 24,
+              "tn": 20801,
+              "precision": null,
+              "recall": 0.0,
+              "f05": 0.0
+            }
+          }
+        }
+      }
+    },
+    {
+      "index": 2,
+      "y": 130,
+      "x": 145,
+      "shape": "square3",
+      "nodes": 49,
+      "allow": {
+        "vc": true,
+        "prior": true,
+        "mend": true,
+        "gapfill": true
+      },
+      "ct": {
+        "v2": {
+          "nodes": 49,
+          "support": 0.8072177171707153,
+          "min_step": 19.51366019854279,
+          "max_step": 20.434364395781667,
+          "max_move": 4.132708253424953,
+          "max_update": 0.5891979152278077,
+          "min_cos": 0.9902762229810129,
+          "min_area": 390.1564336909471,
+          "reject": [],
+          "curvature_p95": 2.918829859704577,
+          "ct_boost": 0.0,
+          "change_from_v1": 0.14121862925918938
+        },
+        "risk": {
+          "rim_peak": 3.281071751235188,
+          "rim_mean": 1.2047428009740175,
+          "reach": 4.0,
+          "bend_sd": 0.9417008505115704,
+          "score": 0.32810717512351883,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "samples": 640000,
+      "missing": [],
+      "gapfill_note": "ok",
+      "geometry": {
+        "mend": {
+          "n": 49,
+          "sse": 105.07571369409561,
+          "rmse": 1.4643777928825832,
+          "peak": 2.794582396975815,
+          "outliers": 0,
+          "surface_sse": 103.66860053450327,
+          "surface_rmse": 1.4545396952967438,
+          "forward_peak": 2.7922669212011555,
+          "backward_peak": 2.773897813403455
+        },
+        "vc": {
+          "n": 49,
+          "sse": 456.25198394060135,
+          "rmse": 3.0514365433971617,
+          "peak": 7.030360508922835,
+          "outliers": 11,
+          "surface_sse": 450.5773555870695,
+          "surface_rmse": 3.032401067878523,
+          "forward_peak": 6.997012352427475,
+          "backward_peak": 7.020535159283401
+        },
+        "gapfill": {
+          "n": 49,
+          "sse": 345.182634472847,
+          "rmse": 2.654155903610477,
+          "peak": 5.874591945112746,
+          "outliers": 6,
+          "surface_sse": 336.030018248767,
+          "surface_rmse": 2.6187316537714653,
+          "forward_peak": 5.849051745418521,
+          "backward_peak": 5.608842669691441
+        },
+        "prior": {
+          "n": 49,
+          "sse": 79.70612025260925,
+          "rmse": 1.275404059645167,
+          "peak": 3.23094002216365,
+          "outliers": 0,
+          "surface_sse": 78.52826057310851,
+          "surface_rmse": 1.2659453237468434,
+          "forward_peak": 3.2141960441066537,
+          "backward_peak": 3.2309296225014625
+        }
+      },
+      "ink": {
+        "pixels": 19600,
+        "supervised": 0,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 154,
+              "mae": 0.01322086726752471
+            },
+            "vs_archive": {
+              "flips": 154,
+              "mae": 0.01322086726752471
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 1054,
+              "mae": 0.037051703264670714
+            },
+            "vs_archive": {
+              "flips": 1054,
+              "mae": 0.037051703264670714
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 268,
+              "mae": 0.01758359377405473
+            },
+            "vs_archive": {
+              "flips": 268,
+              "mae": 0.01758359377405473
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 50,
+              "mae": 0.006177698438416939
+            },
+            "vs_archive": {
+              "flips": 50,
+              "mae": 0.006177698438416939
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "index": 3,
+      "y": 147,
+      "x": 111,
+      "shape": "gap3",
+      "nodes": 73,
+      "allow": {
+        "vc": true,
+        "prior": true,
+        "mend": true,
+        "gapfill": true
+      },
+      "ct": {
+        "v2": {
+          "nodes": 73,
+          "support": 0.817768931388855,
+          "min_step": 19.732698323350508,
+          "max_step": 20.31418258540498,
+          "max_move": 2.9405352290855764,
+          "max_update": 0.4977060977169378,
+          "min_cos": 0.9920578707573015,
+          "min_area": 395.91666680357054,
+          "reject": [],
+          "curvature_p95": 3.400943380136573,
+          "ct_boost": 0.0,
+          "change_from_v1": 0.24644426256906207
+        },
+        "risk": {
+          "rim_peak": 2.171440216299839,
+          "rim_mean": 0.5819885735401968,
+          "reach": 4.0,
+          "bend_sd": 1.200190803248102,
+          "score": 0.24003816064962039,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "samples": 1300000,
+      "missing": [],
+      "gapfill_note": "ok",
+      "geometry": {
+        "mend": {
+          "n": 73,
+          "sse": 177.3715958595276,
+          "rmse": 1.5587648599088573,
+          "peak": 5.063642773158003,
+          "outliers": 1,
+          "surface_sse": 170.59245689270574,
+          "surface_rmse": 1.528686681806627,
+          "forward_peak": 4.905845666794491,
+          "backward_peak": 5.060269284575369
+        },
+        "vc": {
+          "n": 73,
+          "sse": 341.1542004942894,
+          "rmse": 2.1617921297503466,
+          "peak": 6.652182742291096,
+          "outliers": 6,
+          "surface_sse": 330.38812547735847,
+          "surface_rmse": 2.127407984512269,
+          "forward_peak": 6.543788188987612,
+          "backward_peak": 6.603803648484287
+        },
+        "gapfill": {
+          "n": 73,
+          "sse": 342.90171498060226,
+          "rmse": 2.167321795871016,
+          "peak": 5.550571939708523,
+          "outliers": 4,
+          "surface_sse": 328.78410650520397,
+          "surface_rmse": 2.122237467847154,
+          "forward_peak": 5.506465370946618,
+          "backward_peak": 5.334600645041764
+        },
+        "prior": {
+          "n": 73,
+          "sse": 275.0127182006836,
+          "rmse": 1.94095273244827,
+          "peak": 7.23969882397275,
+          "outliers": 5,
+          "surface_sse": 265.7212176185857,
+          "surface_rmse": 1.907882774099775,
+          "forward_peak": 7.027381773293434,
+          "backward_peak": 7.2395667891751145
+        }
+      },
+      "ink": {
+        "pixels": 29200,
+        "supervised": 0,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 2813,
+              "mae": 0.05365411138595783
+            },
+            "vs_archive": {
+              "flips": 2813,
+              "mae": 0.05365411138595783
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 5341,
+              "mae": 0.08710676947889262
+            },
+            "vs_archive": {
+              "flips": 5341,
+              "mae": 0.08710676947889262
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 2244,
+              "mae": 0.05212858827401922
+            },
+            "vs_archive": {
+              "flips": 2244,
+              "mae": 0.05212858827401922
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 1666,
+              "mae": 0.037913225199261755
+            },
+            "vs_archive": {
+              "flips": 1666,
+              "mae": 0.037913225199261755
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "index": 4,
+      "y": 147,
+      "x": 128,
+      "shape": "square3",
+      "nodes": 49,
+      "allow": {
+        "vc": true,
+        "prior": true,
+        "mend": true,
+        "gapfill": true
+      },
+      "ct": {
+        "v2": {
+          "nodes": 49,
+          "support": 0.7977859377861023,
+          "min_step": 19.952424768011078,
+          "max_step": 20.315563917062846,
+          "max_move": 3.477592655057497,
+          "max_update": 0.5274418555824225,
+          "min_cos": 0.9934785234557195,
+          "min_area": 400.6656170773176,
+          "reject": [],
+          "curvature_p95": 2.2777380083183716,
+          "ct_boost": 0.0,
+          "change_from_v1": 0.1595890635244813
+        },
+        "risk": {
+          "rim_peak": 3.0760288551214003,
+          "rim_mean": 0.9970235895293827,
+          "reach": 4.0,
+          "bend_sd": 1.098097264792021,
+          "score": 0.30760288551214005,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "samples": 640000,
+      "missing": [],
+      "gapfill_note": "ok",
+      "geometry": {
+        "mend": {
+          "n": 49,
+          "sse": 54.67437243461609,
+          "rmse": 1.0563160128833595,
+          "peak": 2.679475470070262,
+          "outliers": 0,
+          "surface_sse": 53.90514885885994,
+          "surface_rmse": 1.0488589413034737,
+          "forward_peak": 2.6539683354203083,
+          "backward_peak": 2.6794753194281835
+        },
+        "vc": {
+          "n": 49,
+          "sse": 77.9421301484108,
+          "rmse": 1.2612120033184373,
+          "peak": 2.5426502409199236,
+          "outliers": 0,
+          "surface_sse": 76.8040267821479,
+          "surface_rmse": 1.2519700946919692,
+          "forward_peak": 2.538524941783569,
+          "backward_peak": 2.536565230560706
+        },
+        "gapfill": {
+          "n": 49,
+          "sse": 154.79846692085266,
+          "rmse": 1.777400457448982,
+          "peak": 3.9201179687231615,
+          "outliers": 0,
+          "surface_sse": 151.93222420462598,
+          "surface_rmse": 1.7608684325721502,
+          "forward_peak": 3.827562741872664,
+          "backward_peak": 3.9082025320792573
+        },
+        "prior": {
+          "n": 49,
+          "sse": 165.82311725616455,
+          "rmse": 1.8396046450598584,
+          "peak": 4.779684676948604,
+          "outliers": 4,
+          "surface_sse": 163.88381261669122,
+          "surface_rmse": 1.828815902277282,
+          "forward_peak": 4.743272877676587,
+          "backward_peak": 4.779327998803644
+        }
+      },
+      "ink": {
+        "pixels": 19600,
+        "supervised": 0,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 898,
+              "mae": 0.025772540092620314
+            },
+            "vs_archive": {
+              "flips": 898,
+              "mae": 0.025772540092620314
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 1668,
+              "mae": 0.04190793299857451
+            },
+            "vs_archive": {
+              "flips": 1668,
+              "mae": 0.04190793299857451
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 977,
+              "mae": 0.023568110532146327
+            },
+            "vs_archive": {
+              "flips": 977,
+              "mae": 0.023568110532146327
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 2266,
+              "mae": 0.0306042547531578
+            },
+            "vs_archive": {
+              "flips": 2266,
+              "mae": 0.0306042547531578
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "index": 5,
+      "y": 147,
+      "x": 145,
+      "shape": "disc5",
+      "nodes": 89,
+      "allow": {
+        "vc": true,
+        "prior": true,
+        "mend": true,
+        "gapfill": true
+      },
+      "ct": {
+        "v2": {
+          "nodes": 89,
+          "support": 0.7908117771148682,
+          "min_step": 19.837540480179353,
+          "max_step": 20.36457555018052,
+          "max_move": 6.347197486493069,
+          "max_update": 0.5358829171832772,
+          "min_cos": 0.9871643949299683,
+          "min_area": 394.1326746977906,
+          "reject": [],
+          "curvature_p95": 2.652333044429306,
+          "ct_boost": 0.0,
+          "change_from_v1": 0.18491144979072566
+        },
+        "risk": {
+          "rim_peak": 1.4950692343630634,
+          "rim_mean": 0.7252470984774919,
+          "reach": 5.385164807134504,
+          "bend_sd": 1.5834559004189865,
+          "score": 0.4263585494292902,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "samples": 1440000,
+      "missing": [],
+      "gapfill_note": "ok",
+      "geometry": {
+        "mend": {
+          "n": 89,
+          "sse": 256.92760145664215,
+          "rmse": 1.699066503306713,
+          "peak": 3.6656995422641057,
+          "outliers": 0,
+          "surface_sse": 253.36902522677642,
+          "surface_rmse": 1.6872590139264747,
+          "forward_peak": 3.651200147387686,
+          "backward_peak": 3.63498688658724
+        },
+        "vc": {
+          "n": 89,
+          "sse": 4735.37862432003,
+          "rmse": 7.294278675568563,
+          "peak": 15.037535364469324,
+          "outliers": 50,
+          "surface_sse": 4646.854047525541,
+          "surface_rmse": 7.225776306434075,
+          "forward_peak": 15.000759715497212,
+          "backward_peak": 14.887267247845166
+        },
+        "gapfill": {
+          "n": 89,
+          "sse": 714.1751973032951,
+          "rmse": 2.8327443264682657,
+          "peak": 7.029768808966805,
+          "outliers": 12,
+          "surface_sse": 696.3904858905942,
+          "surface_rmse": 2.7972508291209626,
+          "forward_peak": 7.003550253610485,
+          "backward_peak": 6.816243591141556
+        },
+        "prior": {
+          "n": 89,
+          "sse": 650.2606498599052,
+          "rmse": 2.703016728884257,
+          "peak": 5.874249410365346,
+          "outliers": 14,
+          "surface_sse": 645.8994253079879,
+          "surface_rmse": 2.6939370656295774,
+          "forward_peak": 5.850175175844868,
+          "backward_peak": 5.870965162723953
+        }
+      },
+      "ink": {
+        "pixels": 35600,
+        "supervised": 0,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 4792,
+              "mae": 0.049349700039189856
+            },
+            "vs_archive": {
+              "flips": 4792,
+              "mae": 0.049349700039189856
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 5989,
+              "mae": 0.05978318638304311
+            },
+            "vs_archive": {
+              "flips": 5989,
+              "mae": 0.05978318638304311
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 13260,
+              "mae": 0.14187661260157153
+            },
+            "vs_archive": {
+              "flips": 13260,
+              "mae": 0.14187661260157153
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 5257,
+              "mae": 0.05409623689865798
+            },
+            "vs_archive": {
+              "flips": 5257,
+              "mae": 0.05409623689865798
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "index": 6,
+      "y": 164,
+      "x": 111,
+      "shape": "square3",
+      "nodes": 49,
+      "allow": {
+        "vc": true,
+        "prior": true,
+        "mend": true,
+        "gapfill": true
+      },
+      "ct": {
+        "v2": {
+          "nodes": 49,
+          "support": 0.8132660388946533,
+          "min_step": 19.322058528434717,
+          "max_step": 20.24210513096953,
+          "max_move": 3.9353763620266644,
+          "max_update": 0.5421466916281432,
+          "min_cos": 0.9930485625079167,
+          "min_area": 378.81386066522583,
+          "reject": [],
+          "curvature_p95": 3.817937052601093,
+          "ct_boost": 0.0,
+          "change_from_v1": 0.11711939684687649
+        },
+        "risk": {
+          "rim_peak": 2.9895046200294493,
+          "rim_mean": 1.070385188105717,
+          "reach": 4.0,
+          "bend_sd": 1.4499348772890688,
+          "score": 0.29895046200294495,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "samples": 640000,
+      "missing": [],
+      "gapfill_note": "ok",
+      "geometry": {
+        "mend": {
+          "n": 49,
+          "sse": 183.46619421243668,
+          "rmse": 1.934995618897306,
+          "peak": 4.735019205662691,
+          "outliers": 2,
+          "surface_sse": 179.2253951895489,
+          "surface_rmse": 1.9125012748537775,
+          "forward_peak": 4.623202091607061,
+          "backward_peak": 4.695770167450401
+        },
+        "vc": {
+          "n": 49,
+          "sse": 1426.392516195774,
+          "rmse": 5.395373142882164,
+          "peak": 11.436391276417678,
+          "outliers": 22,
+          "surface_sse": 1362.655224414657,
+          "surface_rmse": 5.273451459355313,
+          "forward_peak": 11.18729472464438,
+          "backward_peak": 11.181502677523616
+        },
+        "gapfill": {
+          "n": 49,
+          "sse": 331.7621487379074,
+          "rmse": 2.6020484424183934,
+          "peak": 7.804702502934085,
+          "outliers": 5,
+          "surface_sse": 317.77315706386753,
+          "surface_rmse": 2.546599000763798,
+          "forward_peak": 7.529900796837472,
+          "backward_peak": 7.410709160471862
+        },
+        "prior": {
+          "n": 49,
+          "sse": 125.68769264221191,
+          "rmse": 1.601578893430441,
+          "peak": 3.6663357854510026,
+          "outliers": 0,
+          "surface_sse": 122.43791425395733,
+          "surface_rmse": 1.5807381010016532,
+          "forward_peak": 3.5600015113871852,
+          "backward_peak": 3.6497536337226495
+        }
+      },
+      "ink": {
+        "pixels": 19600,
+        "supervised": 0,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 626,
+              "mae": 0.029764371013306843
+            },
+            "vs_archive": {
+              "flips": 626,
+              "mae": 0.029764371013306843
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 614,
+              "mae": 0.03131849838230683
+            },
+            "vs_archive": {
+              "flips": 614,
+              "mae": 0.03131849838230683
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 3715,
+              "mae": 0.09752997653596863
+            },
+            "vs_archive": {
+              "flips": 3715,
+              "mae": 0.09752997653596863
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 266,
+              "mae": 0.01678496188959297
+            },
+            "vs_archive": {
+              "flips": 266,
+              "mae": 0.01678496188959297
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "index": 7,
+      "y": 164,
+      "x": 128,
+      "shape": "disc5",
+      "nodes": 89,
+      "allow": {
+        "vc": true,
+        "prior": true,
+        "mend": true,
+        "gapfill": true
+      },
+      "ct": {
+        "v2": {
+          "nodes": 89,
+          "support": 0.8081750869750977,
+          "min_step": 19.609178065184118,
+          "max_step": 20.291463094412155,
+          "max_move": 2.257838613952154,
+          "max_update": 0.3783732048735139,
+          "min_cos": 0.9954795314192942,
+          "min_area": 393.17818787413574,
+          "reject": [],
+          "curvature_p95": 2.708609682078214,
+          "ct_boost": 0.0,
+          "change_from_v1": 0.25916008605300866
+        },
+        "risk": {
+          "rim_peak": 2.2414932357077975,
+          "rim_mean": 0.8448242100591556,
+          "reach": 5.385164807134504,
+          "bend_sd": 1.1145973865456655,
+          "score": 0.3001145310074905,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "samples": 1440000,
+      "missing": [],
+      "gapfill_note": "ok",
+      "geometry": {
+        "mend": {
+          "n": 89,
+          "sse": 119.28629404306412,
+          "rmse": 1.1577112933223523,
+          "peak": 3.409289421385117,
+          "outliers": 0,
+          "surface_sse": 114.8585034251614,
+          "surface_rmse": 1.1360215589086258,
+          "forward_peak": 3.3957767434997788,
+          "backward_peak": 3.391851211359818
+        },
+        "vc": {
+          "n": 89,
+          "sse": 1125.5022086501122,
+          "rmse": 3.55613445077991,
+          "peak": 8.142526620476426,
+          "outliers": 23,
+          "surface_sse": 1099.2029670762377,
+          "surface_rmse": 3.514341351617407,
+          "forward_peak": 8.11069124527915,
+          "backward_peak": 8.051832322971052
+        },
+        "gapfill": {
+          "n": 89,
+          "sse": 288.9865407347679,
+          "rmse": 1.801954434367506,
+          "peak": 5.974654926726227,
+          "outliers": 2,
+          "surface_sse": 278.8971717153157,
+          "surface_rmse": 1.7702192199524163,
+          "forward_peak": 5.961597474696581,
+          "backward_peak": 5.845559723931958
+        },
+        "prior": {
+          "n": 89,
+          "sse": 212.75589245557785,
+          "rmse": 1.5461292460749492,
+          "peak": 3.0503079856868074,
+          "outliers": 0,
+          "surface_sse": 208.24735826472667,
+          "surface_rmse": 1.5296594255031533,
+          "forward_peak": 3.0356196358228775,
+          "backward_peak": 3.049638875366131
+        }
+      },
+      "ink": {
+        "pixels": 35600,
+        "supervised": 0,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 4709,
+              "mae": 0.05001843693802196
+            },
+            "vs_archive": {
+              "flips": 4709,
+              "mae": 0.05001843693802196
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 3787,
+              "mae": 0.05735850417002868
+            },
+            "vs_archive": {
+              "flips": 3787,
+              "mae": 0.05735850417002868
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 8402,
+              "mae": 0.05300724533710922
+            },
+            "vs_archive": {
+              "flips": 8402,
+              "mae": 0.05300724533710922
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 5685,
+              "mae": 0.05444831200069591
+            },
+            "vs_archive": {
+              "flips": 5685,
+              "mae": 0.05444831200069591
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          }
+        }
+      }
+    },
+    {
+      "index": 8,
+      "y": 164,
+      "x": 145,
+      "shape": "gap3",
+      "nodes": 73,
+      "allow": {
+        "vc": true,
+        "prior": true,
+        "mend": true,
+        "gapfill": true
+      },
+      "ct": {
+        "v2": {
+          "nodes": 73,
+          "support": 0.7081801295280457,
+          "min_step": 19.859506027174863,
+          "max_step": 20.379720724281295,
+          "max_move": 4.180773552649024,
+          "max_update": 0.5922285058811382,
+          "min_cos": 0.9899314966707586,
+          "min_area": 396.4640274656737,
+          "reject": [],
+          "curvature_p95": 1.8245940272111791,
+          "ct_boost": 0.0,
+          "change_from_v1": 0.037653122021187174
+        },
+        "risk": {
+          "rim_peak": 2.181287422329969,
+          "rim_mean": 0.6781850848768883,
+          "reach": 4.0,
+          "bend_sd": 0.5928944567516475,
+          "score": 0.2181287422329969,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "samples": 1300000,
+      "missing": [],
+      "gapfill_note": "ok",
+      "geometry": {
+        "mend": {
+          "n": 73,
+          "sse": 217.04981660842896,
+          "rmse": 1.7243216518444506,
+          "peak": 5.110569385600575,
+          "outliers": 5,
+          "surface_sse": 212.94191058372377,
+          "surface_rmse": 1.7079263666064883,
+          "forward_peak": 5.0552363155329045,
+          "backward_peak": 5.09370450652786
+        },
+        "vc": {
+          "n": 73,
+          "sse": 2162.0290337204933,
+          "rmse": 5.442135249914589,
+          "peak": 15.286160497238834,
+          "outliers": 24,
+          "surface_sse": 2107.432648724748,
+          "surface_rmse": 5.372982448648953,
+          "forward_peak": 15.120289414281105,
+          "backward_peak": 15.083101361471368
+        },
+        "gapfill": {
+          "n": 73,
+          "sse": 392.1955009698868,
+          "rmse": 2.3178742651784483,
+          "peak": 6.697723048206429,
+          "outliers": 5,
+          "surface_sse": 382.260328878159,
+          "surface_rmse": 2.288327524928336,
+          "forward_peak": 6.641393625344324,
+          "backward_peak": 6.492000886246725
+        },
+        "prior": {
+          "n": 73,
+          "sse": 630.1149030327797,
+          "rmse": 2.9379773655440298,
+          "peak": 8.77000993811263,
+          "outliers": 14,
+          "surface_sse": 620.0943959690414,
+          "surface_rmse": 2.9145229078526436,
+          "forward_peak": 8.654952805117501,
+          "backward_peak": 8.767165254075177
+        }
+      },
+      "ink": {
+        "pixels": 29200,
+        "supervised": 0,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 1556,
+              "mae": 0.04187357484886091
+            },
+            "vs_archive": {
+              "flips": 1556,
+              "mae": 0.04187357484886091
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 1023,
+              "mae": 0.04397991343669287
+            },
+            "vs_archive": {
+              "flips": 1023,
+              "mae": 0.04397991343669287
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 2708,
+              "mae": 0.050965870759666784
+            },
+            "vs_archive": {
+              "flips": 2708,
+              "mae": 0.050965870759666784
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 2303,
+              "mae": 0.049056164722328315
+            },
+            "vs_archive": {
+              "flips": 2303,
+              "mae": 0.049056164722328315
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 0,
+              "fp": 0,
+              "fn": 0,
+              "tn": 0,
+              "precision": null,
+              "recall": null,
+              "f05": null
+            }
+          }
+        }
+      }
+    }
+  ],
+  "subsets": {
+    "all": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry": {
+        "mend": {
+          "n": 633,
+          "rmse": 1.4298703456082824,
+          "surface_rmse": 1.411768234622263,
+          "peak": 5.110569385600575,
+          "over10": []
+        },
+        "vc": {
+          "n": 633,
+          "rmse": 4.2915497128303075,
+          "surface_rmse": 4.240838070773766,
+          "peak": 15.286160497238834,
+          "over10": [
+            5,
+            6,
+            8
+          ]
+        },
+        "gapfill": {
+          "n": 633,
+          "rmse": 2.2508308927688954,
+          "surface_rmse": 2.2148053814389126,
+          "peak": 7.804702502934085,
+          "over10": []
+        },
+        "prior": {
+          "n": 633,
+          "rmse": 1.9789757060615873,
+          "surface_rmse": 1.9621144667293051,
+          "peak": 8.77000993811263,
+          "over10": []
+        }
+      },
+      "ink": {
+        "pixels": 253200,
+        "supervised": 31022,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "vs_archive": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "supervision": {
+              "tp": 7577,
+              "fp": 700,
+              "fn": 727,
+              "tn": 22018,
+              "precision": 0.9154282952760662,
+              "recall": 0.9124518304431599,
+              "f05": 0.9148314498213078
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "vs_archive": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "supervision": {
+              "tp": 7709,
+              "fp": 457,
+              "fn": 595,
+              "tn": 22261,
+              "precision": 0.9440362478569679,
+              "recall": 0.9283477842003853,
+              "f05": 0.9408562780706893
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "vs_archive": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "supervision": {
+              "tp": 7355,
+              "fp": 939,
+              "fn": 949,
+              "tn": 21779,
+              "precision": 0.8867856281649386,
+              "recall": 0.8857177263969171,
+              "f05": 0.8865718418514947
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "vs_archive": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "supervision": {
+              "tp": 7432,
+              "fp": 751,
+              "fn": 872,
+              "tn": 21967,
+              "precision": 0.908224367591348,
+              "recall": 0.894990366088632,
+              "f05": 0.9055463495467394
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          }
+        }
+      }
+    },
+    "common": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry": {
+        "mend": {
+          "n": 633,
+          "rmse": 1.4298703456082824,
+          "surface_rmse": 1.411768234622263,
+          "peak": 5.110569385600575,
+          "over10": []
+        },
+        "vc": {
+          "n": 633,
+          "rmse": 4.2915497128303075,
+          "surface_rmse": 4.240838070773766,
+          "peak": 15.286160497238834,
+          "over10": [
+            5,
+            6,
+            8
+          ]
+        },
+        "gapfill": {
+          "n": 633,
+          "rmse": 2.2508308927688954,
+          "surface_rmse": 2.2148053814389126,
+          "peak": 7.804702502934085,
+          "over10": []
+        },
+        "prior": {
+          "n": 633,
+          "rmse": 1.9789757060615873,
+          "surface_rmse": 1.9621144667293051,
+          "peak": 8.77000993811263,
+          "over10": []
+        }
+      },
+      "ink": {
+        "pixels": 253200,
+        "supervised": 31022,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "vs_archive": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "supervision": {
+              "tp": 7577,
+              "fp": 700,
+              "fn": 727,
+              "tn": 22018,
+              "precision": 0.9154282952760662,
+              "recall": 0.9124518304431599,
+              "f05": 0.9148314498213078
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "vs_archive": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "supervision": {
+              "tp": 7709,
+              "fp": 457,
+              "fn": 595,
+              "tn": 22261,
+              "precision": 0.9440362478569679,
+              "recall": 0.9283477842003853,
+              "f05": 0.9408562780706893
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "vs_archive": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "supervision": {
+              "tp": 7355,
+              "fp": 939,
+              "fn": 949,
+              "tn": 21779,
+              "precision": 0.8867856281649386,
+              "recall": 0.8857177263969171,
+              "f05": 0.8865718418514947
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "vs_archive": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "supervision": {
+              "tp": 7432,
+              "fp": 751,
+              "fn": 872,
+              "tn": 21967,
+              "precision": 0.908224367591348,
+              "recall": 0.894990366088632,
+              "f05": 0.9055463495467394
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          }
+        }
+      }
+    },
+    "mend": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry": {
+        "mend": {
+          "n": 633,
+          "rmse": 1.4298703456082824,
+          "surface_rmse": 1.411768234622263,
+          "peak": 5.110569385600575,
+          "over10": []
+        },
+        "vc": {
+          "n": 633,
+          "rmse": 4.2915497128303075,
+          "surface_rmse": 4.240838070773766,
+          "peak": 15.286160497238834,
+          "over10": [
+            5,
+            6,
+            8
+          ]
+        },
+        "gapfill": {
+          "n": 633,
+          "rmse": 2.2508308927688954,
+          "surface_rmse": 2.2148053814389126,
+          "peak": 7.804702502934085,
+          "over10": []
+        },
+        "prior": {
+          "n": 633,
+          "rmse": 1.9789757060615873,
+          "surface_rmse": 1.9621144667293051,
+          "peak": 8.77000993811263,
+          "over10": []
+        }
+      },
+      "ink": {
+        "pixels": 253200,
+        "supervised": 31022,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "vs_archive": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "supervision": {
+              "tp": 7577,
+              "fp": 700,
+              "fn": 727,
+              "tn": 22018,
+              "precision": 0.9154282952760662,
+              "recall": 0.9124518304431599,
+              "f05": 0.9148314498213078
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "vs_archive": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "supervision": {
+              "tp": 7709,
+              "fp": 457,
+              "fn": 595,
+              "tn": 22261,
+              "precision": 0.9440362478569679,
+              "recall": 0.9283477842003853,
+              "f05": 0.9408562780706893
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "vs_archive": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "supervision": {
+              "tp": 7355,
+              "fp": 939,
+              "fn": 949,
+              "tn": 21779,
+              "precision": 0.8867856281649386,
+              "recall": 0.8857177263969171,
+              "f05": 0.8865718418514947
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "vs_archive": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "supervision": {
+              "tp": 7432,
+              "fp": 751,
+              "fn": 872,
+              "tn": 21967,
+              "precision": 0.908224367591348,
+              "recall": 0.894990366088632,
+              "f05": 0.9055463495467394
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          }
+        }
+      }
+    },
+    "vc": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry": {
+        "mend": {
+          "n": 633,
+          "rmse": 1.4298703456082824,
+          "surface_rmse": 1.411768234622263,
+          "peak": 5.110569385600575,
+          "over10": []
+        },
+        "vc": {
+          "n": 633,
+          "rmse": 4.2915497128303075,
+          "surface_rmse": 4.240838070773766,
+          "peak": 15.286160497238834,
+          "over10": [
+            5,
+            6,
+            8
+          ]
+        },
+        "gapfill": {
+          "n": 633,
+          "rmse": 2.2508308927688954,
+          "surface_rmse": 2.2148053814389126,
+          "peak": 7.804702502934085,
+          "over10": []
+        },
+        "prior": {
+          "n": 633,
+          "rmse": 1.9789757060615873,
+          "surface_rmse": 1.9621144667293051,
+          "peak": 8.77000993811263,
+          "over10": []
+        }
+      },
+      "ink": {
+        "pixels": 253200,
+        "supervised": 31022,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "vs_archive": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "supervision": {
+              "tp": 7577,
+              "fp": 700,
+              "fn": 727,
+              "tn": 22018,
+              "precision": 0.9154282952760662,
+              "recall": 0.9124518304431599,
+              "f05": 0.9148314498213078
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "vs_archive": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "supervision": {
+              "tp": 7709,
+              "fp": 457,
+              "fn": 595,
+              "tn": 22261,
+              "precision": 0.9440362478569679,
+              "recall": 0.9283477842003853,
+              "f05": 0.9408562780706893
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "vs_archive": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "supervision": {
+              "tp": 7355,
+              "fp": 939,
+              "fn": 949,
+              "tn": 21779,
+              "precision": 0.8867856281649386,
+              "recall": 0.8857177263969171,
+              "f05": 0.8865718418514947
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "vs_archive": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "supervision": {
+              "tp": 7432,
+              "fp": 751,
+              "fn": 872,
+              "tn": 21967,
+              "precision": 0.908224367591348,
+              "recall": 0.894990366088632,
+              "f05": 0.9055463495467394
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          }
+        }
+      }
+    },
+    "gapfill": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry": {
+        "mend": {
+          "n": 633,
+          "rmse": 1.4298703456082824,
+          "surface_rmse": 1.411768234622263,
+          "peak": 5.110569385600575,
+          "over10": []
+        },
+        "vc": {
+          "n": 633,
+          "rmse": 4.2915497128303075,
+          "surface_rmse": 4.240838070773766,
+          "peak": 15.286160497238834,
+          "over10": [
+            5,
+            6,
+            8
+          ]
+        },
+        "gapfill": {
+          "n": 633,
+          "rmse": 2.2508308927688954,
+          "surface_rmse": 2.2148053814389126,
+          "peak": 7.804702502934085,
+          "over10": []
+        },
+        "prior": {
+          "n": 633,
+          "rmse": 1.9789757060615873,
+          "surface_rmse": 1.9621144667293051,
+          "peak": 8.77000993811263,
+          "over10": []
+        }
+      },
+      "ink": {
+        "pixels": 253200,
+        "supervised": 31022,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "vs_archive": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "supervision": {
+              "tp": 7577,
+              "fp": 700,
+              "fn": 727,
+              "tn": 22018,
+              "precision": 0.9154282952760662,
+              "recall": 0.9124518304431599,
+              "f05": 0.9148314498213078
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "vs_archive": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "supervision": {
+              "tp": 7709,
+              "fp": 457,
+              "fn": 595,
+              "tn": 22261,
+              "precision": 0.9440362478569679,
+              "recall": 0.9283477842003853,
+              "f05": 0.9408562780706893
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "vs_archive": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "supervision": {
+              "tp": 7355,
+              "fp": 939,
+              "fn": 949,
+              "tn": 21779,
+              "precision": 0.8867856281649386,
+              "recall": 0.8857177263969171,
+              "f05": 0.8865718418514947
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "vs_archive": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "supervision": {
+              "tp": 7432,
+              "fp": 751,
+              "fn": 872,
+              "tn": 21967,
+              "precision": 0.908224367591348,
+              "recall": 0.894990366088632,
+              "f05": 0.9055463495467394
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          }
+        }
+      }
+    },
+    "prior": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry": {
+        "mend": {
+          "n": 633,
+          "rmse": 1.4298703456082824,
+          "surface_rmse": 1.411768234622263,
+          "peak": 5.110569385600575,
+          "over10": []
+        },
+        "vc": {
+          "n": 633,
+          "rmse": 4.2915497128303075,
+          "surface_rmse": 4.240838070773766,
+          "peak": 15.286160497238834,
+          "over10": [
+            5,
+            6,
+            8
+          ]
+        },
+        "gapfill": {
+          "n": 633,
+          "rmse": 2.2508308927688954,
+          "surface_rmse": 2.2148053814389126,
+          "peak": 7.804702502934085,
+          "over10": []
+        },
+        "prior": {
+          "n": 633,
+          "rmse": 1.9789757060615873,
+          "surface_rmse": 1.9621144667293051,
+          "peak": 8.77000993811263,
+          "over10": []
+        }
+      },
+      "ink": {
+        "pixels": 253200,
+        "supervised": 31022,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "vs_archive": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "supervision": {
+              "tp": 7577,
+              "fp": 700,
+              "fn": 727,
+              "tn": 22018,
+              "precision": 0.9154282952760662,
+              "recall": 0.9124518304431599,
+              "f05": 0.9148314498213078
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "vs_archive": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "supervision": {
+              "tp": 7709,
+              "fp": 457,
+              "fn": 595,
+              "tn": 22261,
+              "precision": 0.9440362478569679,
+              "recall": 0.9283477842003853,
+              "f05": 0.9408562780706893
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "vs_archive": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "supervision": {
+              "tp": 7355,
+              "fp": 939,
+              "fn": 949,
+              "tn": 21779,
+              "precision": 0.8867856281649386,
+              "recall": 0.8857177263969171,
+              "f05": 0.8865718418514947
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "vs_archive": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "supervision": {
+              "tp": 7432,
+              "fp": 751,
+              "fn": 872,
+              "tn": 21967,
+              "precision": 0.908224367591348,
+              "recall": 0.894990366088632,
+              "f05": 0.9055463495467394
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          }
+        }
+      }
+    },
+    "mend_vc": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry": {
+        "mend": {
+          "n": 633,
+          "rmse": 1.4298703456082824,
+          "surface_rmse": 1.411768234622263,
+          "peak": 5.110569385600575,
+          "over10": []
+        },
+        "vc": {
+          "n": 633,
+          "rmse": 4.2915497128303075,
+          "surface_rmse": 4.240838070773766,
+          "peak": 15.286160497238834,
+          "over10": [
+            5,
+            6,
+            8
+          ]
+        },
+        "gapfill": {
+          "n": 633,
+          "rmse": 2.2508308927688954,
+          "surface_rmse": 2.2148053814389126,
+          "peak": 7.804702502934085,
+          "over10": []
+        },
+        "prior": {
+          "n": 633,
+          "rmse": 1.9789757060615873,
+          "surface_rmse": 1.9621144667293051,
+          "peak": 8.77000993811263,
+          "over10": []
+        }
+      },
+      "ink": {
+        "pixels": 253200,
+        "supervised": 31022,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "vs_archive": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "supervision": {
+              "tp": 7577,
+              "fp": 700,
+              "fn": 727,
+              "tn": 22018,
+              "precision": 0.9154282952760662,
+              "recall": 0.9124518304431599,
+              "f05": 0.9148314498213078
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "vs_archive": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "supervision": {
+              "tp": 7709,
+              "fp": 457,
+              "fn": 595,
+              "tn": 22261,
+              "precision": 0.9440362478569679,
+              "recall": 0.9283477842003853,
+              "f05": 0.9408562780706893
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "vs_archive": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "supervision": {
+              "tp": 7355,
+              "fp": 939,
+              "fn": 949,
+              "tn": 21779,
+              "precision": 0.8867856281649386,
+              "recall": 0.8857177263969171,
+              "f05": 0.8865718418514947
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "vs_archive": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "supervision": {
+              "tp": 7432,
+              "fp": 751,
+              "fn": 872,
+              "tn": 21967,
+              "precision": 0.908224367591348,
+              "recall": 0.894990366088632,
+              "f05": 0.9055463495467394
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          }
+        }
+      }
+    },
+    "mend_gapfill": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry": {
+        "mend": {
+          "n": 633,
+          "rmse": 1.4298703456082824,
+          "surface_rmse": 1.411768234622263,
+          "peak": 5.110569385600575,
+          "over10": []
+        },
+        "vc": {
+          "n": 633,
+          "rmse": 4.2915497128303075,
+          "surface_rmse": 4.240838070773766,
+          "peak": 15.286160497238834,
+          "over10": [
+            5,
+            6,
+            8
+          ]
+        },
+        "gapfill": {
+          "n": 633,
+          "rmse": 2.2508308927688954,
+          "surface_rmse": 2.2148053814389126,
+          "peak": 7.804702502934085,
+          "over10": []
+        },
+        "prior": {
+          "n": 633,
+          "rmse": 1.9789757060615873,
+          "surface_rmse": 1.9621144667293051,
+          "peak": 8.77000993811263,
+          "over10": []
+        }
+      },
+      "ink": {
+        "pixels": 253200,
+        "supervised": 31022,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "vs_archive": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "supervision": {
+              "tp": 7577,
+              "fp": 700,
+              "fn": 727,
+              "tn": 22018,
+              "precision": 0.9154282952760662,
+              "recall": 0.9124518304431599,
+              "f05": 0.9148314498213078
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "vs_archive": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "supervision": {
+              "tp": 7709,
+              "fp": 457,
+              "fn": 595,
+              "tn": 22261,
+              "precision": 0.9440362478569679,
+              "recall": 0.9283477842003853,
+              "f05": 0.9408562780706893
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "vs_archive": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "supervision": {
+              "tp": 7355,
+              "fp": 939,
+              "fn": 949,
+              "tn": 21779,
+              "precision": 0.8867856281649386,
+              "recall": 0.8857177263969171,
+              "f05": 0.8865718418514947
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "vs_archive": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "supervision": {
+              "tp": 7432,
+              "fp": 751,
+              "fn": 872,
+              "tn": 21967,
+              "precision": 0.908224367591348,
+              "recall": 0.894990366088632,
+              "f05": 0.9055463495467394
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          }
+        }
+      }
+    },
+    "mend_prior": {
+      "indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "geometry": {
+        "mend": {
+          "n": 633,
+          "rmse": 1.4298703456082824,
+          "surface_rmse": 1.411768234622263,
+          "peak": 5.110569385600575,
+          "over10": []
+        },
+        "vc": {
+          "n": 633,
+          "rmse": 4.2915497128303075,
+          "surface_rmse": 4.240838070773766,
+          "peak": 15.286160497238834,
+          "over10": [
+            5,
+            6,
+            8
+          ]
+        },
+        "gapfill": {
+          "n": 633,
+          "rmse": 2.2508308927688954,
+          "surface_rmse": 2.2148053814389126,
+          "peak": 7.804702502934085,
+          "over10": []
+        },
+        "prior": {
+          "n": 633,
+          "rmse": 1.9789757060615873,
+          "surface_rmse": 1.9621144667293051,
+          "peak": 8.77000993811263,
+          "over10": []
+        }
+      },
+      "ink": {
+        "pixels": 253200,
+        "supervised": 31022,
+        "methods": {
+          "mend": {
+            "vs_intact": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "vs_archive": {
+              "flips": 16194,
+              "mae": 0.03321255206590957
+            },
+            "supervision": {
+              "tp": 7577,
+              "fp": 700,
+              "fn": 727,
+              "tn": 22018,
+              "precision": 0.9154282952760662,
+              "recall": 0.9124518304431599,
+              "f05": 0.9148314498213078
+            }
+          },
+          "gapfill": {
+            "vs_intact": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "vs_archive": {
+              "flips": 20807,
+              "mae": 0.04537144477256996
+            },
+            "supervision": {
+              "tp": 7709,
+              "fp": 457,
+              "fn": 595,
+              "tn": 22261,
+              "precision": 0.9440362478569679,
+              "recall": 0.9283477842003853,
+              "f05": 0.9408562780706893
+            }
+          },
+          "vc": {
+            "vs_intact": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "vs_archive": {
+              "flips": 32234,
+              "mae": 0.0537337625337438
+            },
+            "supervision": {
+              "tp": 7355,
+              "fp": 939,
+              "fn": 949,
+              "tn": 21779,
+              "precision": 0.8867856281649386,
+              "recall": 0.8857177263969171,
+              "f05": 0.8865718418514947
+            }
+          },
+          "prior": {
+            "vs_intact": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "vs_archive": {
+              "flips": 17993,
+              "mae": 0.03279056289272992
+            },
+            "supervision": {
+              "tp": 7432,
+              "fp": 751,
+              "fn": 872,
+              "tn": 21967,
+              "precision": 0.908224367591348,
+              "recall": 0.894990366088632,
+              "f05": 0.9055463495467394
+            }
+          },
+          "intact": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          },
+          "archive": {
+            "vs_intact": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "vs_archive": {
+              "flips": 0,
+              "mae": 0.0
+            },
+            "supervision": {
+              "tp": 7594,
+              "fp": 847,
+              "fn": 710,
+              "tn": 21871,
+              "precision": 0.8996564388105674,
+              "recall": 0.9144990366088632,
+              "f05": 0.9025862888656461
+            }
+          }
+        }
+      }
+    }
+  },
+  "full_roi": {
+    "pixels": 1048576,
+    "supervised": 116314,
+    "methods": {
+      "mend": {
+        "vs_intact": {
+          "flips": 27034,
+          "mae": 0.014240875527747221
+        },
+        "vs_archive": {
+          "flips": 27034,
+          "mae": 0.014240875527747221
+        },
+        "supervision": {
+          "tp": 37305,
+          "fp": 6969,
+          "fn": 2776,
+          "tn": 69264,
+          "precision": 0.8425938474047974,
+          "recall": 0.9307402509917417,
+          "f05": 0.8588616658301754
+        }
+      },
+      "gapfill": {
+        "vs_intact": {
+          "flips": 33729,
+          "mae": 0.019174535230405354
+        },
+        "vs_archive": {
+          "flips": 33729,
+          "mae": 0.019174535230405354
+        },
+        "supervision": {
+          "tp": 37494,
+          "fp": 6830,
+          "fn": 2587,
+          "tn": 69403,
+          "precision": 0.8459074090786031,
+          "recall": 0.9354557022030389,
+          "f05": 0.8624187471535627
+        }
+      },
+      "vc": {
+        "vs_intact": {
+          "flips": 51690,
+          "mae": 0.022004437367485252
+        },
+        "vs_archive": {
+          "flips": 51690,
+          "mae": 0.022004437367485252
+        },
+        "supervision": {
+          "tp": 36919,
+          "fp": 7084,
+          "fn": 3162,
+          "tn": 69149,
+          "precision": 0.8390109765243279,
+          "recall": 0.9211097527506799,
+          "f05": 0.8542386842701984
+        }
+      },
+      "prior": {
+        "vs_intact": {
+          "flips": 28792,
+          "mae": 0.013306711933921633
+        },
+        "vs_archive": {
+          "flips": 28792,
+          "mae": 0.013306711933921633
+        },
+        "supervision": {
+          "tp": 37099,
+          "fp": 6966,
+          "fn": 2982,
+          "tn": 69267,
+          "precision": 0.8419153523204357,
+          "recall": 0.9256006586662009,
+          "f05": 0.8574195367498533
+        }
+      },
+      "intact": {
+        "vs_intact": {
+          "flips": 0,
+          "mae": 0.0
+        },
+        "vs_archive": {
+          "flips": 0,
+          "mae": 0.0
+        },
+        "supervision": {
+          "tp": 37236,
+          "fp": 7149,
+          "fn": 2845,
+          "tn": 69084,
+          "precision": 0.8389320716458263,
+          "recall": 0.9290187370574586,
+          "f05": 0.8555240532852988
+        }
+      },
+      "archive": {
+        "vs_intact": {
+          "flips": 0,
+          "mae": 0.0
+        },
+        "vs_archive": {
+          "flips": 0,
+          "mae": 0.0
+        },
+        "supervision": {
+          "tp": 37236,
+          "fp": 7149,
+          "fn": 2845,
+          "tn": 69084,
+          "precision": 0.8389320716458263,
+          "recall": 0.9290187370574586,
+          "f05": 0.8555240532852988
+        }
+      }
+    }
+  },
+  "audit_code": "c3238f7581272e5ac72e147e7fe81c343b0ececb17fad59b4d85dc5b02635f8b"
+}

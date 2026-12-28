@@ -1,0 +1,55 @@
+{
+  "catalogue": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/metadata.json",
+  "gzip_sha256": "fd5fbd617deed44d90fd9c48b30e5ff6f3a5b28ed29e1fa02d20ecb1c124c676",
+  "original_volume_id": "20260102150214",
+  "records": {
+    "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um.tifxyz": {
+      "type": "tifxyz-transformed",
+      "parameters": {
+        "target_volume": "20250728140407"
+      },
+      "superseded_by": "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um-t2.tifxyz/",
+      "registration": null,
+      "annotated_on": null
+    },
+    "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr": {
+      "type": "layers-zarr",
+      "parameters": {
+        "target_volume": "20250728140407"
+      },
+      "superseded_by": "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407-t2.zarr/",
+      "registration": null,
+      "annotated_on": null
+    },
+    "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918": {
+      "type": "ink-labels",
+      "parameters": {
+        "target_volume": "20250728140407",
+        "label_set": "20260918"
+      },
+      "superseded_by": null,
+      "registration": "native",
+      "annotated_on": "20250728140407"
+    },
+    "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um-t2.tifxyz": {
+      "type": "tifxyz-transformed",
+      "parameters": {
+        "target_volume": "20250728140407",
+        "transform_revision": "2"
+      },
+      "superseded_by": null,
+      "registration": null,
+      "annotated_on": null
+    },
+    "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407-t2.zarr": {
+      "type": "layers-zarr",
+      "parameters": {
+        "target_volume": "20250728140407",
+        "transform_revision": "2"
+      },
+      "superseded_by": null,
+      "registration": null,
+      "annotated_on": null
+    }
+  }
+}

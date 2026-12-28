@@ -1,0 +1,4 @@
+{
+  "PHerc0343": {"mesh":"PHerc0343/segments/20261007213123-concat_w047-w048_R5B2_z9500-11000/mesh/20261007213123-on-20250521140437-8.64um.tifxyz","volume":"PHerc0343/volumes/20250521140437-8.640um-1.2m-116keV-masked.zarr","micron":8.64},
+  "PHerc0172": {"mesh":"PHerc0172/segments/20250917143559-w062_20250917143559205_flatboi/mesh/20250917143559-on-20241024131839-7.91um.tifxyz","volume":"PHerc0172/volumes/20241024131839-7.910um-53keV-masked.zarr","micron":7.91}
+}

@@ -1,0 +1,6 @@
+{
+  "mesh": "PHerc1447/segments/20250703034159-auto_grown_20250703034159599/mesh/intermediate/tifxyz_original",
+  "volume": "PHerc1447/volumes/20250521151220-8.640um-1.2m-116keV-masked.zarr",
+  "at": [48,162],
+  "micron": 8.64
+}

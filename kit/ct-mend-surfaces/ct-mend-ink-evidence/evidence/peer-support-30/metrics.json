@@ -1,0 +1,4579 @@
+{
+  "sites": [
+    {
+      "index": 0,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 803,
+      "y": 823,
+      "shape": "gap5",
+      "target": 0.995,
+      "rank": 1473572,
+      "count": 1480978,
+      "variation": 0.31809308566118266,
+      "slot": 0,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": false
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "gapfill_support": 0.08865664440407142,
+      "gapfill_offset": 9.884078263617392,
+      "gapfill_alignment": 0.9696834096800921,
+      "vc_unit": 19.420824504317764,
+      "volume": "v0",
+      "chunks": [
+        "160/59/28",
+        "160/59/29",
+        "160/60/28",
+        "160/60/29",
+        "161/59/28",
+        "161/59/29",
+        "161/60/28",
+        "161/60/29",
+        "162/59/28",
+        "162/60/28",
+        "162/60/29"
+      ],
+      "base_reasons": [
+        "low CT support"
+      ],
+      "scores": {
+        "vc": {
+          "n": 137,
+          "sse": 15581.793137907982,
+          "rmse": 10.664694854288836,
+          "peak": 23.97998392870526,
+          "outliers": 110,
+          "surface_sse": 11755.918166373072,
+          "surface_rmse": 9.263348295965027,
+          "forward_peak": 23.413868718312187,
+          "backward_peak": 22.98420101118724
+        },
+        "gapfill": {
+          "n": 137,
+          "sse": 2223.1802331209183,
+          "rmse": 4.028348661981538,
+          "peak": 11.597079731997965,
+          "outliers": 38,
+          "surface_sse": 1551.6034331301566,
+          "surface_rmse": 3.365348793899331,
+          "forward_peak": 9.87196289883168,
+          "backward_peak": 11.245842223752943
+        },
+        "base": {
+          "n": 137,
+          "sse": 800.0027903914452,
+          "rmse": 2.4164925876598358,
+          "peak": 5.748368259768819,
+          "outliers": 18,
+          "surface_sse": 495.9335394948041,
+          "surface_rmse": 1.902617366426515,
+          "forward_peak": 5.08467966619166,
+          "backward_peak": 5.02691376883546
+        }
+      },
+      "hidden": 137,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "160/58/27"
+      ],
+      "image": "figures/00-PHercMAN5.png"
+    },
+    {
+      "index": 1,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 1280,
+      "y": 136,
+      "shape": "gap5",
+      "target": 0.9,
+      "rank": 1332879,
+      "count": 1480978,
+      "variation": 0.06813646823826613,
+      "slot": 1,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": false
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "gapfill_support": 0.06275984855912908,
+      "gapfill_offset": 7.9113451342624295,
+      "gapfill_alignment": 0.975713819190384,
+      "vc_unit": 20.515746634152542,
+      "volume": "v0",
+      "chunks": [
+        "59/107/76",
+        "59/107/77",
+        "59/107/78",
+        "59/107/79",
+        "59/108/76",
+        "60/107/76",
+        "60/107/77",
+        "60/107/78",
+        "60/107/79",
+        "60/108/76",
+        "60/108/77",
+        "60/108/78",
+        "61/107/77",
+        "61/107/78",
+        "61/107/79",
+        "61/108/77",
+        "61/108/78"
+      ],
+      "base_reasons": [
+        "low CT support"
+      ],
+      "scores": {
+        "vc": {
+          "n": 137,
+          "sse": 4562.313480377197,
+          "rmse": 5.770750232935788,
+          "peak": 11.480675850240122,
+          "outliers": 68,
+          "surface_sse": 4494.784308005981,
+          "surface_rmse": 5.727883080509349,
+          "forward_peak": 11.421340468028978,
+          "backward_peak": 11.396309143378538
+        },
+        "gapfill": {
+          "n": 137,
+          "sse": 584.5649542808533,
+          "rmse": 2.065646987387385,
+          "peak": 7.392033206907427,
+          "outliers": 12,
+          "surface_sse": 520.6608037915988,
+          "surface_rmse": 1.9494727039115838,
+          "forward_peak": 7.392033106222592,
+          "backward_peak": 6.529720466655328
+        },
+        "base": {
+          "n": 137,
+          "sse": 46.74601697921753,
+          "rmse": 0.5841333775500345,
+          "peak": 2.181543141426562,
+          "outliers": 0,
+          "surface_sse": 42.38513708272642,
+          "surface_rmse": 0.556219886958061,
+          "forward_peak": 2.0347420938027123,
+          "backward_peak": 2.0227761334029686
+        }
+      },
+      "hidden": 137,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/01-PHercMAN5.png"
+    },
+    {
+      "index": 2,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 320,
+      "y": 153,
+      "shape": "gap5",
+      "target": 0.4,
+      "rank": 592391,
+      "count": 1480978,
+      "variation": 0.0070796789736942145,
+      "slot": 2,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.5621195691702336,
+      "gapfill_offset": 7.377556343911884,
+      "gapfill_alignment": 0.9488939644050738,
+      "vc_unit": 18.661325227640862,
+      "volume": "v0",
+      "chunks": [
+        "69/48/104",
+        "69/48/105",
+        "69/48/106",
+        "69/48/107",
+        "70/48/104",
+        "70/48/105",
+        "70/48/106",
+        "71/48/104",
+        "71/48/105"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 137,
+          "sse": 2979.4888803958893,
+          "rmse": 4.663485179293298,
+          "peak": 11.07775314417168,
+          "outliers": 51,
+          "surface_sse": 2605.1713547573054,
+          "surface_rmse": 4.36071660450411,
+          "forward_peak": 10.867757582196042,
+          "backward_peak": 10.740739173725352
+        },
+        "gapfill": {
+          "n": 137,
+          "sse": 1199.513471364975,
+          "rmse": 2.9589817139830297,
+          "peak": 7.591353316876766,
+          "outliers": 29,
+          "surface_sse": 1148.8554660941577,
+          "surface_rmse": 2.8958256718689346,
+          "forward_peak": 7.588052027767971,
+          "backward_peak": 7.455524839943439
+        },
+        "base": {
+          "n": 137,
+          "sse": 393.007297039032,
+          "rmse": 1.6937137897958907,
+          "peak": 3.702515370854135,
+          "outliers": 0,
+          "surface_sse": 389.8956307596105,
+          "surface_rmse": 1.6869954087650143,
+          "forward_peak": 3.699484634475099,
+          "backward_peak": 3.688250983124084
+        }
+      },
+      "hidden": 137,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/02-PHercMAN5.png"
+    },
+    {
+      "index": 3,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 772,
+      "y": 527,
+      "shape": "disc5",
+      "target": 0.995,
+      "rank": 1483081,
+      "count": 1490535,
+      "variation": 0.2750832023076163,
+      "slot": 3,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": false
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "gapfill_support": 0.23746506415113353,
+      "gapfill_offset": 9.424025343318034,
+      "gapfill_alignment": 0.9594929078124899,
+      "vc_unit": 22.061923519308003,
+      "volume": "v0",
+      "chunks": [
+        "121/50/35",
+        "121/51/35",
+        "122/50/35",
+        "122/50/36",
+        "122/51/35",
+        "122/52/35",
+        "123/50/35",
+        "123/50/36",
+        "123/51/35",
+        "123/51/36",
+        "123/52/35"
+      ],
+      "base_reasons": [
+        "low CT support"
+      ],
+      "scores": {
+        "vc": {
+          "n": 89,
+          "sse": 7595.634030580521,
+          "rmse": 9.238192604118641,
+          "peak": 20.665240254578077,
+          "outliers": 62,
+          "surface_sse": 4857.712384234597,
+          "surface_rmse": 7.387898078960473,
+          "forward_peak": 17.932819111142045,
+          "backward_peak": 18.57763662237166
+        },
+        "gapfill": {
+          "n": 89,
+          "sse": 1301.83056807518,
+          "rmse": 3.8245666099119924,
+          "peak": 9.635209279620815,
+          "outliers": 27,
+          "surface_sse": 1119.3501481847452,
+          "surface_rmse": 3.5464021144156748,
+          "forward_peak": 9.319854337309609,
+          "backward_peak": 8.83823028011377
+        },
+        "base": {
+          "n": 89,
+          "sse": 713.5300543308258,
+          "rmse": 2.831464571859353,
+          "peak": 5.64899246634131,
+          "outliers": 16,
+          "surface_sse": 587.7510398659635,
+          "surface_rmse": 2.5698140532258154,
+          "forward_peak": 5.372587196933294,
+          "backward_peak": 5.626241474361805
+        }
+      },
+      "hidden": 89,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/03-PHercMAN5.png"
+    },
+    {
+      "index": 4,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 434,
+      "y": 593,
+      "shape": "disc5",
+      "target": 0.9,
+      "rank": 1341481,
+      "count": 1490535,
+      "variation": 0.053128588284085065,
+      "slot": 4,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.5397284810946038,
+      "gapfill_offset": 8.46535545590354,
+      "gapfill_alignment": 0.9365690737421373,
+      "vc_unit": 19.545362192917647,
+      "volume": "v0",
+      "chunks": [
+        "133/51/86",
+        "133/52/84",
+        "133/52/85",
+        "133/52/86",
+        "133/53/84",
+        "133/53/85",
+        "134/51/86",
+        "134/52/84",
+        "134/52/85",
+        "134/52/86",
+        "134/53/84",
+        "134/53/85",
+        "135/52/85",
+        "135/52/86"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 89,
+          "sse": 4295.760607004166,
+          "rmse": 6.947443638663531,
+          "peak": 12.659579218279205,
+          "outliers": 57,
+          "surface_sse": 3392.33853070659,
+          "surface_rmse": 6.173828898371429,
+          "forward_peak": 11.474547100502225,
+          "backward_peak": 11.506255893953526
+        },
+        "gapfill": {
+          "n": 89,
+          "sse": 1239.8062856197357,
+          "rmse": 3.732346139306018,
+          "peak": 8.475045823505042,
+          "outliers": 30,
+          "surface_sse": 1195.1308893365133,
+          "surface_rmse": 3.6644831775896076,
+          "forward_peak": 8.466270088833555,
+          "backward_peak": 8.379647897954353
+        },
+        "base": {
+          "n": 89,
+          "sse": 2756.498497247696,
+          "rmse": 5.56523972776575,
+          "peak": 11.884477718129043,
+          "outliers": 41,
+          "surface_sse": 2727.9481012070173,
+          "surface_rmse": 5.536343762877537,
+          "forward_peak": 11.876399939325008,
+          "backward_peak": 11.85266132157048
+        }
+      },
+      "hidden": 89,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/04-PHercMAN5.png"
+    },
+    {
+      "index": 5,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 591,
+      "y": 1163,
+      "shape": "disc5",
+      "target": 0.4,
+      "rank": 596214,
+      "count": 1490535,
+      "variation": 0.004394723237455267,
+      "slot": 5,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.7929693371769306,
+      "gapfill_offset": 6.722346216860894,
+      "gapfill_alignment": 0.9617701676134485,
+      "vc_unit": 19.70647357798115,
+      "volume": "v0",
+      "chunks": [
+        "219/57/49",
+        "219/57/50",
+        "219/58/48",
+        "219/58/49",
+        "219/58/50",
+        "220/57/49",
+        "220/57/50",
+        "220/58/48",
+        "220/58/49",
+        "220/58/50",
+        "221/58/49",
+        "221/58/50"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 89,
+          "sse": 3806.9968314170837,
+          "rmse": 6.540278686479741,
+          "peak": 10.528111077761142,
+          "outliers": 64,
+          "surface_sse": 585.9881921973074,
+          "surface_rmse": 2.5659573244660523,
+          "forward_peak": 7.001486488243653,
+          "backward_peak": 6.728123908963071
+        },
+        "gapfill": {
+          "n": 89,
+          "sse": 834.7435307502747,
+          "rmse": 3.0625382928131537,
+          "peak": 7.110456547893991,
+          "outliers": 17,
+          "surface_sse": 801.8115415032729,
+          "surface_rmse": 3.00151935590244,
+          "forward_peak": 7.109036092698414,
+          "backward_peak": 6.781601821247887
+        },
+        "base": {
+          "n": 89,
+          "sse": 512.5460646152496,
+          "rmse": 2.3997801037259143,
+          "peak": 5.340648554196991,
+          "outliers": 10,
+          "surface_sse": 510.5775881390131,
+          "surface_rmse": 2.3951673914410696,
+          "forward_peak": 5.339115693690325,
+          "backward_peak": 5.3223035032494055
+        }
+      },
+      "hidden": 89,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/05-PHercMAN5.png"
+    },
+    {
+      "index": 6,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 779,
+      "y": 1053,
+      "shape": "gap3",
+      "target": 0.995,
+      "rank": 1484745,
+      "count": 1492207,
+      "variation": 0.2736584339828815,
+      "slot": 6,
+      "allow": {
+        "vc": true,
+        "gapfill": false
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "gapfill_support": 0.21477578301161954,
+      "gapfill_offset": 8.822693585050558,
+      "gapfill_alignment": 0.9627785304068315,
+      "vc_unit": 28.493484522985796,
+      "volume": "v0",
+      "chunks": [
+        "198/55/18",
+        "198/55/19",
+        "198/55/20",
+        "198/55/21",
+        "198/56/18",
+        "198/56/19",
+        "199/55/18",
+        "199/55/19",
+        "199/55/20",
+        "199/55/21",
+        "199/56/18",
+        "199/56/19",
+        "200/55/18",
+        "200/55/19",
+        "200/55/20",
+        "200/56/18",
+        "200/56/19"
+      ],
+      "base_reasons": [
+        "median observed edge outside [16,24] voxels"
+      ],
+      "base_pitch": 28.493484522985796,
+      "scores": {
+        "vc": {
+          "n": 73,
+          "sse": 16785.069473981857,
+          "rmse": 15.163523948861513,
+          "peak": 32.928163200385946,
+          "outliers": 52,
+          "surface_sse": 13615.83990160769,
+          "surface_rmse": 13.657172284793939,
+          "forward_peak": 30.52302866221871,
+          "backward_peak": 30.754522953032136
+        },
+        "gapfill": {
+          "n": 73,
+          "sse": 4173.9542009830475,
+          "rmse": 7.561577534350022,
+          "peak": 16.382648836481696,
+          "outliers": 48,
+          "surface_sse": 3164.0819346120797,
+          "surface_rmse": 6.583584748856125,
+          "forward_peak": 14.361190813980198,
+          "backward_peak": 14.496130989790855
+        }
+      },
+      "hidden": 73,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "197/54/18"
+      ],
+      "image": null
+    },
+    {
+      "index": 7,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 600,
+      "y": 147,
+      "shape": "gap3",
+      "target": 0.9,
+      "rank": 1342985,
+      "count": 1492207,
+      "variation": 0.053333369511174844,
+      "slot": 7,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": false
+      },
+      "gapfill_note": "quality: Correction exceeds nine voxels",
+      "gapfill_support": 0.7035445233193909,
+      "gapfill_offset": 11.484918743026427,
+      "gapfill_alignment": 0.8836740114832493,
+      "vc_unit": 19.49900798841892,
+      "volume": "v0",
+      "chunks": [
+        "64/50/65",
+        "64/50/66",
+        "64/50/67",
+        "65/50/65",
+        "65/50/66",
+        "65/50/67",
+        "66/50/66",
+        "66/50/67"
+      ],
+      "base_reasons": [
+        "visible rim prediction error"
+      ],
+      "scores": {
+        "vc": {
+          "n": 73,
+          "sse": 7318.705071210861,
+          "rmse": 10.012803496134516,
+          "peak": 25.77761569214247,
+          "outliers": 39,
+          "surface_sse": 5905.482836381268,
+          "surface_rmse": 8.994277355958497,
+          "forward_peak": 20.000758772285952,
+          "backward_peak": 24.742616521669735
+        },
+        "gapfill": {
+          "n": 73,
+          "sse": 3404.5983901023865,
+          "rmse": 6.829226465053828,
+          "peak": 24.940198714046634,
+          "outliers": 32,
+          "surface_sse": 2365.986805140931,
+          "surface_rmse": 5.693046473779702,
+          "forward_peak": 17.10985368832113,
+          "backward_peak": 20.59290351267127
+        },
+        "base": {
+          "n": 73,
+          "sse": 2612.456974029541,
+          "rmse": 5.982230506760928,
+          "peak": 17.547609064198294,
+          "outliers": 29,
+          "surface_sse": 2061.833572856661,
+          "surface_rmse": 5.314536246803139,
+          "forward_peak": 11.704844235051992,
+          "backward_peak": 16.453641205643915
+        }
+      },
+      "hidden": 73,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/07-PHercMAN5.png"
+    },
+    {
+      "index": 8,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 1375,
+      "y": 794,
+      "shape": "gap3",
+      "target": 0.4,
+      "rank": 596882,
+      "count": 1492207,
+      "variation": 0.004224742630324019,
+      "slot": 8,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.7157433246482916,
+      "gapfill_offset": 6.9251084731443155,
+      "gapfill_alignment": 0.9818049791601707,
+      "vc_unit": 18.91513949656141,
+      "volume": "v0",
+      "chunks": [
+        "159/106/81",
+        "159/107/80",
+        "159/107/81",
+        "159/108/80",
+        "160/106/81",
+        "160/107/80",
+        "160/107/81"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 73,
+          "sse": 545.132227897644,
+          "rmse": 2.732684534614479,
+          "peak": 7.099396395210692,
+          "outliers": 12,
+          "surface_sse": 481.65615743823105,
+          "surface_rmse": 2.568662989562541,
+          "forward_peak": 6.9724144886377974,
+          "backward_peak": 6.96631389780031
+        },
+        "gapfill": {
+          "n": 73,
+          "sse": 387.832426071167,
+          "rmse": 2.304945326874154,
+          "peak": 6.712588940817925,
+          "outliers": 7,
+          "surface_sse": 373.8858666670777,
+          "surface_rmse": 2.263122665901889,
+          "forward_peak": 6.712519827490851,
+          "backward_peak": 6.244028826316763
+        },
+        "base": {
+          "n": 73,
+          "sse": 238.41677474975586,
+          "rmse": 1.8072031473384724,
+          "peak": 4.347860792477625,
+          "outliers": 4,
+          "surface_sse": 234.2266525296418,
+          "surface_rmse": 1.7912521545633853,
+          "forward_peak": 4.302218904918374,
+          "backward_peak": 4.316337357073284
+        }
+      },
+      "hidden": 73,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/08-PHercMAN5.png"
+    },
+    {
+      "index": 9,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 285,
+      "y": 1081,
+      "shape": "square3",
+      "target": 0.995,
+      "rank": 1494458,
+      "count": 1501968,
+      "variation": 0.20411054459644962,
+      "slot": 9,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": true
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "gapfill_support": 0.384508134322415,
+      "gapfill_offset": 6.975503788762452,
+      "gapfill_alignment": 0.9719910647651788,
+      "vc_unit": 19.697868160172614,
+      "volume": "v0",
+      "chunks": [
+        "213/64/95",
+        "213/65/95",
+        "214/64/95",
+        "214/65/95",
+        "214/66/95"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 49,
+          "sse": 3778.5701065063477,
+          "rmse": 8.781439269447047,
+          "peak": 17.055578819256276,
+          "outliers": 34,
+          "surface_sse": 3008.108859499343,
+          "surface_rmse": 7.835175602657313,
+          "forward_peak": 16.665706408853037,
+          "backward_peak": 16.182867187770125
+        },
+        "gapfill": {
+          "n": 49,
+          "sse": 1599.2444477081299,
+          "rmse": 5.71293635444697,
+          "peak": 16.95416366278371,
+          "outliers": 17,
+          "surface_sse": 1256.8758189627456,
+          "surface_rmse": 5.064634924415288,
+          "forward_peak": 13.37528773725483,
+          "backward_peak": 16.202546608112776
+        },
+        "base": {
+          "n": 49,
+          "sse": 236.29508018493652,
+          "rmse": 2.195984648216555,
+          "peak": 5.929447938203664,
+          "outliers": 6,
+          "surface_sse": 220.63885164683603,
+          "surface_rmse": 2.121988149608354,
+          "forward_peak": 5.9273575709239035,
+          "backward_peak": 5.818002399738025
+        }
+      },
+      "hidden": 49,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/09-PHercMAN5.png"
+    },
+    {
+      "index": 10,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 1225,
+      "y": 80,
+      "shape": "square3",
+      "target": 0.9,
+      "rank": 1351770,
+      "count": 1501968,
+      "variation": 0.038518024905532244,
+      "slot": 10,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": false
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "gapfill_support": 0.14915081295863425,
+      "gapfill_offset": 6.809813645876425,
+      "gapfill_alignment": 0.9790715288491465,
+      "vc_unit": 20.346466000347778,
+      "volume": "v0",
+      "chunks": [
+        "51/100/75",
+        "51/99/75",
+        "52/100/75",
+        "52/99/75",
+        "53/100/75",
+        "53/99/75"
+      ],
+      "base_reasons": [
+        "low CT support"
+      ],
+      "scores": {
+        "vc": {
+          "n": 49,
+          "sse": 571.5960364341736,
+          "rmse": 3.4154392445702326,
+          "peak": 6.648728629886704,
+          "outliers": 12,
+          "surface_sse": 528.9740354762114,
+          "surface_rmse": 3.2856336495577767,
+          "forward_peak": 6.632991039340046,
+          "backward_peak": 6.554774407500751
+        },
+        "gapfill": {
+          "n": 49,
+          "sse": 654.1371643543243,
+          "rmse": 3.653729334262109,
+          "peak": 9.485989227430359,
+          "outliers": 11,
+          "surface_sse": 605.3003679835651,
+          "surface_rmse": 3.514693263196445,
+          "forward_peak": 8.947486060917877,
+          "backward_peak": 9.066526619564778
+        },
+        "base": {
+          "n": 49,
+          "sse": 548.7753727436066,
+          "rmse": 3.346565015494357,
+          "peak": 8.8978320712069,
+          "outliers": 10,
+          "surface_sse": 519.4762827505417,
+          "surface_rmse": 3.2560031926930573,
+          "forward_peak": 8.40524242081102,
+          "backward_peak": 8.880861504827589
+        }
+      },
+      "hidden": 49,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/10-PHercMAN5.png"
+    },
+    {
+      "index": 11,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 1267,
+      "y": 233,
+      "shape": "square3",
+      "target": 0.4,
+      "rank": 600787,
+      "count": 1501968,
+      "variation": 0.002080455011896909,
+      "slot": 11,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": false
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "gapfill_support": 0.16928485295400755,
+      "gapfill_offset": 7.226022447156992,
+      "gapfill_alignment": 0.969377666126354,
+      "vc_unit": 20.793722691932224,
+      "volume": "v0",
+      "chunks": [
+        "75/108/74",
+        "75/108/75",
+        "75/109/74",
+        "75/109/75",
+        "76/108/74",
+        "76/109/74",
+        "76/109/75"
+      ],
+      "base_reasons": [
+        "low CT support"
+      ],
+      "scores": {
+        "vc": {
+          "n": 49,
+          "sse": 335.53278064727783,
+          "rmse": 2.616793413380543,
+          "peak": 4.459424191412779,
+          "outliers": 2,
+          "surface_sse": 59.78321461592355,
+          "surface_rmse": 1.1045657990389721,
+          "forward_peak": 2.316951756493866,
+          "backward_peak": 2.1798047258826667
+        },
+        "gapfill": {
+          "n": 49,
+          "sse": 254.470064163208,
+          "rmse": 2.278873979748699,
+          "peak": 7.503648887561812,
+          "outliers": 4,
+          "surface_sse": 223.92117785759106,
+          "surface_rmse": 2.1377137217778643,
+          "forward_peak": 7.4927779270752675,
+          "backward_peak": 6.833982962209398
+        },
+        "base": {
+          "n": 49,
+          "sse": 106.56775760650635,
+          "rmse": 1.4747380092922098,
+          "peak": 3.4065235273096612,
+          "outliers": 0,
+          "surface_sse": 93.36864361452353,
+          "surface_rmse": 1.3803921626644287,
+          "forward_peak": 3.227340418101509,
+          "backward_peak": 3.2085414861647035
+        }
+      },
+      "hidden": 49,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "74/110/73",
+        "75/110/73"
+      ],
+      "image": "figures/11-PHercMAN5.png"
+    },
+    {
+      "index": 12,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 1314,
+      "y": 941,
+      "shape": "gap2",
+      "target": 0.995,
+      "rank": 1495801,
+      "count": 1503319,
+      "variation": 0.19135948460681595,
+      "slot": 12,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": false
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "gapfill_support": 0.13811151448615092,
+      "gapfill_offset": 7.709438857085431,
+      "gapfill_alignment": 0.9870098545197231,
+      "vc_unit": 23.031831524364257,
+      "volume": "v0",
+      "chunks": [
+        "182/112/73",
+        "182/112/74",
+        "182/113/73",
+        "183/112/73",
+        "183/112/74",
+        "183/113/73"
+      ],
+      "base_reasons": [
+        "low CT support"
+      ],
+      "scores": {
+        "vc": {
+          "n": 25,
+          "sse": 208.53738689422607,
+          "rmse": 2.8881647244866495,
+          "peak": 5.245147006117531,
+          "outliers": 5,
+          "surface_sse": 163.9688389730539,
+          "surface_rmse": 2.561006356673516,
+          "forward_peak": 5.060944671088667,
+          "backward_peak": 4.979321251970374
+        },
+        "gapfill": {
+          "n": 25,
+          "sse": 450.93659591674805,
+          "rmse": 4.2470535476574724,
+          "peak": 10.268138374599927,
+          "outliers": 7,
+          "surface_sse": 388.84067638739475,
+          "surface_rmse": 3.94380869915058,
+          "forward_peak": 10.236262992913435,
+          "backward_peak": 8.9529108096487
+        },
+        "base": {
+          "n": 25,
+          "sse": 206.12114429473877,
+          "rmse": 2.8713839471219362,
+          "peak": 6.040867307552253,
+          "outliers": 4,
+          "surface_sse": 177.14497486029626,
+          "surface_rmse": 2.661916413866493,
+          "forward_peak": 5.764111164874477,
+          "backward_peak": 5.567021075622446
+        }
+      },
+      "hidden": 25,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/12-PHercMAN5.png"
+    },
+    {
+      "index": 13,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 286,
+      "y": 364,
+      "shape": "gap2",
+      "target": 0.9,
+      "rank": 1352986,
+      "count": 1503319,
+      "variation": 0.03579057820311626,
+      "slot": 13,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": false
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "gapfill_support": 0.13081669227859016,
+      "gapfill_offset": 4.879529217512511,
+      "gapfill_alignment": 0.986241932397976,
+      "vc_unit": 21.603970462076116,
+      "volume": "v0",
+      "chunks": [
+        "100/54/107",
+        "100/54/108",
+        "101/53/108",
+        "101/54/107",
+        "101/54/108"
+      ],
+      "base_reasons": [
+        "low CT support"
+      ],
+      "scores": {
+        "vc": {
+          "n": 25,
+          "sse": 0.8291356563568115,
+          "rmse": 0.18211377282971342,
+          "peak": 0.6522028422504575,
+          "outliers": 0,
+          "surface_sse": 0.8276157689493783,
+          "surface_rmse": 0.18194678001540762,
+          "forward_peak": 0.6518979554017338,
+          "backward_peak": 0.6511550722457764
+        },
+        "gapfill": {
+          "n": 25,
+          "sse": 68.2375476360321,
+          "rmse": 1.6521204270395315,
+          "peak": 4.900151854711648,
+          "outliers": 1,
+          "surface_sse": 65.57739491516116,
+          "surface_rmse": 1.6195974180661215,
+          "forward_peak": 4.900074852147279,
+          "backward_peak": 4.701306210300679
+        },
+        "base": {
+          "n": 25,
+          "sse": 0.5861029624938965,
+          "rmse": 0.15311472332782325,
+          "peak": 0.358615570401781,
+          "outliers": 0,
+          "surface_sse": 0.5330747394824089,
+          "surface_rmse": 0.14602393495347385,
+          "forward_peak": 0.3572234697716016,
+          "backward_peak": 0.3569620161921537
+        }
+      },
+      "hidden": 25,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "102/53/107"
+      ],
+      "image": "figures/13-PHercMAN5.png"
+    },
+    {
+      "index": 14,
+      "name": "PHercMAN5",
+      "mesh": 0,
+      "x": 356,
+      "y": 947,
+      "shape": "gap2",
+      "target": 0.4,
+      "rank": 601327,
+      "count": 1503319,
+      "variation": 0.0018155584432163474,
+      "slot": 14,
+      "allow": {
+        "vc": true,
+        "gapfill": false
+      },
+      "gapfill_note": "quality: Correction exceeds nine voxels",
+      "gapfill_support": 0.5949617317954963,
+      "gapfill_offset": 11.274519260245592,
+      "gapfill_alignment": 0.9677462948083602,
+      "vc_unit": 24.885091416756495,
+      "volume": "v0",
+      "chunks": [
+        "195/50/91",
+        "195/50/92",
+        "196/50/91",
+        "196/50/92",
+        "197/50/92"
+      ],
+      "base_reasons": [
+        "median observed edge outside [16,24] voxels"
+      ],
+      "base_pitch": 24.885091416756495,
+      "scores": {
+        "vc": {
+          "n": 25,
+          "sse": 5.256455183029175,
+          "rmse": 0.45853921023306937,
+          "peak": 0.8596647294362746,
+          "outliers": 0,
+          "surface_sse": 4.7674149095160825,
+          "surface_rmse": 0.4366882141535804,
+          "forward_peak": 0.8166847666613964,
+          "backward_peak": 0.8172507959344133
+        },
+        "gapfill": {
+          "n": 25,
+          "sse": 732.8021473884583,
+          "rmse": 5.414063713657083,
+          "peak": 11.23673708387151,
+          "outliers": 14,
+          "surface_sse": 708.1483592406569,
+          "surface_rmse": 5.322211417223697,
+          "forward_peak": 11.236532511278515,
+          "backward_peak": 10.710382716683238
+        }
+      },
+      "hidden": 25,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": null
+    },
+    {
+      "index": 15,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 372,
+      "y": 623,
+      "shape": "gap5",
+      "target": 0.995,
+      "rank": 142791,
+      "count": 143510,
+      "variation": 0.20582670548931126,
+      "slot": 0,
+      "allow": {
+        "vc": true,
+        "gapfill": false
+      },
+      "gapfill_note": "quality: Correction exceeds nine voxels",
+      "gapfill_support": 0.6064416276088255,
+      "gapfill_offset": 9.840045231755047,
+      "gapfill_alignment": 0.9055974124770825,
+      "vc_unit": 25.071216785673084,
+      "volume": "v1",
+      "chunks": [
+        "27/49/37",
+        "27/49/38",
+        "27/49/39",
+        "28/48/35",
+        "28/48/36",
+        "28/48/37",
+        "28/48/38",
+        "28/49/37",
+        "28/49/38",
+        "28/49/39",
+        "29/48/35",
+        "29/48/36",
+        "29/48/37",
+        "29/48/38",
+        "29/49/37",
+        "29/49/38",
+        "30/48/36"
+      ],
+      "base_reasons": [
+        "median observed edge outside [16,24] voxels"
+      ],
+      "base_pitch": 25.071216785673084,
+      "scores": {
+        "vc": {
+          "n": 137,
+          "sse": 111428.86757928133,
+          "rmse": 28.5192811688674,
+          "peak": 51.93012155300072,
+          "outliers": 137,
+          "surface_sse": 67725.60490151201,
+          "surface_rmse": 22.23392635215234,
+          "forward_peak": 50.63437900490896,
+          "backward_peak": 41.09610568763099
+        },
+        "gapfill": {
+          "n": 137,
+          "sse": 4578.928093314171,
+          "rmse": 5.781248377116629,
+          "peak": 14.741326295313476,
+          "outliers": 75,
+          "surface_sse": 2270.5237574929697,
+          "surface_rmse": 4.071015366353629,
+          "forward_peak": 13.413449236028871,
+          "backward_peak": 13.2004346084105
+        }
+      },
+      "hidden": 137,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "29/49/35"
+      ],
+      "image": null
+    },
+    {
+      "index": 16,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 314,
+      "y": 604,
+      "shape": "gap5",
+      "target": 0.9,
+      "rank": 129158,
+      "count": 143510,
+      "variation": 0.04059415077544004,
+      "slot": 1,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.7644878630243518,
+      "gapfill_offset": 6.3025684465840355,
+      "gapfill_alignment": 0.973290876264677,
+      "vc_unit": 20.067015928422933,
+      "volume": "v1",
+      "chunks": [
+        "27/51/46",
+        "27/51/47",
+        "27/52/48",
+        "28/51/46",
+        "28/51/47",
+        "28/52/47",
+        "28/52/48",
+        "28/52/49",
+        "29/51/46",
+        "29/51/47",
+        "29/51/48",
+        "29/52/47",
+        "29/52/48",
+        "29/52/49"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 137,
+          "sse": 12569.523044884205,
+          "rmse": 9.578535555778627,
+          "peak": 22.92903926004538,
+          "outliers": 89,
+          "surface_sse": 11402.208705337716,
+          "surface_rmse": 9.1229272039674,
+          "forward_peak": 21.999870451847066,
+          "backward_peak": 22.20517876008015
+        },
+        "gapfill": {
+          "n": 137,
+          "sse": 2589.8533136844635,
+          "rmse": 4.347877503566307,
+          "peak": 11.991989193746038,
+          "outliers": 39,
+          "surface_sse": 2181.8384856328207,
+          "surface_rmse": 3.9907177753235525,
+          "forward_peak": 11.480323580853973,
+          "backward_peak": 11.862080131403971
+        },
+        "base": {
+          "n": 137,
+          "sse": 2435.389147043228,
+          "rmse": 4.216226170060597,
+          "peak": 11.740950450087457,
+          "outliers": 38,
+          "surface_sse": 2089.479434381256,
+          "surface_rmse": 3.9053392558794195,
+          "forward_peak": 11.329970526017886,
+          "backward_peak": 11.638218337663423
+        }
+      },
+      "hidden": 137,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/16-PHercMANBp.png"
+    },
+    {
+      "index": 17,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 302,
+      "y": 435,
+      "shape": "gap5",
+      "target": 0.4,
+      "rank": 57404,
+      "count": 143510,
+      "variation": 0.012609012369742212,
+      "slot": 2,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.9119539253189842,
+      "gapfill_offset": 6.946518428202787,
+      "gapfill_alignment": 0.9618050917301058,
+      "vc_unit": 19.699760095229607,
+      "volume": "v1",
+      "chunks": [
+        "52/55/52",
+        "52/55/53",
+        "52/56/52",
+        "52/56/53",
+        "52/56/54",
+        "52/56/55",
+        "53/55/52",
+        "53/55/53",
+        "53/56/52",
+        "53/56/53",
+        "53/56/54",
+        "53/56/55",
+        "54/56/52",
+        "54/56/53",
+        "54/56/54"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 137,
+          "sse": 1987.2136859893799,
+          "rmse": 3.8085705175017823,
+          "peak": 9.271825018716857,
+          "outliers": 38,
+          "surface_sse": 1621.1883943255446,
+          "surface_rmse": 3.4399842920256973,
+          "forward_peak": 8.90294029166256,
+          "backward_peak": 8.964344903006195
+        },
+        "gapfill": {
+          "n": 137,
+          "sse": 729.7854731082916,
+          "rmse": 2.3080080726817602,
+          "peak": 6.87195321975746,
+          "outliers": 12,
+          "surface_sse": 624.5387321332357,
+          "surface_rmse": 2.1351058233457496,
+          "forward_peak": 6.867049217591746,
+          "backward_peak": 6.325702720387268
+        },
+        "base": {
+          "n": 137,
+          "sse": 425.97703552246094,
+          "rmse": 1.7633268066842425,
+          "peak": 4.832238010186172,
+          "outliers": 6,
+          "surface_sse": 336.9661677075575,
+          "surface_rmse": 1.5683134455710102,
+          "forward_peak": 4.60299956450109,
+          "backward_peak": 4.780070583605275
+        }
+      },
+      "hidden": 137,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "51/57/52",
+        "51/57/53",
+        "52/57/52"
+      ],
+      "image": "figures/17-PHercMANBp.png"
+    },
+    {
+      "index": 18,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 259,
+      "y": 444,
+      "shape": "disc5",
+      "target": 0.995,
+      "rank": 146999,
+      "count": 147739,
+      "variation": 0.2079239046636252,
+      "slot": 3,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": false
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.7412584617217256,
+      "gapfill_offset": 7.863455261245866,
+      "gapfill_alignment": 0.9409215204943492,
+      "vc_unit": 19.53448677403265,
+      "volume": "v1",
+      "chunks": [
+        "50/57/59",
+        "50/57/60",
+        "50/58/60",
+        "50/58/61",
+        "51/57/59",
+        "51/57/60",
+        "51/58/60",
+        "51/58/61"
+      ],
+      "base_reasons": [
+        "irregular grid",
+        "visible rim prediction error",
+        "variable curvature over unsupported span"
+      ],
+      "scores": {
+        "vc": {
+          "n": 89,
+          "sse": 21532.662952661514,
+          "rmse": 15.554421659964477,
+          "peak": 32.5257923557489,
+          "outliers": 74,
+          "surface_sse": 17552.689591347196,
+          "surface_rmse": 14.043547677259177,
+          "forward_peak": 32.318309623301076,
+          "backward_peak": 30.013289921480556
+        },
+        "gapfill": {
+          "n": 89,
+          "sse": 1240.5182206630707,
+          "rmse": 3.733417599699017,
+          "peak": 13.190289342496111,
+          "outliers": 22,
+          "surface_sse": 578.7048415112821,
+          "surface_rmse": 2.5499610957844836,
+          "forward_peak": 8.458564277422575,
+          "backward_peak": 8.263400564530814
+        },
+        "base": {
+          "n": 89,
+          "sse": 1209.158989906311,
+          "rmse": 3.6859267581387245,
+          "peak": 10.814823937254976,
+          "outliers": 32,
+          "surface_sse": 417.8537639847848,
+          "surface_rmse": 2.166791663309741,
+          "forward_peak": 5.660375163194407,
+          "backward_peak": 8.263400564530814
+        }
+      },
+      "hidden": 89,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/18-PHercMANBp.png"
+    },
+    {
+      "index": 19,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 332,
+      "y": 189,
+      "shape": "disc5",
+      "target": 0.9,
+      "rank": 132964,
+      "count": 147739,
+      "variation": 0.03731204852164127,
+      "slot": 4,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": true
+      },
+      "gapfill_note": "quality: Correction exceeds nine voxels",
+      "gapfill_support": 0.683071992331443,
+      "gapfill_offset": 11.00274742439074,
+      "gapfill_alignment": 0.948448169179281,
+      "vc_unit": 20.04741061439857,
+      "volume": "v1",
+      "chunks": [
+        "90/61/55",
+        "90/61/56",
+        "90/62/56",
+        "90/62/57",
+        "91/61/55",
+        "91/61/56",
+        "91/62/55",
+        "91/62/56",
+        "91/62/57",
+        "92/62/55",
+        "92/62/56"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 89,
+          "sse": 5171.707074165344,
+          "rmse": 7.622930423993703,
+          "peak": 17.1194526500305,
+          "outliers": 47,
+          "surface_sse": 4885.892370390598,
+          "surface_rmse": 7.40929599105343,
+          "forward_peak": 16.878917153365773,
+          "backward_peak": 16.956528596690763
+        },
+        "gapfill": {
+          "n": 89,
+          "sse": 775.2796316146851,
+          "rmse": 2.9514415286083873,
+          "peak": 9.81991337198012,
+          "outliers": 12,
+          "surface_sse": 689.407163375425,
+          "surface_rmse": 2.7831902383945413,
+          "forward_peak": 9.815500491536167,
+          "backward_peak": 8.152603552502578
+        },
+        "base": {
+          "n": 89,
+          "sse": 534.4025368690491,
+          "rmse": 2.4504127991359113,
+          "peak": 5.958938363396806,
+          "outliers": 12,
+          "surface_sse": 504.16816068915466,
+          "surface_rmse": 2.3800862997505288,
+          "forward_peak": 5.681111047036339,
+          "backward_peak": 5.687532519894564
+        }
+      },
+      "hidden": 89,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "89/63/54",
+        "89/63/55",
+        "90/63/54"
+      ],
+      "image": "figures/19-PHercMANBp.png"
+    },
+    {
+      "index": 20,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 415,
+      "y": 458,
+      "shape": "disc5",
+      "target": 0.4,
+      "rank": 59096,
+      "count": 147739,
+      "variation": 0.0106168475992372,
+      "slot": 5,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.8033437627822659,
+      "gapfill_offset": 7.565000056023211,
+      "gapfill_alignment": 0.9790309834306633,
+      "vc_unit": 20.58102196162508,
+      "volume": "v1",
+      "chunks": [
+        "52/48/37",
+        "52/48/38",
+        "52/49/37",
+        "52/49/38",
+        "53/48/37",
+        "53/48/38",
+        "53/49/37",
+        "53/49/38",
+        "54/48/37",
+        "54/48/38",
+        "54/49/37",
+        "54/49/38"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 89,
+          "sse": 8324.561769485474,
+          "rmse": 9.671318519433179,
+          "peak": 22.23470647139912,
+          "outliers": 56,
+          "surface_sse": 7845.402293170501,
+          "surface_rmse": 9.388854432981347,
+          "forward_peak": 21.8111615349414,
+          "backward_peak": 21.241552084494053
+        },
+        "gapfill": {
+          "n": 89,
+          "sse": 358.19783067703247,
+          "rmse": 2.00616418239092,
+          "peak": 5.542775898778315,
+          "outliers": 8,
+          "surface_sse": 337.8209427045181,
+          "surface_rmse": 1.9482661340957113,
+          "forward_peak": 5.528255301864126,
+          "backward_peak": 5.055756134422838
+        },
+        "base": {
+          "n": 89,
+          "sse": 74.40670132637024,
+          "rmse": 0.9143469538319073,
+          "peak": 2.1671944550043016,
+          "outliers": 0,
+          "surface_sse": 71.35392362061198,
+          "surface_rmse": 0.89539347712795,
+          "forward_peak": 2.160710877968623,
+          "backward_peak": 2.1541236904894228
+        }
+      },
+      "hidden": 89,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "52/50/36",
+        "53/50/36",
+        "54/50/36",
+        "55/50/36"
+      ],
+      "image": "figures/20-PHercMANBp.png"
+    },
+    {
+      "index": 21,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 210,
+      "y": 159,
+      "shape": "gap3",
+      "target": 0.995,
+      "rank": 147134,
+      "count": 147874,
+      "variation": 0.21444233749583785,
+      "slot": 6,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": false
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.5914707433422843,
+      "gapfill_offset": 8.176545618580601,
+      "gapfill_alignment": 0.9738479572634284,
+      "vc_unit": 19.737305388116297,
+      "volume": "v1",
+      "chunks": [
+        "91/70/72",
+        "91/70/73",
+        "91/71/72",
+        "91/71/73",
+        "92/70/72",
+        "92/70/73",
+        "92/71/72",
+        "92/71/73"
+      ],
+      "base_reasons": [
+        "visible rim prediction error"
+      ],
+      "scores": {
+        "vc": {
+          "n": 73,
+          "sse": 7921.732438087463,
+          "rmse": 10.417143692660042,
+          "peak": 31.271029880692996,
+          "outliers": 43,
+          "surface_sse": 5846.504002009005,
+          "surface_rmse": 8.949251137270178,
+          "forward_peak": 23.19295005459962,
+          "backward_peak": 28.86831201977496
+        },
+        "gapfill": {
+          "n": 73,
+          "sse": 8893.202571868896,
+          "rmse": 11.03742237867734,
+          "peak": 32.87686729204659,
+          "outliers": 43,
+          "surface_sse": 6121.83788376303,
+          "surface_rmse": 9.157553872528442,
+          "forward_peak": 24.583663235842245,
+          "backward_peak": 29.88647643007213
+        },
+        "base": {
+          "n": 73,
+          "sse": 9138.518600463867,
+          "rmse": 11.188618605874641,
+          "peak": 31.43754680774154,
+          "outliers": 40,
+          "surface_sse": 6539.067797090542,
+          "surface_rmse": 9.464474163577242,
+          "forward_peak": 24.049771936039395,
+          "backward_peak": 28.246040527366944
+        }
+      },
+      "hidden": 73,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "90/71/71",
+        "90/72/71",
+        "90/72/72",
+        "90/72/73",
+        "90/72/74",
+        "91/72/71",
+        "91/72/72",
+        "91/72/73",
+        "91/72/74",
+        "92/72/71",
+        "92/72/72",
+        "92/72/73",
+        "92/72/74",
+        "93/71/74",
+        "93/72/74"
+      ],
+      "image": "figures/21-PHercMANBp.png"
+    },
+    {
+      "index": 22,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 345,
+      "y": 357,
+      "shape": "gap3",
+      "target": 0.9,
+      "rank": 133086,
+      "count": 147874,
+      "variation": 0.037238891017557285,
+      "slot": 7,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.8571812601948097,
+      "gapfill_offset": 6.343731758643748,
+      "gapfill_alignment": 0.9783209639299689,
+      "vc_unit": 19.544463578370177,
+      "volume": "v1",
+      "chunks": [
+        "65/54/50",
+        "65/54/51",
+        "65/55/50",
+        "65/55/51",
+        "66/54/50",
+        "66/54/51",
+        "66/55/50",
+        "66/55/51",
+        "66/55/52",
+        "67/54/50",
+        "67/55/50",
+        "67/55/51",
+        "67/55/52"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 73,
+          "sse": 8821.000931024551,
+          "rmse": 10.9925260605612,
+          "peak": 21.16869932336995,
+          "outliers": 55,
+          "surface_sse": 7510.0775930149675,
+          "surface_rmse": 10.142868196263835,
+          "forward_peak": 21.049150329943934,
+          "backward_peak": 20.518581850763795
+        },
+        "gapfill": {
+          "n": 73,
+          "sse": 692.9897036552429,
+          "rmse": 3.0810728065258237,
+          "peak": 6.605956020689275,
+          "outliers": 12,
+          "surface_sse": 389.4331933061728,
+          "surface_rmse": 2.309697226514062,
+          "forward_peak": 6.054513698755796,
+          "backward_peak": 6.055976175457714
+        },
+        "base": {
+          "n": 73,
+          "sse": 676.3734383583069,
+          "rmse": 3.0439102428541074,
+          "peak": 6.181029606854243,
+          "outliers": 17,
+          "surface_sse": 316.94391732007284,
+          "surface_rmse": 2.0836740382159693,
+          "forward_peak": 4.722067146822234,
+          "backward_peak": 4.716766001193336
+        }
+      },
+      "hidden": 73,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/22-PHercMANBp.png"
+    },
+    {
+      "index": 23,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 384,
+      "y": 233,
+      "shape": "gap3",
+      "target": 0.4,
+      "rank": 59149,
+      "count": 147874,
+      "variation": 0.010498771087672942,
+      "slot": 8,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.863874589364946,
+      "gapfill_offset": 5.68435288827971,
+      "gapfill_alignment": 0.9794572913656567,
+      "vc_unit": 20.036017209194725,
+      "volume": "v1",
+      "chunks": [
+        "85/57/47",
+        "85/57/48",
+        "85/57/49",
+        "86/57/47",
+        "86/57/48",
+        "86/57/49",
+        "86/58/48",
+        "86/58/49",
+        "87/57/47",
+        "87/57/48",
+        "87/58/48"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 73,
+          "sse": 1990.9221413135529,
+          "rmse": 5.222346794822337,
+          "peak": 11.692396810866219,
+          "outliers": 30,
+          "surface_sse": 1915.2819319897053,
+          "surface_rmse": 5.122181058336333,
+          "forward_peak": 11.43571101428444,
+          "backward_peak": 11.517590273880145
+        },
+        "gapfill": {
+          "n": 73,
+          "sse": 197.04820919036865,
+          "rmse": 1.6429517755717498,
+          "peak": 5.612985623086921,
+          "outliers": 3,
+          "surface_sse": 187.36824113595804,
+          "surface_rmse": 1.6020887100092651,
+          "forward_peak": 5.562753226532893,
+          "backward_peak": 5.452816541562498
+        },
+        "base": {
+          "n": 73,
+          "sse": 113.48309516906738,
+          "rmse": 1.2468211369404478,
+          "peak": 3.2394559820887747,
+          "outliers": 0,
+          "surface_sse": 109.6637024941827,
+          "surface_rmse": 1.225660026239051,
+          "forward_peak": 3.202325958096198,
+          "backward_peak": 3.228299013333278
+        }
+      },
+      "hidden": 73,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "85/58/46",
+        "86/58/46"
+      ],
+      "image": "figures/23-PHercMANBp.png"
+    },
+    {
+      "index": 24,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 252,
+      "y": 547,
+      "shape": "square3",
+      "target": 0.995,
+      "rank": 151118,
+      "count": 151879,
+      "variation": 0.2076396465281296,
+      "slot": 9,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": false
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.8699733067640028,
+      "gapfill_offset": 4.679088124499211,
+      "gapfill_alignment": 0.9725686353029868,
+      "vc_unit": 20.881250519282936,
+      "volume": "v1",
+      "chunks": [
+        "35/55/58",
+        "35/55/59",
+        "35/56/58",
+        "35/56/59",
+        "36/55/58",
+        "36/55/59",
+        "36/56/58",
+        "36/56/59"
+      ],
+      "base_reasons": [
+        "irregular grid",
+        "visible rim prediction error",
+        "variable curvature over unsupported span"
+      ],
+      "scores": {
+        "vc": {
+          "n": 49,
+          "sse": 3247.7209255695343,
+          "rmse": 8.14125413490908,
+          "peak": 17.878057645161757,
+          "outliers": 40,
+          "surface_sse": 1959.3146518661335,
+          "surface_rmse": 6.32344947820337,
+          "forward_peak": 15.745251140399215,
+          "backward_peak": 13.508481097981257
+        },
+        "gapfill": {
+          "n": 49,
+          "sse": 655.4842755794525,
+          "rmse": 3.6574895917645995,
+          "peak": 10.14292956763877,
+          "outliers": 12,
+          "surface_sse": 169.90602432361837,
+          "surface_rmse": 1.8621143585063396,
+          "forward_peak": 4.349938311818905,
+          "backward_peak": 4.221183322050969
+        },
+        "base": {
+          "n": 49,
+          "sse": 773.6630535125732,
+          "rmse": 3.973542740228153,
+          "peak": 11.477179378916192,
+          "outliers": 11,
+          "surface_sse": 140.4699252600748,
+          "surface_rmse": 1.6931429852711657,
+          "forward_peak": 3.9690067516496317,
+          "backward_peak": 4.061336537919048
+        }
+      },
+      "hidden": 49,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/24-PHercMANBp.png"
+    },
+    {
+      "index": 25,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 288,
+      "y": 111,
+      "shape": "square3",
+      "target": 0.9,
+      "rank": 136690,
+      "count": 151879,
+      "variation": 0.03225641610027952,
+      "slot": 10,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.9992461533859364,
+      "gapfill_offset": 4.33809937022996,
+      "gapfill_alignment": 0.9916943139216058,
+      "vc_unit": 20.054588445426997,
+      "volume": "v1",
+      "chunks": [
+        "100/69/62",
+        "100/69/63",
+        "101/68/62",
+        "101/69/62",
+        "101/69/63"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 49,
+          "sse": 792.4356546401978,
+          "rmse": 4.021461950229902,
+          "peak": 7.172664424358497,
+          "outliers": 24,
+          "surface_sse": 774.0519140563108,
+          "surface_rmse": 3.9745412109932756,
+          "forward_peak": 7.1634945285272345,
+          "backward_peak": 7.105652071879099
+        },
+        "gapfill": {
+          "n": 49,
+          "sse": 90.68703413009644,
+          "rmse": 1.3604248595837245,
+          "peak": 3.040629906959142,
+          "outliers": 0,
+          "surface_sse": 85.21292123837698,
+          "surface_rmse": 1.3187263586303524,
+          "forward_peak": 3.0017864163269325,
+          "backward_peak": 2.8931435648742996
+        },
+        "base": {
+          "n": 49,
+          "sse": 59.724952936172485,
+          "rmse": 1.1040274410240591,
+          "peak": 2.2296769695928846,
+          "outliers": 0,
+          "surface_sse": 56.728638810517054,
+          "surface_rmse": 1.0759773801821362,
+          "forward_peak": 2.216323379000234,
+          "backward_peak": 2.185616533347769
+        }
+      },
+      "hidden": 49,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "99/70/61",
+        "99/70/62",
+        "100/70/61",
+        "100/70/62",
+        "101/70/61",
+        "101/70/62",
+        "102/70/61",
+        "102/70/62"
+      ],
+      "image": "figures/25-PHercMANBp.png"
+    },
+    {
+      "index": 26,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 407,
+      "y": 144,
+      "shape": "square3",
+      "target": 0.4,
+      "rank": 60752,
+      "count": 151879,
+      "variation": 0.008441617301193083,
+      "slot": 11,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.9373298807028777,
+      "gapfill_offset": 2.74861021682942,
+      "gapfill_alignment": 0.9925344232325625,
+      "vc_unit": 20.119675459111825,
+      "volume": "v1",
+      "chunks": [
+        "100/59/44",
+        "100/59/45",
+        "100/59/46",
+        "100/60/46",
+        "101/59/45",
+        "99/59/44",
+        "99/59/45",
+        "99/59/46"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 49,
+          "sse": 597.8244519233704,
+          "rmse": 3.4929212729238968,
+          "peak": 8.458837486300595,
+          "outliers": 14,
+          "surface_sse": 586.8010143896945,
+          "surface_rmse": 3.4605680033647848,
+          "forward_peak": 8.329681277464875,
+          "backward_peak": 8.407803617314771
+        },
+        "gapfill": {
+          "n": 49,
+          "sse": 126.47180914878845,
+          "rmse": 1.6065669390246742,
+          "peak": 3.668886502535551,
+          "outliers": 0,
+          "surface_sse": 123.64433208618188,
+          "surface_rmse": 1.5885067566883462,
+          "forward_peak": 3.616195567615171,
+          "backward_peak": 3.640617965921126
+        },
+        "base": {
+          "n": 49,
+          "sse": 108.90598368644714,
+          "rmse": 1.4908289961098082,
+          "peak": 3.723601310350616,
+          "outliers": 0,
+          "surface_sse": 106.54857433453176,
+          "surface_rmse": 1.474605269455094,
+          "forward_peak": 3.671046399363509,
+          "backward_peak": 3.6932696156223144
+        }
+      },
+      "hidden": 49,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "99/60/44"
+      ],
+      "image": "figures/26-PHercMANBp.png"
+    },
+    {
+      "index": 27,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 471,
+      "y": 161,
+      "shape": "gap2",
+      "target": 0.995,
+      "rank": 151761,
+      "count": 152524,
+      "variation": 0.20581701876062963,
+      "slot": 12,
+      "allow": {
+        "vc": true,
+        "gapfill": false,
+        "base": false
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "gapfill_support": 0.4469831216612234,
+      "gapfill_offset": 6.242332915822666,
+      "gapfill_alignment": 0.9829314467957317,
+      "vc_unit": 20.48376655402422,
+      "volume": "v1",
+      "chunks": [
+        "100/54/36",
+        "100/54/37",
+        "98/54/37",
+        "99/53/36",
+        "99/53/37",
+        "99/54/36",
+        "99/54/37"
+      ],
+      "base_reasons": [
+        "irregular grid",
+        "visible rim prediction error"
+      ],
+      "scores": {
+        "vc": {
+          "n": 25,
+          "sse": 1612.8269846439362,
+          "rmse": 8.032003447817827,
+          "peak": 16.228182488186665,
+          "outliers": 18,
+          "surface_sse": 937.323171108983,
+          "surface_rmse": 6.123146808983051,
+          "forward_peak": 14.198794771312444,
+          "backward_peak": 12.185046622063757
+        },
+        "gapfill": {
+          "n": 25,
+          "sse": 1197.2292346954346,
+          "rmse": 6.920200097382834,
+          "peak": 13.543850579832304,
+          "outliers": 16,
+          "surface_sse": 302.9601607449266,
+          "surface_rmse": 3.481150159041845,
+          "forward_peak": 6.068453463199614,
+          "backward_peak": 8.515627771179624
+        },
+        "base": {
+          "n": 25,
+          "sse": 1427.1512019634247,
+          "rmse": 7.555530959405632,
+          "peak": 14.936548178765468,
+          "outliers": 16,
+          "surface_sse": 367.65106383195064,
+          "surface_rmse": 3.8348458317483933,
+          "forward_peak": 7.69519694756193,
+          "backward_peak": 10.209142232953537
+        }
+      },
+      "hidden": 25,
+      "micron": 2.399,
+      "missing_box_keys": [
+        "98/55/36"
+      ],
+      "image": "figures/27-PHercMANBp.png"
+    },
+    {
+      "index": 28,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 415,
+      "y": 245,
+      "shape": "gap2",
+      "target": 0.9,
+      "rank": 137271,
+      "count": 152524,
+      "variation": 0.03129694780803094,
+      "slot": 13,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": false
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.819696243281554,
+      "gapfill_offset": 3.2332882099585625,
+      "gapfill_alignment": 0.9939535186581572,
+      "vc_unit": 20.56770164416866,
+      "volume": "v1",
+      "chunks": [
+        "85/55/43",
+        "85/55/44",
+        "86/55/43",
+        "86/55/44"
+      ],
+      "base_reasons": [
+        "visible rim prediction error"
+      ],
+      "scores": {
+        "vc": {
+          "n": 25,
+          "sse": 1833.6754171848297,
+          "rmse": 8.56428728426325,
+          "peak": 19.2920384141218,
+          "outliers": 18,
+          "surface_sse": 596.7104843658122,
+          "surface_rmse": 4.885531636846955,
+          "forward_peak": 10.401176564467315,
+          "backward_peak": 10.108955667901423
+        },
+        "gapfill": {
+          "n": 25,
+          "sse": 1515.4863717556,
+          "rmse": 7.785849656281837,
+          "peak": 17.922245710242176,
+          "outliers": 13,
+          "surface_sse": 288.8957703338483,
+          "surface_rmse": 3.3993868290257776,
+          "forward_peak": 5.935329649004602,
+          "backward_peak": 7.3381074741927055
+        },
+        "base": {
+          "n": 25,
+          "sse": 1980.5197892189026,
+          "rmse": 8.90060624725957,
+          "peak": 19.0266448839999,
+          "outliers": 15,
+          "surface_sse": 439.72302181972975,
+          "surface_rmse": 4.193914743147408,
+          "forward_peak": 7.469876009201616,
+          "backward_peak": 9.00971077058847
+        }
+      },
+      "hidden": 25,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/28-PHercMANBp.png"
+    },
+    {
+      "index": 29,
+      "name": "PHercMANBp",
+      "mesh": 0,
+      "x": 485,
+      "y": 398,
+      "shape": "gap2",
+      "target": 0.4,
+      "rank": 61009,
+      "count": 152524,
+      "variation": 0.008060785680038762,
+      "slot": 14,
+      "allow": {
+        "vc": true,
+        "gapfill": true,
+        "base": true
+      },
+      "gapfill_note": "ok",
+      "gapfill_support": 0.9804108532575282,
+      "gapfill_offset": 2.7961403302286163,
+      "gapfill_alignment": 0.9941410878668342,
+      "vc_unit": 20.067727456643517,
+      "volume": "v1",
+      "chunks": [
+        "64/47/28",
+        "64/47/29",
+        "64/48/29",
+        "64/48/30",
+        "65/47/28",
+        "65/47/29",
+        "65/48/29",
+        "65/48/30"
+      ],
+      "base_reasons": [],
+      "scores": {
+        "vc": {
+          "n": 25,
+          "sse": 15.795428276062012,
+          "rmse": 0.7948692540553324,
+          "peak": 1.4734863855660447,
+          "outliers": 0,
+          "surface_sse": 15.440400749155536,
+          "surface_rmse": 0.7858855069068403,
+          "forward_peak": 1.4540727488056908,
+          "backward_peak": 1.4716731664087106
+        },
+        "gapfill": {
+          "n": 25,
+          "sse": 35.94683480262756,
+          "rmse": 1.1991135859897104,
+          "peak": 3.1644417712049484,
+          "outliers": 0,
+          "surface_sse": 35.23763185088116,
+          "surface_rmse": 1.187225873216738,
+          "forward_peak": 3.1543616244479855,
+          "backward_peak": 3.1059163979256224
+        },
+        "base": {
+          "n": 25,
+          "sse": 16.28954803943634,
+          "rmse": 0.8072062447587071,
+          "peak": 1.4808845238146315,
+          "outliers": 0,
+          "surface_sse": 16.017697738979578,
+          "surface_rmse": 0.800442321194465,
+          "forward_peak": 1.4762551423569887,
+          "backward_peak": 1.480246412389091
+        }
+      },
+      "hidden": 25,
+      "micron": 2.399,
+      "missing_box_keys": [],
+      "image": "figures/29-PHercMANBp.png"
+    }
+  ],
+  "identical": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "peer_ct_chunk_count": 289,
+  "groups": {
+    "all": {
+      "sites": 30,
+      "nodes": 2238,
+      "numeric": {
+        "base": {
+          "sites": 27,
+          "nodes": 2003,
+          "rmse": 3.7485569865447252,
+          "surface_rmse": 3.1261023121159686,
+          "over10": [
+            4,
+            7,
+            16,
+            18,
+            21,
+            24,
+            27,
+            28
+          ]
+        },
+        "gapfill": {
+          "sites": 30,
+          "nodes": 2238,
+          "rmse": 4.372458313676222,
+          "surface_rmse": 3.6537688968613673,
+          "over10": [
+            0,
+            6,
+            7,
+            9,
+            12,
+            14,
+            15,
+            16,
+            18,
+            21,
+            24,
+            27,
+            28
+          ]
+        },
+        "vc": {
+          "sites": 30,
+          "nodes": 2238,
+          "rmse": 10.699813460853525,
+          "surface_rmse": 9.033643136888637,
+          "over10": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            27,
+            28
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "base": {
+              "sites": 27,
+              "nodes": 2003,
+              "rmse": 3.7485569865447252,
+              "surface_rmse": 3.1261023121159686,
+              "over10": [
+                4,
+                7,
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "gapfill": {
+              "sites": 27,
+              "nodes": 2003,
+              "rmse": 4.077462390696899,
+              "surface_rmse": 3.4423144922351905,
+              "over10": [
+                0,
+                7,
+                9,
+                12,
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "wins": {
+              "base": 22,
+              "gapfill": 5
+            }
+          },
+          "base_vc": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "base": {
+              "sites": 27,
+              "nodes": 2003,
+              "rmse": 3.7485569865447252,
+              "surface_rmse": 3.1261023121159686,
+              "over10": [
+                4,
+                7,
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "vc": {
+              "sites": 27,
+              "nodes": 2003,
+              "rmse": 7.994022124175467,
+              "surface_rmse": 7.111184647134831,
+              "over10": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                9,
+                16,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                27,
+                28
+              ]
+            },
+            "wins": {
+              "base": 24,
+              "vc": 3
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "gapfill": {
+              "sites": 30,
+              "nodes": 2238,
+              "rmse": 4.372458313676222,
+              "surface_rmse": 3.6537688968613673,
+              "over10": [
+                0,
+                6,
+                7,
+                9,
+                12,
+                14,
+                15,
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "vc": {
+              "sites": 30,
+              "nodes": 2238,
+              "rmse": 10.699813460853525,
+              "surface_rmse": 9.033643136888637,
+              "over10": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9,
+                15,
+                16,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                27,
+                28
+              ]
+            },
+            "wins": {
+              "gapfill": 24,
+              "vc": 6
+            }
+          }
+        }
+      },
+      "allowed": {
+        "base": {
+          "sites": 14,
+          "nodes": 1158,
+          "rmse": 2.7222800043522404,
+          "surface_rmse": 2.5771610549382933,
+          "over10": [
+            4,
+            16
+          ]
+        },
+        "gapfill": {
+          "sites": 16,
+          "nodes": 1256,
+          "rmse": 4.068244210597757,
+          "surface_rmse": 3.4145766077987223,
+          "over10": [
+            16,
+            18,
+            21,
+            24,
+            28
+          ]
+        },
+        "vc": {
+          "sites": 30,
+          "nodes": 2238,
+          "rmse": 10.699813460853525,
+          "surface_rmse": 9.033643136888637,
+          "over10": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            27,
+            28
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [
+              2,
+              4,
+              5,
+              8,
+              16,
+              17,
+              20,
+              22,
+              23,
+              25,
+              26,
+              29
+            ],
+            "base": {
+              "sites": 12,
+              "nodes": 1020,
+              "rmse": 2.7672841035105837,
+              "surface_rmse": 2.6133799820221904,
+              "over10": [
+                4,
+                16
+              ]
+            },
+            "gapfill": {
+              "sites": 12,
+              "nodes": 1020,
+              "rmse": 2.8838420590884843,
+              "surface_rmse": 2.708877606310365,
+              "over10": [
+                16
+              ]
+            },
+            "wins": {
+              "base": 11,
+              "gapfill": 1
+            }
+          },
+          "base_vc": {
+            "indices": [
+              2,
+              4,
+              5,
+              8,
+              9,
+              16,
+              17,
+              19,
+              20,
+              22,
+              23,
+              25,
+              26,
+              29
+            ],
+            "base": {
+              "sites": 14,
+              "nodes": 1158,
+              "rmse": 2.7222800043522404,
+              "surface_rmse": 2.5771610549382933,
+              "over10": [
+                4,
+                16
+              ]
+            },
+            "vc": {
+              "sites": 14,
+              "nodes": 1158,
+              "rmse": 6.9339925641652655,
+              "surface_rmse": 6.345657111184893,
+              "over10": [
+                2,
+                4,
+                5,
+                9,
+                16,
+                19,
+                20,
+                22,
+                23
+              ]
+            },
+            "wins": {
+              "base": 13,
+              "vc": 1
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              2,
+              4,
+              5,
+              8,
+              16,
+              17,
+              18,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              28,
+              29
+            ],
+            "gapfill": {
+              "sites": 16,
+              "nodes": 1256,
+              "rmse": 4.068244210597757,
+              "surface_rmse": 3.4145766077987223,
+              "over10": [
+                16,
+                18,
+                21,
+                24,
+                28
+              ]
+            },
+            "vc": {
+              "sites": 16,
+              "nodes": 1256,
+              "rmse": 8.043593773086075,
+              "surface_rmse": 7.176728647912311,
+              "over10": [
+                2,
+                4,
+                5,
+                16,
+                18,
+                20,
+                21,
+                22,
+                23,
+                24,
+                28
+              ]
+            },
+            "wins": {
+              "gapfill": 14,
+              "vc": 2
+            }
+          }
+        }
+      }
+    },
+    "matched_27": {
+      "sites": 27,
+      "nodes": 2003,
+      "numeric": {
+        "base": {
+          "sites": 27,
+          "nodes": 2003,
+          "rmse": 3.7485569865447252,
+          "surface_rmse": 3.1261023121159686,
+          "over10": [
+            4,
+            7,
+            16,
+            18,
+            21,
+            24,
+            27,
+            28
+          ]
+        },
+        "gapfill": {
+          "sites": 27,
+          "nodes": 2003,
+          "rmse": 4.077462390696899,
+          "surface_rmse": 3.4423144922351905,
+          "over10": [
+            0,
+            7,
+            9,
+            12,
+            16,
+            18,
+            21,
+            24,
+            27,
+            28
+          ]
+        },
+        "vc": {
+          "sites": 27,
+          "nodes": 2003,
+          "rmse": 7.994022124175467,
+          "surface_rmse": 7.111184647134831,
+          "over10": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            27,
+            28
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "base": {
+              "sites": 27,
+              "nodes": 2003,
+              "rmse": 3.7485569865447252,
+              "surface_rmse": 3.1261023121159686,
+              "over10": [
+                4,
+                7,
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "gapfill": {
+              "sites": 27,
+              "nodes": 2003,
+              "rmse": 4.077462390696899,
+              "surface_rmse": 3.4423144922351905,
+              "over10": [
+                0,
+                7,
+                9,
+                12,
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "wins": {
+              "base": 22,
+              "gapfill": 5
+            }
+          },
+          "base_vc": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "base": {
+              "sites": 27,
+              "nodes": 2003,
+              "rmse": 3.7485569865447252,
+              "surface_rmse": 3.1261023121159686,
+              "over10": [
+                4,
+                7,
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "vc": {
+              "sites": 27,
+              "nodes": 2003,
+              "rmse": 7.994022124175467,
+              "surface_rmse": 7.111184647134831,
+              "over10": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                9,
+                16,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                27,
+                28
+              ]
+            },
+            "wins": {
+              "base": 24,
+              "vc": 3
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "gapfill": {
+              "sites": 27,
+              "nodes": 2003,
+              "rmse": 4.077462390696899,
+              "surface_rmse": 3.4423144922351905,
+              "over10": [
+                0,
+                7,
+                9,
+                12,
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "vc": {
+              "sites": 27,
+              "nodes": 2003,
+              "rmse": 7.994022124175467,
+              "surface_rmse": 7.111184647134831,
+              "over10": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                9,
+                16,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                27,
+                28
+              ]
+            },
+            "wins": {
+              "gapfill": 22,
+              "vc": 5
+            }
+          }
+        }
+      },
+      "allowed": {
+        "base": {
+          "sites": 14,
+          "nodes": 1158,
+          "rmse": 2.7222800043522404,
+          "surface_rmse": 2.5771610549382933,
+          "over10": [
+            4,
+            16
+          ]
+        },
+        "gapfill": {
+          "sites": 16,
+          "nodes": 1256,
+          "rmse": 4.068244210597757,
+          "surface_rmse": 3.4145766077987223,
+          "over10": [
+            16,
+            18,
+            21,
+            24,
+            28
+          ]
+        },
+        "vc": {
+          "sites": 27,
+          "nodes": 2003,
+          "rmse": 7.994022124175467,
+          "surface_rmse": 7.111184647134831,
+          "over10": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            9,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            27,
+            28
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [
+              2,
+              4,
+              5,
+              8,
+              16,
+              17,
+              20,
+              22,
+              23,
+              25,
+              26,
+              29
+            ],
+            "base": {
+              "sites": 12,
+              "nodes": 1020,
+              "rmse": 2.7672841035105837,
+              "surface_rmse": 2.6133799820221904,
+              "over10": [
+                4,
+                16
+              ]
+            },
+            "gapfill": {
+              "sites": 12,
+              "nodes": 1020,
+              "rmse": 2.8838420590884843,
+              "surface_rmse": 2.708877606310365,
+              "over10": [
+                16
+              ]
+            },
+            "wins": {
+              "base": 11,
+              "gapfill": 1
+            }
+          },
+          "base_vc": {
+            "indices": [
+              2,
+              4,
+              5,
+              8,
+              9,
+              16,
+              17,
+              19,
+              20,
+              22,
+              23,
+              25,
+              26,
+              29
+            ],
+            "base": {
+              "sites": 14,
+              "nodes": 1158,
+              "rmse": 2.7222800043522404,
+              "surface_rmse": 2.5771610549382933,
+              "over10": [
+                4,
+                16
+              ]
+            },
+            "vc": {
+              "sites": 14,
+              "nodes": 1158,
+              "rmse": 6.9339925641652655,
+              "surface_rmse": 6.345657111184893,
+              "over10": [
+                2,
+                4,
+                5,
+                9,
+                16,
+                19,
+                20,
+                22,
+                23
+              ]
+            },
+            "wins": {
+              "base": 13,
+              "vc": 1
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              2,
+              4,
+              5,
+              8,
+              16,
+              17,
+              18,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              28,
+              29
+            ],
+            "gapfill": {
+              "sites": 16,
+              "nodes": 1256,
+              "rmse": 4.068244210597757,
+              "surface_rmse": 3.4145766077987223,
+              "over10": [
+                16,
+                18,
+                21,
+                24,
+                28
+              ]
+            },
+            "vc": {
+              "sites": 16,
+              "nodes": 1256,
+              "rmse": 8.043593773086075,
+              "surface_rmse": 7.176728647912311,
+              "over10": [
+                2,
+                4,
+                5,
+                16,
+                18,
+                20,
+                21,
+                22,
+                23,
+                24,
+                28
+              ]
+            },
+            "wins": {
+              "gapfill": 14,
+              "vc": 2
+            }
+          }
+        }
+      }
+    },
+    "outside_21": {
+      "sites": 3,
+      "nodes": 235,
+      "numeric": {
+        "base": {
+          "sites": 0,
+          "nodes": 0,
+          "rmse": null,
+          "surface_rmse": null,
+          "over10": []
+        },
+        "gapfill": {
+          "sites": 3,
+          "nodes": 235,
+          "rmse": 6.353315248393626,
+          "surface_rmse": 5.112668475649151,
+          "over10": [
+            6,
+            14,
+            15
+          ]
+        },
+        "vc": {
+          "sites": 3,
+          "nodes": 235,
+          "rmse": 23.35837300407808,
+          "surface_rmse": 18.60521686368652,
+          "over10": [
+            6,
+            15
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [],
+            "base": {
+              "sites": 0,
+              "nodes": 0,
+              "rmse": null,
+              "surface_rmse": null,
+              "over10": []
+            },
+            "gapfill": {
+              "sites": 0,
+              "nodes": 0,
+              "rmse": null,
+              "surface_rmse": null,
+              "over10": []
+            },
+            "wins": {
+              "base": 0,
+              "gapfill": 0
+            }
+          },
+          "base_vc": {
+            "indices": [],
+            "base": {
+              "sites": 0,
+              "nodes": 0,
+              "rmse": null,
+              "surface_rmse": null,
+              "over10": []
+            },
+            "vc": {
+              "sites": 0,
+              "nodes": 0,
+              "rmse": null,
+              "surface_rmse": null,
+              "over10": []
+            },
+            "wins": {
+              "base": 0,
+              "vc": 0
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              6,
+              14,
+              15
+            ],
+            "gapfill": {
+              "sites": 3,
+              "nodes": 235,
+              "rmse": 6.353315248393626,
+              "surface_rmse": 5.112668475649151,
+              "over10": [
+                6,
+                14,
+                15
+              ]
+            },
+            "vc": {
+              "sites": 3,
+              "nodes": 235,
+              "rmse": 23.35837300407808,
+              "surface_rmse": 18.60521686368652,
+              "over10": [
+                6,
+                15
+              ]
+            },
+            "wins": {
+              "gapfill": 2,
+              "vc": 1
+            }
+          }
+        }
+      },
+      "allowed": {
+        "base": {
+          "sites": 0,
+          "nodes": 0,
+          "rmse": null,
+          "surface_rmse": null,
+          "over10": []
+        },
+        "gapfill": {
+          "sites": 0,
+          "nodes": 0,
+          "rmse": null,
+          "surface_rmse": null,
+          "over10": []
+        },
+        "vc": {
+          "sites": 3,
+          "nodes": 235,
+          "rmse": 23.35837300407808,
+          "surface_rmse": 18.60521686368652,
+          "over10": [
+            6,
+            15
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [],
+            "base": {
+              "sites": 0,
+              "nodes": 0,
+              "rmse": null,
+              "surface_rmse": null,
+              "over10": []
+            },
+            "gapfill": {
+              "sites": 0,
+              "nodes": 0,
+              "rmse": null,
+              "surface_rmse": null,
+              "over10": []
+            },
+            "wins": {
+              "base": 0,
+              "gapfill": 0
+            }
+          },
+          "base_vc": {
+            "indices": [],
+            "base": {
+              "sites": 0,
+              "nodes": 0,
+              "rmse": null,
+              "surface_rmse": null,
+              "over10": []
+            },
+            "vc": {
+              "sites": 0,
+              "nodes": 0,
+              "rmse": null,
+              "surface_rmse": null,
+              "over10": []
+            },
+            "wins": {
+              "base": 0,
+              "vc": 0
+            }
+          },
+          "gapfill_vc": {
+            "indices": [],
+            "gapfill": {
+              "sites": 0,
+              "nodes": 0,
+              "rmse": null,
+              "surface_rmse": null,
+              "over10": []
+            },
+            "vc": {
+              "sites": 0,
+              "nodes": 0,
+              "rmse": null,
+              "surface_rmse": null,
+              "over10": []
+            },
+            "wins": {
+              "gapfill": 0,
+              "vc": 0
+            }
+          }
+        }
+      }
+    },
+    "incomplete_box": {
+      "sites": 13,
+      "nodes": 1005,
+      "numeric": {
+        "base": {
+          "sites": 11,
+          "nodes": 795,
+          "rmse": 4.010948343592219,
+          "surface_rmse": 3.304653339401873,
+          "over10": [
+            21,
+            27
+          ]
+        },
+        "gapfill": {
+          "sites": 13,
+          "nodes": 1005,
+          "rmse": 4.852723698827818,
+          "surface_rmse": 3.9585536927642053,
+          "over10": [
+            0,
+            6,
+            15,
+            21,
+            27
+          ]
+        },
+        "vc": {
+          "sites": 13,
+          "nodes": 1005,
+          "rmse": 13.102402510607497,
+          "surface_rmse": 10.81598314690566,
+          "over10": [
+            0,
+            6,
+            15,
+            19,
+            20,
+            21,
+            23,
+            27
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [
+              0,
+              11,
+              13,
+              17,
+              19,
+              20,
+              21,
+              23,
+              25,
+              26,
+              27
+            ],
+            "base": {
+              "sites": 11,
+              "nodes": 795,
+              "rmse": 4.010948343592219,
+              "surface_rmse": 3.304653339401873,
+              "over10": [
+                21,
+                27
+              ]
+            },
+            "gapfill": {
+              "sites": 11,
+              "nodes": 795,
+              "rmse": 4.331221978043434,
+              "surface_rmse": 3.601867507067847,
+              "over10": [
+                0,
+                21,
+                27
+              ]
+            },
+            "wins": {
+              "base": 9,
+              "gapfill": 2
+            }
+          },
+          "base_vc": {
+            "indices": [
+              0,
+              11,
+              13,
+              17,
+              19,
+              20,
+              21,
+              23,
+              25,
+              26,
+              27
+            ],
+            "base": {
+              "sites": 11,
+              "nodes": 795,
+              "rmse": 4.010948343592219,
+              "surface_rmse": 3.304653339401873,
+              "over10": [
+                21,
+                27
+              ]
+            },
+            "vc": {
+              "sites": 11,
+              "nodes": 795,
+              "rmse": 7.466266211278965,
+              "surface_rmse": 6.750632310304618,
+              "over10": [
+                0,
+                19,
+                20,
+                21,
+                23,
+                27
+              ]
+            },
+            "wins": {
+              "base": 10,
+              "vc": 1
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              0,
+              6,
+              11,
+              13,
+              15,
+              17,
+              19,
+              20,
+              21,
+              23,
+              25,
+              26,
+              27
+            ],
+            "gapfill": {
+              "sites": 13,
+              "nodes": 1005,
+              "rmse": 4.852723698827818,
+              "surface_rmse": 3.9585536927642053,
+              "over10": [
+                0,
+                6,
+                15,
+                21,
+                27
+              ]
+            },
+            "vc": {
+              "sites": 13,
+              "nodes": 1005,
+              "rmse": 13.102402510607497,
+              "surface_rmse": 10.81598314690566,
+              "over10": [
+                0,
+                6,
+                15,
+                19,
+                20,
+                21,
+                23,
+                27
+              ]
+            },
+            "wins": {
+              "gapfill": 11,
+              "vc": 2
+            }
+          }
+        }
+      },
+      "allowed": {
+        "base": {
+          "sites": 6,
+          "nodes": 486,
+          "rmse": 1.646107958340981,
+          "surface_rmse": 1.5617793269088918,
+          "over10": []
+        },
+        "gapfill": {
+          "sites": 6,
+          "nodes": 470,
+          "rmse": 4.702962608173674,
+          "surface_rmse": 3.9894603306609855,
+          "over10": [
+            21
+          ]
+        },
+        "vc": {
+          "sites": 13,
+          "nodes": 1005,
+          "rmse": 13.102402510607497,
+          "surface_rmse": 10.81598314690566,
+          "over10": [
+            0,
+            6,
+            15,
+            19,
+            20,
+            21,
+            23,
+            27
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [
+              17,
+              20,
+              23,
+              25,
+              26
+            ],
+            "base": {
+              "sites": 5,
+              "nodes": 397,
+              "rmse": 1.4039327352259754,
+              "surface_rmse": 1.309970491108604,
+              "over10": []
+            },
+            "gapfill": {
+              "sites": 5,
+              "nodes": 397,
+              "rmse": 1.9452133049228328,
+              "surface_rmse": 1.8498996972593076,
+              "over10": []
+            },
+            "wins": {
+              "base": 5,
+              "gapfill": 0
+            }
+          },
+          "base_vc": {
+            "indices": [
+              17,
+              19,
+              20,
+              23,
+              25,
+              26
+            ],
+            "base": {
+              "sites": 6,
+              "nodes": 486,
+              "rmse": 1.646107958340981,
+              "surface_rmse": 1.5617793269088918,
+              "over10": []
+            },
+            "vc": {
+              "sites": 6,
+              "nodes": 486,
+              "rmse": 6.230263451074017,
+              "surface_rmse": 6.022696769317618,
+              "over10": [
+                19,
+                20,
+                23
+              ]
+            },
+            "wins": {
+              "base": 6,
+              "vc": 0
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              17,
+              20,
+              21,
+              23,
+              25,
+              26
+            ],
+            "gapfill": {
+              "sites": 6,
+              "nodes": 470,
+              "rmse": 4.702962608173674,
+              "surface_rmse": 3.9894603306609855,
+              "over10": [
+                21
+              ]
+            },
+            "vc": {
+              "sites": 6,
+              "nodes": 470,
+              "rmse": 6.7814970639671115,
+              "surface_rmse": 6.28900248321755,
+              "over10": [
+                20,
+                21,
+                23
+              ]
+            },
+            "wins": {
+              "gapfill": 5,
+              "vc": 1
+            }
+          }
+        }
+      }
+    },
+    "PHercMAN5": {
+      "sites": 15,
+      "nodes": 1119,
+      "numeric": {
+        "base": {
+          "sites": 13,
+          "nodes": 1021,
+          "rmse": 2.99715011994786,
+          "surface_rmse": 2.809964271341643,
+          "over10": [
+            4,
+            7
+          ]
+        },
+        "gapfill": {
+          "sites": 15,
+          "nodes": 1119,
+          "rmse": 4.13250719938103,
+          "surface_rmse": 3.7205838429054454,
+          "over10": [
+            0,
+            6,
+            7,
+            9,
+            12,
+            14
+          ]
+        },
+        "vc": {
+          "sites": 15,
+          "nodes": 1119,
+          "rmse": 7.816666941551979,
+          "surface_rmse": 6.7814946783387615,
+          "over10": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "base": {
+              "sites": 13,
+              "nodes": 1021,
+              "rmse": 2.99715011994786,
+              "surface_rmse": 2.809964271341643,
+              "over10": [
+                4,
+                7
+              ]
+            },
+            "gapfill": {
+              "sites": 13,
+              "nodes": 1021,
+              "rmse": 3.7297406619824627,
+              "surface_rmse": 3.373254311826712,
+              "over10": [
+                0,
+                7,
+                9,
+                12
+              ]
+            },
+            "wins": {
+              "base": 12,
+              "gapfill": 1
+            }
+          },
+          "base_vc": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ],
+            "base": {
+              "sites": 13,
+              "nodes": 1021,
+              "rmse": 2.99715011994786,
+              "surface_rmse": 2.809964271341643,
+              "over10": [
+                4,
+                7
+              ]
+            },
+            "vc": {
+              "sites": 13,
+              "nodes": 1021,
+              "rmse": 7.107740170819156,
+              "surface_rmse": 6.087889947281681,
+              "over10": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                7,
+                9
+              ]
+            },
+            "wins": {
+              "base": 13,
+              "vc": 0
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ],
+            "gapfill": {
+              "sites": 15,
+              "nodes": 1119,
+              "rmse": 4.13250719938103,
+              "surface_rmse": 3.7205838429054454,
+              "over10": [
+                0,
+                6,
+                7,
+                9,
+                12,
+                14
+              ]
+            },
+            "vc": {
+              "sites": 15,
+              "nodes": 1119,
+              "rmse": 7.816666941551979,
+              "surface_rmse": 6.7814946783387615,
+              "over10": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                9
+              ]
+            },
+            "wins": {
+              "gapfill": 11,
+              "vc": 4
+            }
+          }
+        }
+      },
+      "allowed": {
+        "base": {
+          "sites": 5,
+          "nodes": 437,
+          "rmse": 3.0767317922375645,
+          "surface_rmse": 3.0567802957342693,
+          "over10": [
+            4
+          ]
+        },
+        "gapfill": {
+          "sites": 4,
+          "nodes": 388,
+          "rmse": 3.072112555074567,
+          "surface_rmse": 3.0118681754333476,
+          "over10": []
+        },
+        "vc": {
+          "sites": 15,
+          "nodes": 1119,
+          "rmse": 7.816666941551979,
+          "surface_rmse": 6.7814946783387615,
+          "over10": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [
+              2,
+              4,
+              5,
+              8
+            ],
+            "base": {
+              "sites": 4,
+              "nodes": 388,
+              "rmse": 3.1706078613481377,
+              "surface_rmse": 3.155198611813184,
+              "over10": [
+                4
+              ]
+            },
+            "gapfill": {
+              "sites": 4,
+              "nodes": 388,
+              "rmse": 3.072112555074567,
+              "surface_rmse": 3.0118681754333476,
+              "over10": []
+            },
+            "wins": {
+              "base": 3,
+              "gapfill": 1
+            }
+          },
+          "base_vc": {
+            "indices": [
+              2,
+              4,
+              5,
+              8,
+              9
+            ],
+            "base": {
+              "sites": 5,
+              "nodes": 437,
+              "rmse": 3.0767317922375645,
+              "surface_rmse": 3.0567802957342693,
+              "over10": [
+                4
+              ]
+            },
+            "vc": {
+              "sites": 5,
+              "nodes": 437,
+              "rmse": 5.93749838554161,
+              "surface_rmse": 4.801139999683898,
+              "over10": [
+                2,
+                4,
+                5,
+                9
+              ]
+            },
+            "wins": {
+              "base": 5,
+              "vc": 0
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              2,
+              4,
+              5,
+              8
+            ],
+            "gapfill": {
+              "sites": 4,
+              "nodes": 388,
+              "rmse": 3.072112555074567,
+              "surface_rmse": 3.0118681754333476,
+              "over10": []
+            },
+            "vc": {
+              "sites": 4,
+              "nodes": 388,
+              "rmse": 5.474255244434961,
+              "surface_rmse": 4.267219281890821,
+              "over10": [
+                2,
+                4,
+                5
+              ]
+            },
+            "wins": {
+              "gapfill": 4,
+              "vc": 0
+            }
+          }
+        }
+      }
+    },
+    "PHercMANBp": {
+      "sites": 15,
+      "nodes": 1119,
+      "numeric": {
+        "base": {
+          "sites": 14,
+          "nodes": 982,
+          "rmse": 4.395651905711709,
+          "surface_rmse": 3.4239833089076464,
+          "over10": [
+            16,
+            18,
+            21,
+            24,
+            27,
+            28
+          ]
+        },
+        "gapfill": {
+          "sites": 15,
+          "nodes": 1119,
+          "rmse": 4.599909527016436,
+          "surface_rmse": 3.585709158765392,
+          "over10": [
+            15,
+            16,
+            18,
+            21,
+            24,
+            27,
+            28
+          ]
+        },
+        "vc": {
+          "sites": 15,
+          "nodes": 1119,
+          "rmse": 12.956532488245957,
+          "surface_rmse": 10.827037756328991,
+          "over10": [
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            27,
+            28
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "base": {
+              "sites": 14,
+              "nodes": 982,
+              "rmse": 4.395651905711709,
+              "surface_rmse": 3.4239833089076464,
+              "over10": [
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "gapfill": {
+              "sites": 14,
+              "nodes": 982,
+              "rmse": 4.410016892996132,
+              "surface_rmse": 3.5126779874801173,
+              "over10": [
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "wins": {
+              "base": 10,
+              "gapfill": 4
+            }
+          },
+          "base_vc": {
+            "indices": [
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "base": {
+              "sites": 14,
+              "nodes": 982,
+              "rmse": 4.395651905711709,
+              "surface_rmse": 3.4239833089076464,
+              "over10": [
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "vc": {
+              "sites": 14,
+              "nodes": 982,
+              "rmse": 8.821585433003609,
+              "surface_rmse": 8.038152818358483,
+              "over10": [
+                16,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                27,
+                28
+              ]
+            },
+            "wins": {
+              "base": 11,
+              "vc": 3
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              15,
+              16,
+              17,
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29
+            ],
+            "gapfill": {
+              "sites": 15,
+              "nodes": 1119,
+              "rmse": 4.599909527016436,
+              "surface_rmse": 3.585709158765392,
+              "over10": [
+                15,
+                16,
+                18,
+                21,
+                24,
+                27,
+                28
+              ]
+            },
+            "vc": {
+              "sites": 15,
+              "nodes": 1119,
+              "rmse": 12.956532488245957,
+              "surface_rmse": 10.827037756328991,
+              "over10": [
+                15,
+                16,
+                18,
+                19,
+                20,
+                21,
+                22,
+                23,
+                24,
+                27,
+                28
+              ]
+            },
+            "wins": {
+              "gapfill": 13,
+              "vc": 2
+            }
+          }
+        }
+      },
+      "allowed": {
+        "base": {
+          "sites": 9,
+          "nodes": 721,
+          "rmse": 2.4829382953055403,
+          "surface_rmse": 2.2369579530311903,
+          "over10": [
+            16
+          ]
+        },
+        "gapfill": {
+          "sites": 12,
+          "nodes": 868,
+          "rmse": 4.44185056717733,
+          "surface_rmse": 3.5799684304692683,
+          "over10": [
+            16,
+            18,
+            21,
+            24,
+            28
+          ]
+        },
+        "vc": {
+          "sites": 15,
+          "nodes": 1119,
+          "rmse": 12.956532488245957,
+          "surface_rmse": 10.827037756328991,
+          "over10": [
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            27,
+            28
+          ]
+        },
+        "pairs": {
+          "base_gapfill": {
+            "indices": [
+              16,
+              17,
+              20,
+              22,
+              23,
+              25,
+              26,
+              29
+            ],
+            "base": {
+              "sites": 8,
+              "nodes": 632,
+              "rmse": 2.487484464070017,
+              "surface_rmse": 2.2160597860456415,
+              "over10": [
+                16
+              ]
+            },
+            "gapfill": {
+              "sites": 8,
+              "nodes": 632,
+              "rmse": 2.7619075366735855,
+              "surface_rmse": 2.5047721794657387,
+              "over10": [
+                16
+              ]
+            },
+            "wins": {
+              "base": 8,
+              "gapfill": 0
+            }
+          },
+          "base_vc": {
+            "indices": [
+              16,
+              17,
+              19,
+              20,
+              22,
+              23,
+              25,
+              26,
+              29
+            ],
+            "base": {
+              "sites": 9,
+              "nodes": 721,
+              "rmse": 2.4829382953055403,
+              "surface_rmse": 2.2369579530311903,
+              "over10": [
+                16
+              ]
+            },
+            "vc": {
+              "sites": 9,
+              "nodes": 721,
+              "rmse": 7.473576586391021,
+              "surface_rmse": 7.1205534211028665,
+              "over10": [
+                16,
+                19,
+                20,
+                22,
+                23
+              ]
+            },
+            "wins": {
+              "base": 8,
+              "vc": 1
+            }
+          },
+          "gapfill_vc": {
+            "indices": [
+              16,
+              17,
+              18,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              28,
+              29
+            ],
+            "gapfill": {
+              "sites": 12,
+              "nodes": 868,
+              "rmse": 4.44185056717733,
+              "surface_rmse": 3.5799684304692683,
+              "over10": [
+                16,
+                18,
+                21,
+                24,
+                28
+              ]
+            },
+            "vc": {
+              "sites": 12,
+              "nodes": 868,
+              "rmse": 8.956826094540089,
+              "surface_rmse": 8.147945867669192,
+              "over10": [
+                16,
+                18,
+                20,
+                21,
+                22,
+                23,
+                24,
+                28
+              ]
+            },
+            "wins": {
+              "gapfill": 10,
+              "vc": 2
+            }
+          }
+        }
+      }
+    }
+  },
+  "archive_predictions": "9b5fbc8e4b06356f058d5fab2b00ff59c71122e36a68f18ce372bbcdf0e9c324",
+  "archive_metrics": "ed77ae5d78c934764e3e2e88290a4c0c10f40cf39300ee5e1fc7542fd5be8b18",
+  "predictions": "193b2278d1a428efba9f1b1cf0408dbee22cd0ace709cb159e3f399d08f2b085"
+}

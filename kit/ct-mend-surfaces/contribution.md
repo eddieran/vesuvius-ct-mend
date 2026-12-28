@@ -1,0 +1,11 @@
+# CT Mend · Complete small holes in a papyrus surface and inspect the result on CT
+
+December 2026 Progress Prizes · Contribution draft
+
+A small hole in a TIFXYZ surface interrupts the CT layers used for ink detection. CT Mend 2.1 combines the two intact rings around a hole with local CT measurements. An annotator can inspect a repair next to the original scan, compare it with an independent fit and export selected patches to a new grid. The inputs remain unchanged. A new paired demo rebuilds five real gaps on PHerc. 814 and 1447. It links each line on the flattened surface to the same line on an XY slice and includes a warning case.
+
+We tested 69 square masks on five previously studied objects at separate locations on PHerc. 211, 841, 800, 9B and Paris 4. CT Mend accepted 61 and tifxyz-gapfill accepted 48. Native VC3D InpaintSurface filled all 69. On the 47 common passes, CT Mend had lower per-hole XYZ RMSE than Gapfill on 47 and VC3D on 40. Of these, 43 were small. For the 25 small masks at 8–10 µm, pooled RMSE in voxels was 0.907, 1.843 and 2.051 respectively. For the 18 small masks at 2.4 µm it was 1.465, 2.735 and 2.699. Counting all 66 common numerical proposals, including quality refusals, the wins fall to 63 and 55 out of 66. The three losses to Gapfill were on large holes. This is a retrospective comparison against existing grid coordinates.
+
+On nine development masks on PHerc. 139 w035 T2, detector classifications changed on 6.48% of core pixels relative to intact-grid inference, compared with 10.29% for Gapfill and 13.49% for VC3D. Directional CT texture agreement averaged 0.711, 0.604 and 0.379 on a stricter interior. These measure consistency. We have no evidence of newly legible text.
+
+A separate evaluation on PHerc. 500P2 exposed large peak errors. Across 82 accepted masks in the combined study, the new elastic review flagged three of four holes with errors above ten voxels, plus one below. It missed 500P2 #01. An alert is advisory and all repairs still require inspection. Across 61 numerical solutions in the earlier four-grid benchmark, fetching only the required interpolation neighborhoods reduced the CT block count from 2,057 to 670 with unchanged coordinates. We provide offline numerical checks and examples that reconstruct the displays from public inputs. External adoption has not been established.

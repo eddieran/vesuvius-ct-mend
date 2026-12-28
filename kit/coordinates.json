@@ -1,0 +1,131 @@
+{
+  "native_reader": {
+    "revision": "9adb258d71716921549a73e20a0c6a15cc195cf9",
+    "sources_sha256": "52bc02c51ee9622fc714ac1e81cb130cef15af9b05b89bb69312ba67b0cba449",
+    "driver_sha256": "73d2e1fd39692ebd103513e34d20163590249383965b07f821f1dbcdc141a4c2",
+    "binary_sha256": "f04fd52fb76245dbff11c375716664f1a73f3ed4f4bcbf16b3dbc733662a491d"
+  },
+  "ceiling": 0.005,
+  "platforms": {
+    "mac-arm64": {
+      "export_xyz_sha256": "844efd33354cb526cfce6d7342c3bff552d829dead451563afadd8123f3f43f5",
+      "sites": {
+        "814-27": {
+          "n": 93,
+          "changed_float64": 0,
+          "changed_float32": 0,
+          "max_vox": 0.0,
+          "sha256": "8180625eefa75e3981d7c0522f68e419e1477211c6fb617adca1176cddc36f37"
+        },
+        "814-28": {
+          "n": 71,
+          "changed_float64": 0,
+          "changed_float32": 0,
+          "max_vox": 0.0,
+          "sha256": "57381991d96ccdd16c41dd8b6d5e9f873b47848783325c9b946ff9d55c4df04d"
+        },
+        "814-29": {
+          "n": 39,
+          "changed_float64": 0,
+          "changed_float32": 0,
+          "max_vox": 0.0,
+          "sha256": "b308961e26f69cbd8473541171b6730e5421c130a915499820e372aca5942e3e"
+        },
+        "1447-05": {
+          "n": 137,
+          "changed_float64": 0,
+          "changed_float32": 0,
+          "max_vox": 0.0,
+          "sha256": "8f270f62790a89d8a17e5244c4f57e9049bca4f5d3046702051b86c1998080b7"
+        },
+        "1447-06": {
+          "n": 4,
+          "changed_float64": 0,
+          "changed_float32": 0,
+          "max_vox": 0.0,
+          "sha256": "d389cb1a2d8b8956b11089ce5b185917cc82fdfad5cd90277dae5b8383ee2fb0"
+        }
+      }
+    },
+    "linux-arm64": {
+      "export_xyz_sha256": "844efd33354cb526cfce6d7342c3bff552d829dead451563afadd8123f3f43f5",
+      "sites": {
+        "814-27": {
+          "n": 93,
+          "changed_float64": 93,
+          "changed_float32": 0,
+          "max_vox": 5.2708244436422825e-06,
+          "sha256": "0ba0a5b5f2b07859c13b564252e3b28158dd69c0a315ecd59ab3b4c09ef3014d"
+        },
+        "814-28": {
+          "n": 71,
+          "changed_float64": 71,
+          "changed_float32": 1,
+          "max_vox": 1.5046726140111905e-05,
+          "sha256": "68828f6d6b7b06cff2d79927e661f7d7f36a0457fafa8eff2a2df0a9c115b837"
+        },
+        "814-29": {
+          "n": 39,
+          "changed_float64": 39,
+          "changed_float32": 2,
+          "max_vox": 6.1059254150604034e-06,
+          "sha256": "92b81a942afdc41bf52d4f6a11e59171f7d2ef6946589b68bbf831a0d9006abb"
+        },
+        "1447-05": {
+          "n": 137,
+          "changed_float64": 137,
+          "changed_float32": 0,
+          "max_vox": 1.4638322451612016e-05,
+          "sha256": "b7f918ac5d1fb745e1bc11dfaf1ea6b0be811ddb1594415dc1e14e43581e4d40"
+        },
+        "1447-06": {
+          "n": 4,
+          "changed_float64": 4,
+          "changed_float32": 0,
+          "max_vox": 3.94079929516559e-06,
+          "sha256": "96f78688c0264cb5e6a10268a177fa6649a2ee9b677ee790a144be2a16ddfb7e"
+        }
+      }
+    },
+    "linux-amd64": {
+      "export_xyz_sha256": "844efd33354cb526cfce6d7342c3bff552d829dead451563afadd8123f3f43f5",
+      "sites": {
+        "814-27": {
+          "n": 93,
+          "changed_float64": 93,
+          "changed_float32": 0,
+          "max_vox": 6.349137167950258e-06,
+          "sha256": "7aa283e90893a84b2a6c6a3471a28e0298f7322ea3d5f2f1e806dc8a8bd2ab16"
+        },
+        "814-28": {
+          "n": 71,
+          "changed_float64": 71,
+          "changed_float32": 1,
+          "max_vox": 1.4937583919096738e-05,
+          "sha256": "f613298da58772e2dd9ab658c0933d9398a0bf284bc929d13a1c1aca6841f73a"
+        },
+        "814-29": {
+          "n": 39,
+          "changed_float64": 39,
+          "changed_float32": 2,
+          "max_vox": 4.540214945670171e-06,
+          "sha256": "68e88c9096a75c0f6e3f4b959dea8e02cf1c9845b379c67ddc2f28b3cae024be"
+        },
+        "1447-05": {
+          "n": 137,
+          "changed_float64": 137,
+          "changed_float32": 0,
+          "max_vox": 1.4038004184676374e-05,
+          "sha256": "2048c234d50b1bfb81f165e237b90555aeb40e958e4f101417cec6043946f63e"
+        },
+        "1447-06": {
+          "n": 4,
+          "changed_float64": 4,
+          "changed_float32": 0,
+          "max_vox": 3.9012122923679665e-06,
+          "sha256": "f1d48e69968a15c5bf75cc076579c53e37c1d134ab362580111305e219c3bc7d"
+        }
+      }
+    }
+  }
+}

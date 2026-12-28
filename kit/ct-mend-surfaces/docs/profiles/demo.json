@@ -1,0 +1,35 @@
+{
+  "mesh": "PHerc0814/segments/20250926165636-auto_trace_20250926165636789/mesh/20250926165636-on-20250804134230-9.362um.tifxyz",
+  "volume": "PHerc0814/volumes/20250804134230-9.362um-1.2m-113keV-masked.zarr",
+  "sites": [
+    {
+      "id": 7,
+      "at": [
+        82,
+        1195
+      ],
+      "proposal_sha256": "f7f1b5627ecddf32ef9b226225182a4904978be647407dd0fa198c64e80abc91",
+      "nodes": 35
+    },
+    {
+      "id": 11,
+      "at": [
+        102,
+        806
+      ],
+      "proposal_sha256": "b5df286dae3ad336acd208c7b0faab9527f05b44c504d269e3ba63f13fa7b5ef",
+      "nodes": 102
+    },
+    {
+      "id": 16,
+      "at": [
+        122,
+        1148
+      ],
+      "proposal_sha256": "881a096f398037453431fd541690f2ededdcd4de62d6faad3bb01b0f3206f0aa",
+      "nodes": 269
+    }
+  ],
+  "count": 78,
+  "bytes": 154934906
+}

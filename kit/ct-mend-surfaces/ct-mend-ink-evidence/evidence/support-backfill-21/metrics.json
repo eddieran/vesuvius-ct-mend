@@ -1,0 +1,487 @@
+{
+  "solver_sha256": "3e3691d902b66cd419c643b2d89aa3669b56d1894c71fbc364a3bd69aa3bcf5d",
+  "prior_joint_sha256": "c82578ed5e4b597779d38cac6db16d547b3ddfb1310ff7e4700c62b75e29175b",
+  "masked_sha256": "cf4816a0ab7998c20d5c4616b8c7e6f898f7fa40ba84f18a0516b61cc69027bd",
+  "predictions_sha256": "ac0cab3bafe5bd564c050e18b7ca0a5552a5a098e58e62bc84a305e222ea575c",
+  "sites": [
+    {
+      "name": "PHerc0009B",
+      "mesh": 0,
+      "y": 76,
+      "x": 37,
+      "shape": "tear3",
+      "target": 0.97,
+      "rank": 76710,
+      "count": 79083,
+      "variation": 0.0571017241260009,
+      "slot": 7,
+      "index": 21,
+      "missing_chunks": 8,
+      "original": {
+        "v2": {
+          "nodes": 21,
+          "support": 0.6246638298034668,
+          "min_step": 19.63714399035744,
+          "max_step": 21.283797656344476,
+          "max_move": 1.0221150953496487,
+          "max_update": 0.2200095742959449,
+          "min_cos": 0.9981190767526527,
+          "min_area": 379.2035754074145,
+          "reject": [],
+          "curvature_p95": 6.268001414266842,
+          "ct_boost": 0.044666902377807016,
+          "change_from_v1": 0.809918333827536
+        },
+        "risk": {
+          "rim_peak": 2.726691763287228,
+          "rim_mean": 1.3366839913689974,
+          "reach": 1.4142135623730951,
+          "bend_sd": 1.8509012730776622,
+          "score": 0.2726691763287228,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "sample_count": 640000,
+      "allow": {
+        "base": true,
+        "vc": true,
+        "gapfill": true
+      },
+      "gapfill_note": "ok",
+      "hidden": 21,
+      "kind": "fragment",
+      "micron": 8.64,
+      "missing_box_keys": [
+        "23/36/54",
+        "24/35/54",
+        "24/36/54",
+        "25/35/54",
+        "25/36/54",
+        "26/34/54",
+        "26/35/54",
+        "26/36/54"
+      ],
+      "legacy": false,
+      "scores": {
+        "base": {
+          "n": 21,
+          "sse": 8.841038525104523,
+          "rmse": 0.6488465415865193,
+          "peak": 1.2418341223982545,
+          "outliers": 0,
+          "surface_sse": 5.882514770207427,
+          "surface_rmse": 0.5292634041403755,
+          "forward_peak": 1.1914244822659732,
+          "backward_peak": 1.2289547694165797
+        },
+        "vc": {
+          "n": 21,
+          "sse": 15.286104500293732,
+          "rmse": 0.8531762643845792,
+          "peak": 2.050624892314151,
+          "outliers": 0,
+          "surface_sse": 14.196607020717124,
+          "surface_rmse": 0.822209769917893,
+          "forward_peak": 2.006826193262201,
+          "backward_peak": 2.044500828065055
+        },
+        "gapfill": {
+          "n": 21,
+          "sse": 86.40119445323944,
+          "rmse": 2.0283842320949454,
+          "peak": 5.080872270871726,
+          "outliers": 1,
+          "surface_sse": 77.02218725646105,
+          "surface_rmse": 1.9151300746133724,
+          "forward_peak": 5.027568630446589,
+          "backward_peak": 4.731839406600423
+        }
+      },
+      "image": "figures/21-PHerc0009B.png"
+    },
+    {
+      "name": "PHerc0500P2",
+      "mesh": 0,
+      "y": 22,
+      "x": 86,
+      "shape": "square5",
+      "target": 0.9,
+      "rank": 21837,
+      "count": 24264,
+      "variation": 0.05964166098655421,
+      "slot": 4,
+      "index": 32,
+      "missing_chunks": 8,
+      "original": {
+        "v2": {
+          "nodes": 121,
+          "support": 0.34883734583854675,
+          "min_step": 18.52082564668645,
+          "max_step": 20.349899500545053,
+          "max_move": 5.603361641737328,
+          "max_update": 0.9656593201039293,
+          "min_cos": 0.9910782968966148,
+          "min_area": 374.6230334274563,
+          "reject": [],
+          "curvature_p95": 2.6044696427270684,
+          "ct_boost": 0.0,
+          "change_from_v1": 1.2897634882259053
+        },
+        "risk": {
+          "rim_peak": 4.869859853453654,
+          "rim_mean": 2.281028813828945,
+          "reach": 6.0,
+          "bend_sd": 1.5239027212867027,
+          "score": 0.4869859853453654,
+          "reject": []
+        },
+        "accepted": true
+      },
+      "sample_count": 1440000,
+      "allow": {
+        "base": true,
+        "vc": true,
+        "gapfill": false
+      },
+      "gapfill_note": "quality: Weak or inconsistent sheet orientation",
+      "hidden": 121,
+      "kind": "fragment",
+      "micron": 9.362,
+      "missing_box_keys": [
+        "10/11/15",
+        "10/11/16",
+        "10/11/17",
+        "10/11/18",
+        "10/12/15",
+        "10/12/16",
+        "10/12/17",
+        "10/12/18"
+      ],
+      "legacy": true,
+      "scores": {
+        "base": {
+          "n": 121,
+          "sse": 3287.0695517361164,
+          "rmse": 5.212088263252537,
+          "peak": 13.034465834384108,
+          "outliers": 42,
+          "surface_sse": 3173.746433959903,
+          "surface_rmse": 5.1214557863530805,
+          "forward_peak": 12.607510754247764,
+          "backward_peak": 12.999443793218228
+        },
+        "vc": {
+          "n": 121,
+          "sse": 770.0560213178396,
+          "rmse": 2.5227166606129616,
+          "peak": 6.406409452361308,
+          "outliers": 16,
+          "surface_sse": 734.3186901742133,
+          "surface_rmse": 2.4634832058636023,
+          "forward_peak": 6.400109604365478,
+          "backward_peak": 6.347050663576179
+        },
+        "gapfill": {
+          "n": 121,
+          "sse": 2686.0908622294664,
+          "rmse": 4.71159187907381,
+          "peak": 12.822667792957754,
+          "outliers": 38,
+          "surface_sse": 2539.40434084428,
+          "surface_rmse": 4.58113662034328,
+          "forward_peak": 12.316476580777096,
+          "backward_peak": 12.284973645166021
+        }
+      },
+      "image": "figures/32-PHerc0500P2.png"
+    }
+  ],
+  "unsupported": [
+    {
+      "name": "PHerc0009B",
+      "mesh": 0,
+      "y": 112,
+      "x": 26,
+      "shape": "square5",
+      "target": 0.9,
+      "rank": 68990,
+      "count": 76657,
+      "variation": 0.04198105664656582,
+      "slot": 4,
+      "index": 18,
+      "missing_chunks": 22,
+      "reason": "missing sampled CT",
+      "hidden": 121,
+      "kind": "fragment",
+      "micron": 8.64,
+      "missing_box_keys": [
+        "28/33/54",
+        "28/33/55",
+        "28/33/56",
+        "28/34/54",
+        "28/34/55",
+        "28/34/56",
+        "29/33/54",
+        "29/33/55",
+        "29/33/56",
+        "29/34/54",
+        "29/34/55",
+        "29/34/56",
+        "30/33/54",
+        "30/33/55",
+        "30/33/56",
+        "30/34/54",
+        "30/34/55",
+        "30/34/56",
+        "31/33/55",
+        "31/33/56",
+        "31/34/55",
+        "31/34/56"
+      ],
+      "legacy": false
+    },
+    {
+      "name": "PHerc0500P2",
+      "mesh": 0,
+      "y": 277,
+      "x": 59,
+      "shape": "disc5",
+      "target": 0.7,
+      "rank": 16984,
+      "count": 24264,
+      "variation": 0.026466105369487125,
+      "slot": 5,
+      "index": 33,
+      "missing_chunks": 16,
+      "reason": "missing sampled CT",
+      "hidden": 89,
+      "kind": "fragment",
+      "micron": 9.362,
+      "missing_box_keys": [
+        "50/13/8",
+        "50/13/9",
+        "50/13/10",
+        "50/13/11",
+        "50/14/8",
+        "50/14/9",
+        "50/14/10",
+        "50/14/11",
+        "51/13/8",
+        "51/13/9",
+        "51/13/10",
+        "51/13/11",
+        "51/14/8",
+        "51/14/9",
+        "51/14/10",
+        "51/14/11"
+      ],
+      "legacy": true
+    },
+    {
+      "name": "PHerc0500P2",
+      "mesh": 0,
+      "y": 280,
+      "x": 32,
+      "shape": "gap8",
+      "target": 0.97,
+      "rank": 26759,
+      "count": 27587,
+      "variation": 0.06287794475327946,
+      "slot": 12,
+      "index": 40,
+      "missing_chunks": 6,
+      "reason": "missing sampled CT",
+      "hidden": 5,
+      "kind": "fragment",
+      "micron": 9.362,
+      "missing_box_keys": [
+        "50/13/4",
+        "50/13/5",
+        "50/13/6",
+        "50/14/4",
+        "50/14/5",
+        "50/14/6"
+      ],
+      "legacy": true
+    }
+  ],
+  "groups": {
+    "PHerc0009B": {
+      "scheduled": 2,
+      "hidden": 142,
+      "pairs": {
+        "vc": {
+          "base": {
+            "sites": 1,
+            "nodes": 21,
+            "rmse": 0.6488465415865193,
+            "surface_rmse": 0.5292634041403755,
+            "over10": []
+          },
+          "vc": {
+            "sites": 1,
+            "nodes": 21,
+            "rmse": 0.8531762643845792,
+            "surface_rmse": 0.822209769917893,
+            "over10": []
+          }
+        },
+        "gapfill": {
+          "base": {
+            "sites": 1,
+            "nodes": 21,
+            "rmse": 0.6488465415865193,
+            "surface_rmse": 0.5292634041403755,
+            "over10": []
+          },
+          "gapfill": {
+            "sites": 1,
+            "nodes": 21,
+            "rmse": 2.0283842320949454,
+            "surface_rmse": 1.9151300746133724,
+            "over10": []
+          }
+        }
+      },
+      "numeric": {
+        "base": {
+          "sites": 1,
+          "nodes": 21,
+          "rmse": 0.6488465415865193,
+          "surface_rmse": 0.5292634041403755,
+          "over10": []
+        },
+        "vc": {
+          "sites": 1,
+          "nodes": 21,
+          "rmse": 0.8531762643845792,
+          "surface_rmse": 0.822209769917893,
+          "over10": []
+        },
+        "gapfill": {
+          "sites": 1,
+          "nodes": 21,
+          "rmse": 2.0283842320949454,
+          "surface_rmse": 1.9151300746133724,
+          "over10": []
+        }
+      },
+      "allowed": {
+        "base": {
+          "sites": 1,
+          "nodes": 21,
+          "rmse": 0.6488465415865193,
+          "surface_rmse": 0.5292634041403755,
+          "over10": []
+        },
+        "vc": {
+          "sites": 1,
+          "nodes": 21,
+          "rmse": 0.8531762643845792,
+          "surface_rmse": 0.822209769917893,
+          "over10": []
+        },
+        "gapfill": {
+          "sites": 1,
+          "nodes": 21,
+          "rmse": 2.0283842320949454,
+          "surface_rmse": 1.9151300746133724,
+          "over10": []
+        }
+      }
+    },
+    "PHerc0500P2": {
+      "scheduled": 3,
+      "hidden": 215,
+      "pairs": {
+        "vc": {
+          "base": {
+            "sites": 1,
+            "nodes": 121,
+            "rmse": 5.212088263252537,
+            "surface_rmse": 5.1214557863530805,
+            "over10": [
+              32
+            ]
+          },
+          "vc": {
+            "sites": 1,
+            "nodes": 121,
+            "rmse": 2.5227166606129616,
+            "surface_rmse": 2.4634832058636023,
+            "over10": []
+          }
+        },
+        "gapfill": {
+          "base": {
+            "sites": 0,
+            "nodes": 0,
+            "rmse": null,
+            "surface_rmse": null,
+            "over10": []
+          },
+          "gapfill": {
+            "sites": 0,
+            "nodes": 0,
+            "rmse": null,
+            "surface_rmse": null,
+            "over10": []
+          }
+        }
+      },
+      "numeric": {
+        "base": {
+          "sites": 1,
+          "nodes": 121,
+          "rmse": 5.212088263252537,
+          "surface_rmse": 5.1214557863530805,
+          "over10": [
+            32
+          ]
+        },
+        "vc": {
+          "sites": 1,
+          "nodes": 121,
+          "rmse": 2.5227166606129616,
+          "surface_rmse": 2.4634832058636023,
+          "over10": []
+        },
+        "gapfill": {
+          "sites": 1,
+          "nodes": 121,
+          "rmse": 4.71159187907381,
+          "surface_rmse": 4.58113662034328,
+          "over10": [
+            32
+          ]
+        }
+      },
+      "allowed": {
+        "base": {
+          "sites": 1,
+          "nodes": 121,
+          "rmse": 5.212088263252537,
+          "surface_rmse": 5.1214557863530805,
+          "over10": [
+            32
+          ]
+        },
+        "vc": {
+          "sites": 1,
+          "nodes": 121,
+          "rmse": 2.5227166606129616,
+          "surface_rmse": 2.4634832058636023,
+          "over10": []
+        },
+        "gapfill": {
+          "sites": 0,
+          "nodes": 0,
+          "rmse": null,
+          "surface_rmse": null,
+          "over10": []
+        }
+      }
+    }
+  }
+}

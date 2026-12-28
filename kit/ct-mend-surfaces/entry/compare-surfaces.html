@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self' file:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>CT Mend 2.1 · Matched surface and XY views</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:1170px;margin:auto;padding:20px 3vw 38px;background:#f8f7f3;color:#173b38;font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,.controls,.choice,.tools,.legend,.heading,.cap{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header,.controls,.heading,.cap{justify-content:space-between}
+header{border-block:1px solid #93a59d;padding-block:6px;letter-spacing:.04em;font-size:13px}
+header b{letter-spacing:.12em}
+h1{font:normal clamp(29px,3.7vw,43px)/1.13 Georgia,serif;margin:16px 0 8px;letter-spacing:-.028em}
+h2{font-size:17px;margin:0 0 4px}
+p{margin:0 0 10px}.summary{color:#3f5753}
+button,select{cursor:pointer;background:#fffefa;color:#143435;border:1px solid #a9bcb5;border-radius:5px;font:inherit;padding:6px 11px;min-height:37px}
+button[aria-pressed=true]{background:#124f49;color:#fff;border-color:#124f49}
+button:hover,select:hover{border-color:#05564d}
+:focus-visible{outline:3px solid #c6672a;outline-offset:2px}
+label{cursor:pointer;white-space:nowrap}input{accent-color:#135c55;vertical-align:middle;width:16px;height:16px;margin:0 3px 2px 0}
+#siteList button{font:600 15px ui-monospace,monospace;min-width:47px}
+#cases button{font-weight:580}
+button.flag:not([aria-pressed=true]),.hold,#note{color:#913710}
+button.flag[aria-pressed=true]{background:#88370f;border-color:#88370f}
+.controls{margin-block:10px}.bar{border-block:1px solid #adbbb4;padding-block:7px;font-size:14px}.tools{gap:18px}
+#info,.legend,.cap,.tag,footer,.details{font-size:14px;color:#415b58}
+#note{font-size:14px;font-weight:600;margin-top:4px}
+.legend{margin:8px 0;gap:16px;font-size:13px}
+.legend i{display:inline-block;border:1px solid #344643;width:23px;height:5px;vertical-align:middle;margin-right:5px}
+.board,.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.heading{border-top:2px solid #91a7a0;padding:7px 0;gap:3px}.heading b{font-size:17px}
+.method:first-child .heading{border-color:#13554f}
+.tag.hold{color:#913710;font-weight:650}
+.img{position:relative;display:block;overflow:hidden;aspect-ratio:1;background:#263531;cursor:zoom-in}
+.img img,.img svg{position:absolute;width:100%;height:100%;inset:0;display:block}
+.img svg{pointer-events:none}
+.img.zoom img{width:var(--factor);height:var(--factor);left:var(--left);top:var(--top)}
+.cap{padding-block:7px;font-size:13px;gap:4px}
+.details,footer{border-top:1px solid #9daea7;margin-top:16px;padding-top:12px}
+.details h2{color:#173b38}
+#area{display:grid;gap:3px;margin:5px 0 10px}
+footer{font-size:13px}
+@media(max-width:760px){
+ body{font-size:14px;padding:12px 3vw 26px}.board{gap:8px}
+ .heading,.cap{display:grid;gap:2px}.heading b{font-size:15px}.tag,.cap{font-size:12px}
+ .details{grid-template-columns:1fr;gap:8px}.legend{gap:6px 12px}.tools{gap:12px}
+ #cases{display:grid;width:100%;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #cases button{padding-inline:4px}
+}
+@media(max-width:510px){
+ header,.legend{font-size:12px}header{gap:4px}
+ .choice,.tools{gap:6px}.bar,.tools{width:100%;justify-content:space-between}
+ .tools{font-size:13px}button,select{min-height:38px;padding-inline:8px}
+ #info,#note{font-size:13px}.legend i{width:16px}
+ .cap{font-size:11px}.heading{min-height:59px}
+}
+@media(max-width:345px){.board{grid-template-columns:1fr}.heading,.cap{display:flex}.heading{min-height:auto}}
+</style>
+</head>
+<body>
+<header><b>VESUVIUS CHALLENGE / CT MEND</b><span>Offline review · Natural gaps</span></header>
+<main>
+<h1>Which sheet does the surface follow?</h1>
+<p class="summary">Choose a gap and compare both surfaces above the same CT section. Step through Z to follow the solid intersection lines.</p>
+<div class="controls">
+ <div class="choice" id="cases" role="group" aria-label="Surface window"></div>
+ <div class="choice">Gap <div class="choice" id="siteList" role="group" aria-label="Gap number"></div></div>
+</div>
+<div class="controls bar">
+ <div class="choice"><label for="height">XY section</label>
+ <select id="height"><option value="0">Z −12</option><option value="1" selected>Central Z</option><option value="2">Z +12</option></select></div>
+ <div class="tools">
+ <label><input id="edge" type="checkbox" checked>Outlines</label>
+ <label><input id="cut" type="checkbox" checked>Intersections</label>
+ <button id="zoom" type="button" aria-pressed="false">Zoom to gap</button>
+ </div>
+</div>
+<div aria-live="polite"><div id="info"></div><div id="note"></div></div>
+<div class="legend"><span><i style="background:#ffad51"></i>Selected patch</span>
+<span><i style="background:#52ffca"></i>Unchanged surface</span>
+<span><i style="background:#dd91ff"></i>Other patch</span></div>
+<div class="board" id="board"></div>
+<div class="details">
+ <section><h2>How much of this window changed?</h2>
+ <div id="area"></div>
+ <p>Dashed outlines enclose triangles touching proposed vertices. Areas include every patch in this window, even flagged proposals. Most of the visible surface was already present.</p></section>
+ <section><h2>How to inspect the match</h2>
+ <p>Open an image to see the full raster without overlays. Both columns use the same XY crop, centered on a CT Mend vertex. The zoom changes only the surface view.</p>
+ <p>Elastic disagreement measures the largest distance to a separate elastic fit. These natural gaps lack ground truth. Neither a smooth trace nor a passed check establishes sheet identity or readable text.</p></section>
+</div>
+</main>
+<footer>CT scans and meshes by Giorgio Angelotti et al. · Vesuvius Challenge · CC BY-NC 4.0<br>
+Local processing includes cropping, grayscale mapping, surface sampling and intersection overlays.</footer>
+<script>
+const panels=@@DATA@@;
+const $=id=>document.getElementById(id);
+const methods=['mend','gapfill'], names=['CT Mend 2.1','tifxyz-gapfill'];
+const colors=['#ffad51','#52ffca','#dd91ff'];
+const pad=i=>String(i).padStart(2,'0');
+let zoom=false,at=0,idx=0;
+function readHash(){
+ const [n,id]=location.hash.slice(1).split('/').map(Number);
+ at=Number.isInteger(n)&&n>=1&&n<=panels.length?n-1:0;
+ idx=Math.max(0,panels[at].sites.findIndex(s=>s.id===id));
+ draw();
+}
+function strokes(path,color,dash=false){
+ if(!path)return '';
+ const attrs=' fill="none" stroke-linejoin="round" stroke-linecap="round" vector-effect="non-scaling-stroke" '+(dash?'stroke-dasharray="5 4"':'');
+ return '<path d="'+path+'" stroke="#102128" stroke-width="3.5" '+attrs+'/><path d="'+path+'" stroke="'+color+'" stroke-width="1.8" '+attrs+'/>';
+}
+function outline(panel,site){
+ let svg='';
+ for(const [id,edges] of Object.entries(panel.paths)){
+  const path=edges.map(([a,b,c,d])=>'M'+a+' '+b+'L'+c+' '+d).join('');
+  svg+=strokes(path,colors[Number(id)===site.id?0:2],true);
+ }
+ return svg;
+}
+function trace(segments,id,uv){
+ const path=['','',''];
+ for(const [flag,x,y,u,v,i,j,a,b] of segments){
+  path[flag===id?0:flag===0?1:2]+=uv?'M'+u+' '+v+'L'+a+' '+b:'M'+x+' '+y+'L'+i+' '+j;
+ }
+ return [1,2,0].map(n=>strokes(path[n],colors[n])).join('');
+}
+function picture(src,alt,size,box,paths){
+ const [left,top,span]=box;
+ const style='--factor:'+size*100/span+'%;--left:'+(-left*100/span)+'%;--top:'+(-top*100/span)+'%';
+ return '<a class="img '+(size!==span?'zoom':'')+'" style="'+style+'" href="'+src+'" target="_blank" rel="noopener" aria-label="Open full image · '+alt+'"><img alt="'+alt+'" src="'+src+'">'+
+ '<svg aria-hidden="true" viewBox="'+left+' '+top+' '+span+' '+span+'">'+paths+'</svg></a>';
+}
+function choose(n,j){
+ at=n;idx=j;
+ history.replaceState(null,'','#'+(n+1)+'/'+panels[at].sites[j].id);
+ draw();
+}
+function draw(){
+ const r=panels[at],s=r.sites[idx],dir=pad(at+1)+'/',size=(r.side-1)*20;
+ const h=+$('height').value,z=s.xyz[2]+(h-1)*12;
+ $('cases').innerHTML=panels.map((p,j)=>{
+  const flagged=p.sites.some(q=>q.alert);
+  return '<button type="button" aria-pressed="'+(j===at)+'" data-n="'+j+'" class="'+(flagged?'flag':'')+'">PHerc. '+p.name+' '+(j?'B':'A')+(flagged?' · !':'')+'</button>';
+ }).join('');
+ $('siteList').innerHTML=r.sites.map((q,j)=>{
+  const flag=q.alert||!q.gapfill;
+  return '<button type="button" aria-pressed="'+(idx===j)+'" data-i="'+j+'" class="'+(flag?'flag':'')+'">'+pad(q.id)+(flag?' !':'')+'</button>';
+ }).join('');
+ $('info').textContent='Gap '+pad(s.id)+' · '+s.nodes+' vertices · '+r.micron.toFixed(3)+' µm/voxel · Elastic peak '+s.elastic_peak.toFixed(3)+' voxels · XY ('+s.xyz.slice(0,2).join(', ')+') · Z '+z;
+ const flags=r.sites.filter(q=>q.alert).map(q=>'#'+pad(q.id));
+ $('note').textContent=flags.length?'CT Mend 2.1 elastic alert at '+flags.join(', ')+'. Inspect this patch on adjacent slices. This window includes a diagnostic proposal.':'';
+ $('area').innerHTML=methods.map((m,j)=>{
+  const a=r.areas[m];
+  return '<div><b>'+names[j]+'</b> · '+a.changed_mm2.toFixed(3)+' mm² touched of '+a.total_mm2.toFixed(3)+' mm² total</div>';
+ }).join('');
+ $('zoom').setAttribute('aria-pressed',zoom);
+ $('zoom').textContent=zoom?'Full window':'Zoom to gap';
+ const [[x0,y0],[x1,y1]]=s.box;
+ const span=zoom?Math.min(size,Math.max(320,x1-x0+140,y1-y0+140)):size;
+ const start=value=>Math.max(0,Math.min(size-span,value-span/2));
+ const box=[start((x0+x1)/2),start((y0+y1)/2),span];
+ const edge=$('edge').checked?outline(r,s):'';
+ const lines=$('cut').checked;
+ $('board').innerHTML=methods.map((m,j)=>{
+  const ref=s.lines[m][h],flag=m==='mend'?s.alert:!s.gapfill;
+  const status=m==='gapfill'?(s.gapfill?'Passed check':'Declined'):(s.alert?'Elastic alert':'No elastic alert');
+  const image=picture(dir+m+'-1.png',names[j]+' surface',size,box,edge+(lines?trace(ref,s.id,true):''));
+  const xy=picture(dir+'xy-'+pad(s.id)+'-'+h+'.png','XY at Z '+z+' · '+names[j],257,[0,0,257],lines?trace(ref,s.id,false):'');
+  return '<div class="method" id="col-'+m+'"><div class="heading"><b>'+names[j]+'</b><span class="tag '+(flag?'hold':'')+'">'+status+'</span></div>'+image+'<div class="cap"><b>XY · Z '+z+'</b><span>257 × 257 · '+(257*r.micron/1000).toFixed(2)+' mm</span></div>'+xy+'</div>';
+ }).join('');
+}
+$('cases').addEventListener('click',e=>{if(e.target.dataset.n!==undefined){choose(+e.target.dataset.n,0);$('cases').children[at].focus({preventScroll:true})}});
+$('siteList').addEventListener('click',e=>{if(e.target.dataset.i!==undefined){choose(at,+e.target.dataset.i);$('siteList').children[idx].focus({preventScroll:true})}});
+for(const id of ['height','edge','cut'])$(id).addEventListener('change',draw);
+$('zoom').onclick=()=>{zoom=!zoom;draw()};
+window.onhashchange=readHash;
+readHash();
+</script>
+</body></html>

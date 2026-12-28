@@ -1,0 +1,4458 @@
+{
+  "rows": [
+    {
+      "panel": "spatial",
+      "id": 1,
+      "name": "PHerc0211",
+      "index": 24,
+      "stratum": "spatial/8-10um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 36.36616039276123,
+        "rmse": 0.8614908813375683,
+        "peak": 1.7462019065454613,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 124.78288894891739,
+        "rmse": 1.595803738053671,
+        "peak": 3.817612675001378,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 132.90680187341377,
+        "rmse": 1.646931605046889,
+        "peak": 3.474533659282674,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 2,
+      "name": "PHerc0211",
+      "index": 25,
+      "stratum": "spatial/8-10um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 157.35664248466492,
+        "rmse": 1.7920267996621722,
+        "peak": 4.207894225235245,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 142.2115000486374,
+        "rmse": 1.7036066186760022,
+        "peak": 3.493269989395471,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 409.4459906399808,
+        "rmse": 2.8906816886862052,
+        "peak": 6.852509657313423,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 3,
+      "name": "PHerc0211",
+      "index": 26,
+      "stratum": "spatial/8-10um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 21.796126544475555,
+        "rmse": 0.6669474560045414,
+        "peak": 1.5168257410690538,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 557.8433842658997,
+        "rmse": 3.3741011932912417,
+        "peak": 8.0043487649909,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 232.2579702107756,
+        "rmse": 2.177144592288283,
+        "peak": 5.308587410615336,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 4,
+      "name": "PHerc0211",
+      "index": 27,
+      "stratum": "spatial/8-10um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 10.737403988838196,
+        "rmse": 0.46811397506350855,
+        "peak": 1.1499807408005531,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 191.21634763479233,
+        "rmse": 1.9754428469399903,
+        "peak": 4.083060956972679,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 93.2849031588884,
+        "rmse": 1.3797730008428435,
+        "peak": 3.257430543921853,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 5,
+      "name": "PHerc0211",
+      "index": 28,
+      "stratum": "spatial/8-10um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 14.578115105628967,
+        "rmse": 0.5454471130880623,
+        "peak": 1.542196365377343,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 64.87259232997894,
+        "rmse": 1.1506217691812788,
+        "peak": 3.008794906496627,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 59.55207588056538,
+        "rmse": 1.102428449995045,
+        "peak": 2.704374205573243,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 6,
+      "name": "PHerc0211",
+      "index": 29,
+      "stratum": "spatial/8-10um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 15.921279966831207,
+        "rmse": 0.5700211232539887,
+        "peak": 1.3176882017304103,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 59.63992202281952,
+        "rmse": 1.103241254563945,
+        "peak": 2.497239030696108,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 87.21360991399395,
+        "rmse": 1.3341175323342052,
+        "peak": 4.509309994984962,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 7,
+      "name": "PHerc0211",
+      "index": 30,
+      "stratum": "spatial/8-10um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 160.69844830036163,
+        "rmse": 1.8109555956442265,
+        "peak": 4.122685339331492,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1054.6003049612045,
+        "rmse": 4.639230022675087,
+        "peak": 12.26033149010114,
+        "over10": 2
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 217.22521833862803,
+        "rmse": 2.1055088983892922,
+        "peak": 5.248244299675624,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 8,
+      "name": "PHerc0211",
+      "index": 31,
+      "stratum": "spatial/8-10um",
+      "nodes": 25,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 25.20339697599411,
+        "rmse": 1.0040596989421318,
+        "peak": 2.2371299805315834,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 324.47878873348236,
+        "rmse": 3.6026589554576622,
+        "peak": 7.105440270784671,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 83.70337601767858,
+        "rmse": 1.8297909827920629,
+        "peak": 4.503405876926127,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 9,
+      "name": "PHerc0211",
+      "index": 32,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1.0751846432685852,
+        "rmse": 0.3456370355780412,
+        "peak": 0.6098826812272935,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 6.2799888253211975,
+        "rmse": 0.8353301958787314,
+        "peak": 1.3013135262042765,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 14.969383519910533,
+        "rmse": 1.2896762522220895,
+        "peak": 2.458986319702051,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 10,
+      "name": "PHerc0211",
+      "index": 33,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 2.24584424495697,
+        "rmse": 0.4995380360289528,
+        "peak": 1.097367027977677,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 8.849201381206512,
+        "rmse": 0.9915869089050312,
+        "peak": 1.7099946790467402,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 43.22477236200334,
+        "rmse": 2.1915183058024037,
+        "peak": 4.2122693952876835,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 11,
+      "name": "PHerc0211",
+      "index": 34,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3.379643678665161,
+        "rmse": 0.6127935739677179,
+        "peak": 0.8978908036498262,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 60.309454917907715,
+        "rmse": 2.5886387439027083,
+        "peak": 3.8290473916644467,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 21.429771234300375,
+        "rmse": 1.5430766969596947,
+        "peak": 2.5505038619247897,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 12,
+      "name": "PHerc0211",
+      "index": 35,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 0.9903466701507568,
+        "rmse": 0.33172054338801454,
+        "peak": 0.6481455869724998,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3.94538277387619,
+        "rmse": 0.6620995874972444,
+        "peak": 1.1252583366056412,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 24.596522985460837,
+        "rmse": 1.6531627259240202,
+        "peak": 2.822005821186411,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 13,
+      "name": "PHerc0211",
+      "index": 36,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3.8607853055000305,
+        "rmse": 0.6549627050875179,
+        "peak": 1.14293303886941,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 16.73388010263443,
+        "rmse": 1.3635688509950004,
+        "peak": 2.007489382500795,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 19.843887222231363,
+        "rmse": 1.4848826074897998,
+        "peak": 2.713042648640396,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 14,
+      "name": "PHerc0211",
+      "index": 37,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1.360866367816925,
+        "rmse": 0.3888539239893055,
+        "peak": 0.8255382299345104,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 38.021127223968506,
+        "rmse": 2.05537580299858,
+        "peak": 3.3290029093190228,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 24.064759464090603,
+        "rmse": 1.6351948393621885,
+        "peak": 2.790813778325656,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 15,
+      "name": "PHerc0211",
+      "index": 38,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 0.555105984210968,
+        "rmse": 0.24835144994565173,
+        "peak": 0.5530830604472466,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 6.307606399059296,
+        "rmse": 0.8371649511601837,
+        "peak": 1.4519650741795644,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 22.188783738079103,
+        "rmse": 1.5701657286229764,
+        "peak": 3.270015307132255,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 16,
+      "name": "PHerc0841",
+      "index": 39,
+      "stratum": "spatial/8-10um",
+      "nodes": 25,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 35.08268064260483,
+        "rmse": 1.1846126901667875,
+        "peak": 2.3262780178910214,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 143.4767118692398,
+        "rmse": 2.3956352966947185,
+        "peak": 3.78925459856556,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 59.834325367160275,
+        "rmse": 1.5470530096562338,
+        "peak": 3.6093290939212777,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 17,
+      "name": "PHerc0841",
+      "index": 40,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 25.91101038455963,
+        "rmse": 1.6967619614548055,
+        "peak": 3.1110701995857943,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 223.71017444133759,
+        "rmse": 4.9856480069332525,
+        "peak": 7.933747854008616,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 40.74320552876685,
+        "rmse": 2.1276801537189862,
+        "peak": 3.1959477317317018,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 18,
+      "name": "PHerc0841",
+      "index": 41,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "irregular grid",
+        "sse": 32.00270056724548,
+        "rmse": 1.8856976477110088,
+        "peak": 3.3335791119722797,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 214.6686516404152,
+        "rmse": 4.8838583522140135,
+        "peak": 7.694575926098782,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 71.70762715946998,
+        "rmse": 2.8226785379901123,
+        "peak": 4.621741518246092,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 19,
+      "name": "PHerc0841",
+      "index": 42,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 24.74050372838974,
+        "rmse": 1.6579942275864445,
+        "peak": 2.5410995645461822,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 11.63442063331604,
+        "rmse": 1.1369755510571817,
+        "peak": 2.284185532672085,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 54.369788335152045,
+        "rmse": 2.4578624031451946,
+        "peak": 3.654065994241685,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 20,
+      "name": "PHerc0841",
+      "index": 43,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 2.9165109395980835,
+        "rmse": 0.5692598449446911,
+        "peak": 0.8904541922626151,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1.1818055510520935,
+        "rmse": 0.3623696012287414,
+        "peak": 0.6604704250353258,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 15.78833221447519,
+        "rmse": 1.3244844789357435,
+        "peak": 2.3313476340112915,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 21,
+      "name": "PHerc0841",
+      "index": 44,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 4.286278069019318,
+        "rmse": 0.6901109467179347,
+        "peak": 1.1778317438113715,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 11.42699021100998,
+        "rmse": 1.1267943818643706,
+        "peak": 2.3679587237813813,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 10.770305078891674,
+        "rmse": 1.0939380989440386,
+        "peak": 1.7725733927851721,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 22,
+      "name": "PHerc0841",
+      "index": 45,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 5.882926404476166,
+        "rmse": 0.808491489989994,
+        "peak": 1.4817692824245532,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 12.40211045742035,
+        "rmse": 1.1738876747997253,
+        "peak": 1.7707141181609602,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 58.849185486156486,
+        "rmse": 2.557107425852641,
+        "peak": 4.953975638054123,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 23,
+      "name": "PHerc0841",
+      "index": 46,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 27.585519552230835,
+        "rmse": 1.7507306269171303,
+        "peak": 3.568499014825566,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 20.160669028759003,
+        "rmse": 1.4966877885947951,
+        "peak": 2.557280702949428,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Weak or inconsistent sheet orientation",
+        "sse": 124.02027781396094,
+        "rmse": 3.712146396388198,
+        "peak": 7.44951482920144,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 24,
+      "name": "PHerc0841",
+      "index": 47,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3.619153916835785,
+        "rmse": 0.6341358001104762,
+        "peak": 1.3187798853737636,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 44.20957261323929,
+        "rmse": 2.2163426483295323,
+        "peak": 3.476589588531229,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 19.723403245090616,
+        "rmse": 1.4803679439431647,
+        "peak": 2.3256747199413534,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 25,
+      "name": "PHerc0800",
+      "index": 48,
+      "stratum": "spatial/8-10um",
+      "nodes": 25,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 89.42069619894028,
+        "rmse": 1.8912503398433564,
+        "peak": 3.31717769964552,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 17.312038719654083,
+        "rmse": 0.8321547625208686,
+        "peak": 1.5571848876306529,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": false,
+        "accepted": false,
+        "reason": "Another gap is inside the four-vertex rim"
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 26,
+      "name": "PHerc0800",
+      "index": 49,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3.0401654839515686,
+        "rmse": 0.5812023441827361,
+        "peak": 1.2760057119896375,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 23.2124445438385,
+        "rmse": 1.6059764957405025,
+        "peak": 2.851352056811592,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 22.807580732379602,
+        "rmse": 1.5919094311332749,
+        "peak": 2.9391594742900993,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 27,
+      "name": "PHerc0800",
+      "index": 50,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 5.743813931941986,
+        "rmse": 0.7988751767288517,
+        "peak": 1.7140878040876641,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 7.717540681362152,
+        "rmse": 0.926015399521709,
+        "peak": 1.3506051129064571,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 12.218338883509386,
+        "rmse": 1.165158019016657,
+        "peak": 1.7588532154961636,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 28,
+      "name": "PHerc0800",
+      "index": 51,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 0.6556794047355652,
+        "rmse": 0.2699134438905194,
+        "peak": 0.5254635104423779,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1.9111560583114624,
+        "rmse": 0.46081522668605257,
+        "peak": 0.8888421199501857,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3.372370267236452,
+        "rmse": 0.6121338150034819,
+        "peak": 1.124559590107353,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 29,
+      "name": "PHerc0009B",
+      "index": 52,
+      "stratum": "spatial/8-10um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1.656320333480835,
+        "rmse": 0.4289936976331723,
+        "peak": 0.7829213384624593,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3.6623377799987793,
+        "rmse": 0.6379078460090175,
+        "peak": 0.9844818057291702,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 120.08612267034763,
+        "rmse": 3.6527937963875696,
+        "peak": 6.6311573947863405,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 30,
+      "name": "PHercParis4",
+      "index": 53,
+      "stratum": "spatial/2-3um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 958.5807390213013,
+        "rmse": 4.422993581831712,
+        "peak": 8.961680320808329,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 927.5528421401978,
+        "rmse": 4.350821743026928,
+        "peak": 9.031937464119974,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 1194.4063764923617,
+        "rmse": 4.937169263513133,
+        "peak": 10.603607137065062,
+        "over10": 2
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 31,
+      "name": "PHercParis4",
+      "index": 54,
+      "stratum": "spatial/2-3um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 196.10282230377197,
+        "rmse": 2.0005245348064826,
+        "peak": 5.5690029579191735,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 160.36119556427002,
+        "rmse": 1.8090543000405783,
+        "peak": 3.405424665501321,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 423.31918485769313,
+        "rmse": 2.939245998196154,
+        "peak": 7.126576350098844,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 32,
+      "name": "PHercParis4",
+      "index": 55,
+      "stratum": "spatial/2-3um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 136.62511825561523,
+        "rmse": 1.6698106837310485,
+        "peak": 3.934643390400093,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1492.0622100830078,
+        "rmse": 5.518174443180236,
+        "peak": 10.925592229228913,
+        "over10": 3
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 365.07121086254,
+        "rmse": 2.7295481081574136,
+        "peak": 6.0647765754661425,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 33,
+      "name": "PHercParis4",
+      "index": 56,
+      "stratum": "spatial/2-3um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 13.18508243560791,
+        "rmse": 0.5187324117619858,
+        "peak": 1.382496943272114,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 177.8101348876953,
+        "rmse": 1.9049352385354705,
+        "peak": 3.5136306191991538,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 193.20982870332284,
+        "rmse": 1.9857134054639511,
+        "peak": 4.047926854912621,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 34,
+      "name": "PHercParis4",
+      "index": 57,
+      "stratum": "spatial/2-3um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 772.7645111083984,
+        "rmse": 3.971234607566602,
+        "peak": 6.853515137971093,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 678.7814531326294,
+        "rmse": 3.7219192249419435,
+        "peak": 7.718456679728513,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 965.3009534029172,
+        "rmse": 4.438470396116481,
+        "peak": 9.71730964242402,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 35,
+      "name": "PHercParis4",
+      "index": 58,
+      "stratum": "spatial/2-3um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 85.9471321105957,
+        "rmse": 1.324395373103467,
+        "peak": 2.3408486273449163,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 15.902520179748535,
+        "rmse": 0.5696852009295427,
+        "peak": 1.2198094384874814,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 303.14275214237387,
+        "rmse": 2.48728502154775,
+        "peak": 5.832383620954475,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 36,
+      "name": "PHercParis4",
+      "index": 59,
+      "stratum": "spatial/2-3um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 37.137701988220215,
+        "rmse": 0.8705815788735033,
+        "peak": 2.127684076147835,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 440.33678913116455,
+        "rmse": 2.997743331959806,
+        "peak": 6.180023299978831,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 132.5232527687852,
+        "rmse": 1.6445534892349352,
+        "peak": 4.100499484322704,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 37,
+      "name": "PHercParis4",
+      "index": 60,
+      "stratum": "spatial/2-3um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 53.76414680480957,
+        "rmse": 1.0474862699875547,
+        "peak": 2.2502822698918137,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 139.6970672607422,
+        "rmse": 1.6884787698818358,
+        "peak": 3.9712886350467604,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 175.86789868822635,
+        "rmse": 1.8945027816172875,
+        "peak": 4.8063722961163124,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 38,
+      "name": "PHercParis4",
+      "index": 61,
+      "stratum": "spatial/2-3um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 161.60021591186523,
+        "rmse": 1.8160296225662362,
+        "peak": 4.863744408793729,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 101.75238418579102,
+        "rmse": 1.441034097132256,
+        "peak": 3.0081206721186144,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 274.26188036419836,
+        "rmse": 2.365836264816823,
+        "peak": 5.987152864139648,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 39,
+      "name": "PHercParis4",
+      "index": 62,
+      "stratum": "spatial/2-3um",
+      "nodes": 49,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 281.94277572631836,
+        "rmse": 2.3987359584781927,
+        "peak": 5.44966011037418,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 2054.1068077087402,
+        "rmse": 6.4746078719947775,
+        "peak": 14.970022892039397,
+        "over10": 6
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Weak or inconsistent sheet orientation",
+        "sse": 634.99306899954,
+        "rmse": 3.599866973164482,
+        "peak": 9.02539496814044,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 40,
+      "name": "PHercParis4",
+      "index": 63,
+      "stratum": "spatial/2-3um",
+      "nodes": 25,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 56.48801040649414,
+        "rmse": 1.5031701221950113,
+        "peak": 3.3095649815997934,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 143.9242057800293,
+        "rmse": 2.3993682983654616,
+        "peak": 4.105692674970765,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 267.49487756378954,
+        "rmse": 3.2710541271204274,
+        "peak": 7.577822351635121,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 41,
+      "name": "PHercParis4",
+      "index": 64,
+      "stratum": "spatial/2-3um",
+      "nodes": 25,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 196.40025901794434,
+        "rmse": 2.8028575348593394,
+        "peak": 4.890936698365104,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 240.28123092651367,
+        "rmse": 3.1002014833008107,
+        "peak": 5.544199209495701,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 575.8713277075445,
+        "rmse": 4.799463835503064,
+        "peak": 8.174693700701692,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 42,
+      "name": "PHercParis4",
+      "index": 65,
+      "stratum": "spatial/2-3um",
+      "nodes": 25,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 23.226459503173828,
+        "rmse": 0.9638767452983567,
+        "peak": 1.8382673049832314,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 18.081643104553223,
+        "rmse": 0.8504503067094096,
+        "peak": 1.6402133970288648,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 166.6690212739706,
+        "rmse": 2.5820071361169443,
+        "peak": 4.809236896165567,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 43,
+      "name": "PHercParis4",
+      "index": 66,
+      "stratum": "spatial/2-3um",
+      "nodes": 25,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 37.555495262145996,
+        "rmse": 1.2256507701975468,
+        "peak": 2.6336592492689266,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 83.78298568725586,
+        "rmse": 1.8306609264116156,
+        "peak": 3.3075859039061632,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 322.6937413203629,
+        "rmse": 3.592735678116958,
+        "peak": 7.457733631081136,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 44,
+      "name": "PHercParis4",
+      "index": 67,
+      "stratum": "spatial/2-3um",
+      "nodes": 25,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 62.7084903717041,
+        "rmse": 1.583773852186026,
+        "peak": 3.3728291629580056,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1384.6931772232056,
+        "rmse": 7.442293133767859,
+        "peak": 11.965967875898349,
+        "over10": 6
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Weak or inconsistent sheet orientation",
+        "sse": 201.14785547574817,
+        "rmse": 2.8365320761503696,
+        "peak": 5.72793041668095,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 45,
+      "name": "PHercParis4",
+      "index": 68,
+      "stratum": "spatial/2-3um",
+      "nodes": 25,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 73.75004863739014,
+        "rmse": 1.7175569700873405,
+        "peak": 4.57790335160974,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 319.6447172164917,
+        "rmse": 3.5757221212867853,
+        "peak": 8.036048969383529,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 233.28791202362365,
+        "rmse": 3.054753096560334,
+        "peak": 7.181459257822153,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 46,
+      "name": "PHercParis4",
+      "index": 69,
+      "stratum": "spatial/2-3um",
+      "nodes": 25,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 15.261157035827637,
+        "rmse": 0.7813106177654988,
+        "peak": 1.890492836612507,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 206.34655475616455,
+        "rmse": 2.872953565626598,
+        "peak": 5.311394071467666,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 323.07128555531136,
+        "rmse": 3.5948367726800137,
+        "peak": 8.468101619696588,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 47,
+      "name": "PHercParis4",
+      "index": 70,
+      "stratum": "spatial/2-3um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 6.309121131896973,
+        "rmse": 0.8372654651301842,
+        "peak": 1.4100291017816242,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 15.738930702209473,
+        "rmse": 1.3224107070132465,
+        "peak": 2.1238177881766336,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 104.386341934024,
+        "rmse": 3.405654479995553,
+        "peak": 5.996507820593319,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 48,
+      "name": "PHercParis4",
+      "index": 71,
+      "stratum": "spatial/2-3um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1.9438972473144531,
+        "rmse": 0.4647457186838188,
+        "peak": 0.7257666382073273,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 2.577239990234375,
+        "rmse": 0.5351261523369332,
+        "peak": 0.7542502453544099,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 5.671438759364062,
+        "rmse": 0.7938260906215935,
+        "peak": 1.3456954451819696,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 49,
+      "name": "PHercParis4",
+      "index": 72,
+      "stratum": "spatial/2-3um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 45.51436233520508,
+        "rmse": 2.24881110157753,
+        "peak": 4.087680772989456,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 87.62114143371582,
+        "rmse": 3.12020550309174,
+        "peak": 4.320878003930858,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 51.27240673398652,
+        "rmse": 2.3868251049362748,
+        "peak": 4.131052034605979,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 50,
+      "name": "PHercParis4",
+      "index": 73,
+      "stratum": "spatial/2-3um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 0.5608320236206055,
+        "rmse": 0.24962906339442606,
+        "peak": 0.46143792353402274,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 27.818456649780273,
+        "rmse": 1.7581068305860608,
+        "peak": 2.610987912872166,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Weak or inconsistent sheet orientation",
+        "sse": 53.24261011690286,
+        "rmse": 2.432251131882718,
+        "peak": 4.76951499236598,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 51,
+      "name": "PHercParis4",
+      "index": 74,
+      "stratum": "spatial/2-3um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 14.081524848937988,
+        "rmse": 1.2508452630538363,
+        "peak": 2.144613295689765,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 271.3494873046875,
+        "rmse": 5.490896377992774,
+        "peak": 7.860751386064543,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 95.29303484764633,
+        "rmse": 3.2539383803433974,
+        "peak": 4.73083077202386,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "spatial",
+      "id": 52,
+      "name": "PHercParis4",
+      "index": 75,
+      "stratum": "spatial/2-3um",
+      "nodes": 9,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 0.4077901840209961,
+        "rmse": 0.21286150531925058,
+        "peak": 0.43165498597433566,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 2.641726493835449,
+        "rmse": 0.5417796286145471,
+        "peak": 0.8865918308121785,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 10.824185084804295,
+        "rmse": 1.09667097693197,
+        "peak": 1.7304443388943367,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "large",
+      "id": 1,
+      "name": "PHerc0211",
+      "index": 76,
+      "stratum": "large/8-10um",
+      "nodes": 169,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 463.65653496980667,
+        "rmse": 1.6563604054434378,
+        "peak": 3.3856685730551104,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1446.3977851867676,
+        "rmse": 2.9255028245163364,
+        "peak": 6.391154600737452,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 3384.3279235007576,
+        "rmse": 4.474998213943485,
+        "peak": 9.773660780345216,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "large",
+      "id": 2,
+      "name": "PHerc0211",
+      "index": 77,
+      "stratum": "large/8-10um",
+      "nodes": 169,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1355.7744153738022,
+        "rmse": 2.8323724717593013,
+        "peak": 10.84851604896403,
+        "over10": 1
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 10924.611716032028,
+        "rmse": 8.040066720863027,
+        "peak": 26.327011621404772,
+        "over10": 32
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 2460.1094894829725,
+        "rmse": 3.8153454475990283,
+        "peak": 11.91228441933192,
+        "over10": 4
+      }
+    },
+    {
+      "panel": "large",
+      "id": 3,
+      "name": "PHerc0211",
+      "index": 78,
+      "stratum": "large/8-10um",
+      "nodes": 121,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 223.2802340388298,
+        "rmse": 1.3584149551604443,
+        "peak": 3.8430449606761616,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 643.1331868171692,
+        "rmse": 2.305460974355048,
+        "peak": 7.77910070341967,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 1018.8063075237463,
+        "rmse": 2.9017041267226444,
+        "peak": 8.332875078520207,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "large",
+      "id": 4,
+      "name": "PHerc0211",
+      "index": 79,
+      "stratum": "large/8-10um",
+      "nodes": 121,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 807.1441791057587,
+        "rmse": 2.582752998345141,
+        "peak": 5.613568351055956,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3052.2486216425896,
+        "rmse": 5.022469036259626,
+        "peak": 11.902130027382043,
+        "over10": 9
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1540.8757449443683,
+        "rmse": 3.5685445616940856,
+        "peak": 8.174625382665363,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "large",
+      "id": 5,
+      "name": "PHerc0841",
+      "index": 80,
+      "stratum": "large/8-10um",
+      "nodes": 169,
+      "base": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "visible rim prediction error | variable curvature over unsupported span",
+        "sse": 12696.637919783592,
+        "rmse": 8.667642991511896,
+        "peak": 20.96450162565416,
+        "over10": 43
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 28691.55002939701,
+        "rmse": 13.029677101948744,
+        "peak": 28.887604701530446,
+        "over10": 73
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 7462.296620133911,
+        "rmse": 6.644968119003095,
+        "peak": 13.958713402665037,
+        "over10": 23
+      }
+    },
+    {
+      "panel": "large",
+      "id": 6,
+      "name": "PHerc0841",
+      "index": 81,
+      "stratum": "large/8-10um",
+      "nodes": 169,
+      "base": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "visible rim prediction error",
+        "sse": 2335.230464220047,
+        "rmse": 3.71724787187336,
+        "peak": 11.518684363837927,
+        "over10": 3
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 9175.674178600311,
+        "rmse": 7.36844149402636,
+        "peak": 18.670013085908803,
+        "over10": 30
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 9356.558914412148,
+        "rmse": 7.440715955567235,
+        "peak": 20.789071819982574,
+        "over10": 28
+      }
+    },
+    {
+      "panel": "large",
+      "id": 7,
+      "name": "PHerc0841",
+      "index": 82,
+      "stratum": "large/8-10um",
+      "nodes": 121,
+      "base": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "unstable displacement | visible rim prediction error | variable curvature over unsupported span",
+        "sse": 3310.121399641037,
+        "rmse": 5.230332226890079,
+        "peak": 15.202605982563,
+        "over10": 8
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 9068.532942056656,
+        "rmse": 8.65716773778455,
+        "peak": 19.90311270773471,
+        "over10": 31
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 13454.521509332655,
+        "rmse": 10.544875183666843,
+        "peak": 28.751264643530046,
+        "over10": 30
+      }
+    },
+    {
+      "panel": "large",
+      "id": 8,
+      "name": "PHerc0841",
+      "index": 83,
+      "stratum": "large/8-10um",
+      "nodes": 121,
+      "base": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "irregular grid | visible rim prediction error | variable curvature over unsupported span",
+        "sse": 12768.848357737064,
+        "rmse": 10.272666274049413,
+        "peak": 26.14821130240433,
+        "over10": 45
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 14997.381265461445,
+        "rmse": 11.133072339410958,
+        "peak": 21.490724963806734,
+        "over10": 57
+      },
+      "gapfill": {
+        "numeric": false,
+        "accepted": false,
+        "reason": "Another gap is inside the four-vertex rim"
+      }
+    },
+    {
+      "panel": "large",
+      "id": 9,
+      "name": "PHerc0800",
+      "index": 84,
+      "stratum": "large/8-10um",
+      "nodes": 121,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 208.73843973875046,
+        "rmse": 1.3134348374476283,
+        "peak": 4.022595511915296,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1770.1559705734253,
+        "rmse": 3.824838321623181,
+        "peak": 9.817636081149745,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": false,
+        "accepted": false,
+        "reason": "Another gap is inside the four-vertex rim"
+      }
+    },
+    {
+      "panel": "large",
+      "id": 10,
+      "name": "PHerc0009B",
+      "index": 85,
+      "stratum": "large/8-10um",
+      "nodes": 169,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3061.8797174096107,
+        "rmse": 4.25648111283983,
+        "peak": 9.01618614632163,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 4566.738579154015,
+        "rmse": 5.198280655191878,
+        "peak": 14.818938648611073,
+        "over10": 10
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 3730.8477618765482,
+        "rmse": 4.698512771039847,
+        "peak": 10.955325701041682,
+        "over10": 5
+      }
+    },
+    {
+      "panel": "large",
+      "id": 11,
+      "name": "PHerc0009B",
+      "index": 86,
+      "stratum": "large/8-10um",
+      "nodes": 169,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 578.3988860845566,
+        "rmse": 1.8499942205004183,
+        "peak": 5.880627594950385,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1647.4589684009552,
+        "rmse": 3.1222232334559745,
+        "peak": 9.303539051507395,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1553.4754466055965,
+        "rmse": 3.031857913219265,
+        "peak": 7.6848139891712455,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "large",
+      "id": 12,
+      "name": "PHerc0009B",
+      "index": 87,
+      "stratum": "large/8-10um",
+      "nodes": 121,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1473.7582662701607,
+        "rmse": 3.489959939941721,
+        "peak": 10.772661531095588,
+        "over10": 1
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3535.6543783545494,
+        "rmse": 5.405578980889341,
+        "peak": 16.317336476270643,
+        "over10": 12
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 3082.8782146631997,
+        "rmse": 5.0476065964562284,
+        "peak": 13.938709810908824,
+        "over10": 8
+      }
+    },
+    {
+      "panel": "large",
+      "id": 13,
+      "name": "PHerc0009B",
+      "index": 88,
+      "stratum": "large/8-10um",
+      "nodes": 121,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 191.8307734131813,
+        "rmse": 1.2591180614505217,
+        "peak": 3.504099224989836,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 3054.938943684101,
+        "rmse": 5.024682008510137,
+        "peak": 15.416516558672441,
+        "over10": 9
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 1910.294099454685,
+        "rmse": 3.973355576958575,
+        "peak": 12.216143601446955,
+        "over10": 3
+      }
+    },
+    {
+      "panel": "large",
+      "id": 14,
+      "name": "PHercParis4",
+      "index": 89,
+      "stratum": "large/2-3um",
+      "nodes": 169,
+      "base": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "visible rim prediction error",
+        "sse": 1645.2503204345703,
+        "rmse": 3.1201296442061923,
+        "peak": 5.823068834021452,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 19660.142944335938,
+        "rmse": 10.785740900430465,
+        "peak": 25.35420291828039,
+        "over10": 52
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 6981.226198458338,
+        "rmse": 6.427210184839804,
+        "peak": 11.555140571511428,
+        "over10": 15
+      }
+    },
+    {
+      "panel": "large",
+      "id": 15,
+      "name": "PHercParis4",
+      "index": 90,
+      "stratum": "large/2-3um",
+      "nodes": 169,
+      "base": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "unstable displacement",
+        "sse": 2753.089988708496,
+        "rmse": 4.036145847955377,
+        "peak": 10.523320957096407,
+        "over10": 3
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 15192.152282714844,
+        "rmse": 9.481265327234192,
+        "peak": 19.94338309327989,
+        "over10": 56
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Correction exceeds nine voxels",
+        "sse": 1986.2146868527316,
+        "rmse": 3.428228350963151,
+        "peak": 8.947881278766792,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "large",
+      "id": 16,
+      "name": "PHercParis4",
+      "index": 91,
+      "stratum": "large/2-3um",
+      "nodes": 121,
+      "base": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "unstable displacement",
+        "sse": 6210.938033103943,
+        "rmse": 7.164500428451992,
+        "peak": 21.162118748555837,
+        "over10": 21
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1916.9305391311646,
+        "rmse": 3.9802513927947234,
+        "peak": 8.050925115181863,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": false,
+        "reason": "Weak or inconsistent sheet orientation",
+        "sse": 1812.813938209849,
+        "rmse": 3.8706502520422994,
+        "peak": 9.590411596990945,
+        "over10": 0
+      }
+    },
+    {
+      "panel": "large",
+      "id": 17,
+      "name": "PHercParis4",
+      "index": 92,
+      "stratum": "large/2-3um",
+      "nodes": 121,
+      "base": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 892.267261505127,
+        "rmse": 2.715531181779345,
+        "peak": 7.29749917867041,
+        "over10": 0
+      },
+      "vc": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 2387.6614570617676,
+        "rmse": 4.442154805334914,
+        "peak": 9.271855284409861,
+        "over10": 0
+      },
+      "gapfill": {
+        "numeric": true,
+        "accepted": true,
+        "reason": "",
+        "sse": 1280.318237829366,
+        "rmse": 3.2528668065876474,
+        "peak": 9.553768091608445,
+        "over10": 0
+      }
+    }
+  ],
+  "groups": {
+    "spatial/8-10um": {
+      "attempts": 29,
+      "vertices": 589,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 28,
+            "nodes": 580,
+            "rmse": 1.0880753409868285,
+            "peak": 4.207894225235245,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 26,
+            "nodes": 506,
+            "rmse": 1.8644549019494088,
+            "peak": 6.852509657313423,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 29,
+            "nodes": 589,
+            "rmse": 2.4014635445609227,
+            "peak": 12.26033149010114,
+            "over10_sites": 1,
+            "over10_nodes": 2
+          }
+        },
+        "common": {
+          "base": {
+            "count": 25,
+            "nodes": 497,
+            "rmse": 0.9071168929812219,
+            "peak": 4.207894225235245,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 25,
+            "nodes": 497,
+            "rmse": 1.8425146658368887,
+            "peak": 6.852509657313423,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 25,
+            "nodes": 497,
+            "rmse": 2.0506843979258815,
+            "peak": 8.0043487649909,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            42,
+            43,
+            44,
+            45,
+            47,
+            49,
+            50,
+            51,
+            52
+          ],
+          "base_vs_gapfill": {
+            "wins": 25,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 22,
+            "ties": 0,
+            "losses": 3
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 29,
+            "nodes": 589,
+            "rmse": 1.1046047393711997,
+            "peak": 4.207894225235245,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 28,
+            "nodes": 564,
+            "rmse": 1.9297037444612022,
+            "peak": 7.44951482920144,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 29,
+            "nodes": 589,
+            "rmse": 2.4014635445609227,
+            "peak": 12.26033149010114,
+            "over10_sites": 1,
+            "over10_nodes": 2
+          }
+        },
+        "common": {
+          "base": {
+            "count": 28,
+            "nodes": 564,
+            "rmse": 1.056261819786311,
+            "peak": 4.207894225235245,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 28,
+            "nodes": 564,
+            "rmse": 1.9297037444612022,
+            "peak": 7.44951482920144,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 28,
+            "nodes": 564,
+            "rmse": 2.447848583569528,
+            "peak": 12.26033149010114,
+            "over10_sites": 1,
+            "over10_nodes": 2
+          },
+          "indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            49,
+            50,
+            51,
+            52
+          ],
+          "base_vs_gapfill": {
+            "wins": 28,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 24,
+            "ties": 0,
+            "losses": 4
+          }
+        }
+      }
+    },
+    "spatial/2-3um": {
+      "attempts": 23,
+      "vertices": 719,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 2.1201259880925725,
+            "peak": 8.961680320808329,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 18,
+            "nodes": 538,
+            "rmse": 2.734854060245143,
+            "peak": 8.468101619696588,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 3.5365889802884145,
+            "peak": 14.970022892039397,
+            "over10_sites": 3,
+            "over10_nodes": 15
+          }
+        },
+        "common": {
+          "base": {
+            "count": 18,
+            "nodes": 538,
+            "rmse": 1.465400427037912,
+            "peak": 5.5690029579191735,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 18,
+            "nodes": 538,
+            "rmse": 2.734854060245143,
+            "peak": 8.468101619696588,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 18,
+            "nodes": 538,
+            "rmse": 2.6992743636945,
+            "peak": 10.925592229228913,
+            "over10_sites": 1,
+            "over10_nodes": 3
+          },
+          "indices": [
+            54,
+            55,
+            56,
+            58,
+            59,
+            60,
+            61,
+            63,
+            64,
+            65,
+            66,
+            68,
+            69,
+            70,
+            71,
+            72,
+            74,
+            75
+          ],
+          "base_vs_gapfill": {
+            "wins": 18,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 14,
+            "ties": 0,
+            "losses": 4
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 2.1201259880925725,
+            "peak": 8.961680320808329,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 3.1364478649528844,
+            "peak": 10.603607137065062,
+            "over10_sites": 1,
+            "over10_nodes": 2
+          },
+          "vc": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 3.5365889802884145,
+            "peak": 14.970022892039397,
+            "over10_sites": 3,
+            "over10_nodes": 15
+          }
+        },
+        "common": {
+          "base": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 2.1201259880925725,
+            "peak": 8.961680320808329,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 3.1364478649528844,
+            "peak": 10.603607137065062,
+            "over10_sites": 1,
+            "over10_nodes": 2
+          },
+          "vc": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 3.5365889802884145,
+            "peak": 14.970022892039397,
+            "over10_sites": 3,
+            "over10_nodes": 15
+          },
+          "indices": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ],
+          "base_vs_gapfill": {
+            "wins": 23,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 17,
+            "ties": 0,
+            "losses": 6
+          }
+        }
+      }
+    },
+    "large/8-10um": {
+      "attempts": 13,
+      "vertices": 1861,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 9,
+            "nodes": 1281,
+            "rmse": 2.5553148980629867,
+            "peak": 10.84851604896403,
+            "over10_sites": 2,
+            "over10_nodes": 2
+          },
+          "gapfill": {
+            "count": 3,
+            "nodes": 459,
+            "rmse": 3.4786810039589535,
+            "peak": 11.91228441933192,
+            "over10_sites": 1,
+            "over10_nodes": 4
+          },
+          "vc": {
+            "count": 13,
+            "nodes": 1861,
+            "rmse": 7.052976649329838,
+            "peak": 28.887604701530446,
+            "over10_sites": 9,
+            "over10_nodes": 263
+          }
+        },
+        "common": {
+          "base": {
+            "count": 3,
+            "nodes": 459,
+            "rmse": 2.443843128906146,
+            "peak": 10.84851604896403,
+            "over10_sites": 1,
+            "over10_nodes": 1
+          },
+          "gapfill": {
+            "count": 3,
+            "nodes": 459,
+            "rmse": 3.4786810039589535,
+            "peak": 11.91228441933192,
+            "over10_sites": 1,
+            "over10_nodes": 4
+          },
+          "vc": {
+            "count": 3,
+            "nodes": 459,
+            "rmse": 5.834373260446453,
+            "peak": 26.327011621404772,
+            "over10_sites": 2,
+            "over10_nodes": 41
+          },
+          "indices": [
+            77,
+            79,
+            86
+          ],
+          "base_vs_gapfill": {
+            "wins": 3,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 3,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 13,
+            "nodes": 1861,
+            "rmse": 4.605635147766235,
+            "peak": 26.14821130240433,
+            "over10_sites": 6,
+            "over10_nodes": 101
+          },
+          "gapfill": {
+            "count": 11,
+            "nodes": 1619,
+            "rmse": 5.49889045082715,
+            "peak": 28.751264643530046,
+            "over10_sites": 7,
+            "over10_nodes": 101
+          },
+          "vc": {
+            "count": 13,
+            "nodes": 1861,
+            "rmse": 7.052976649329838,
+            "peak": 28.887604701530446,
+            "over10_sites": 9,
+            "over10_nodes": 263
+          }
+        },
+        "common": {
+          "base": {
+            "count": 11,
+            "nodes": 1619,
+            "rmse": 4.045579778533394,
+            "peak": 20.96450162565416,
+            "over10_sites": 5,
+            "over10_nodes": 56
+          },
+          "gapfill": {
+            "count": 11,
+            "nodes": 1619,
+            "rmse": 5.49889045082715,
+            "peak": 28.751264643530046,
+            "over10_sites": 7,
+            "over10_nodes": 101
+          },
+          "vc": {
+            "count": 11,
+            "nodes": 1619,
+            "rmse": 6.842756043536587,
+            "peak": 28.887604701530446,
+            "over10_sites": 8,
+            "over10_nodes": 206
+          },
+          "indices": [
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            85,
+            86,
+            87,
+            88
+          ],
+          "base_vs_gapfill": {
+            "wins": 10,
+            "ties": 0,
+            "losses": 1
+          },
+          "base_vs_vc": {
+            "wins": 11,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "large/2-3um": {
+      "attempts": 4,
+      "vertices": 580,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 2.715531181779345,
+            "peak": 7.29749917867041,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 3.2528668065876474,
+            "peak": 9.553768091608445,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 8.216560991244085,
+            "peak": 25.35420291828039,
+            "over10_sites": 2,
+            "over10_nodes": 108
+          }
+        },
+        "common": {
+          "base": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 2.715531181779345,
+            "peak": 7.29749917867041,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 3.2528668065876474,
+            "peak": 9.553768091608445,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 4.442154805334914,
+            "peak": 9.271855284409861,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            92
+          ],
+          "base_vs_gapfill": {
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.453117002836548,
+            "peak": 21.162118748555837,
+            "over10_sites": 2,
+            "over10_nodes": 24
+          },
+          "gapfill": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.560053890590186,
+            "peak": 11.555140571511428,
+            "over10_sites": 1,
+            "over10_nodes": 15
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 8.216560991244085,
+            "peak": 25.35420291828039,
+            "over10_sites": 2,
+            "over10_nodes": 108
+          }
+        },
+        "common": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.453117002836548,
+            "peak": 21.162118748555837,
+            "over10_sites": 2,
+            "over10_nodes": 24
+          },
+          "gapfill": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.560053890590186,
+            "peak": 11.555140571511428,
+            "over10_sites": 1,
+            "over10_nodes": 15
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 8.216560991244085,
+            "peak": 25.35420291828039,
+            "over10_sites": 2,
+            "over10_nodes": 108
+          },
+          "indices": [
+            89,
+            90,
+            91,
+            92
+          ],
+          "base_vs_gapfill": {
+            "wins": 2,
+            "ties": 0,
+            "losses": 2
+          },
+          "base_vs_vc": {
+            "wins": 3,
+            "ties": 0,
+            "losses": 1
+          }
+        }
+      }
+    },
+    "large/PHerc0009B": {
+      "attempts": 4,
+      "vertices": 580,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 3.0245739634948388,
+            "peak": 10.772661531095588,
+            "over10_sites": 1,
+            "over10_nodes": 1
+          },
+          "gapfill": {
+            "count": 1,
+            "nodes": 169,
+            "rmse": 3.031857913219265,
+            "peak": 7.6848139891712455,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.698640828711041,
+            "peak": 16.317336476270643,
+            "over10_sites": 3,
+            "over10_nodes": 31
+          }
+        },
+        "common": {
+          "base": {
+            "count": 1,
+            "nodes": 169,
+            "rmse": 1.8499942205004183,
+            "peak": 5.880627594950385,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 1,
+            "nodes": 169,
+            "rmse": 3.031857913219265,
+            "peak": 7.6848139891712455,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 1,
+            "nodes": 169,
+            "rmse": 3.1222232334559745,
+            "peak": 9.303539051507395,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            86
+          ],
+          "base_vs_gapfill": {
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 3.0245739634948388,
+            "peak": 10.772661531095588,
+            "over10_sites": 1,
+            "over10_nodes": 1
+          },
+          "gapfill": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.209491639919454,
+            "peak": 13.938709810908824,
+            "over10_sites": 3,
+            "over10_nodes": 16
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.698640828711041,
+            "peak": 16.317336476270643,
+            "over10_sites": 3,
+            "over10_nodes": 31
+          }
+        },
+        "common": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 3.0245739634948388,
+            "peak": 10.772661531095588,
+            "over10_sites": 1,
+            "over10_nodes": 1
+          },
+          "gapfill": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.209491639919454,
+            "peak": 13.938709810908824,
+            "over10_sites": 3,
+            "over10_nodes": 16
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.698640828711041,
+            "peak": 16.317336476270643,
+            "over10_sites": 3,
+            "over10_nodes": 31
+          },
+          "indices": [
+            85,
+            86,
+            87,
+            88
+          ],
+          "base_vs_gapfill": {
+            "wins": 4,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 4,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "large/PHerc0211": {
+      "attempts": 4,
+      "vertices": 580,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 2.2166514679019937,
+            "peak": 10.84851604896403,
+            "over10_sites": 1,
+            "over10_nodes": 1
+          },
+          "gapfill": {
+            "count": 2,
+            "nodes": 290,
+            "rmse": 3.714364118980548,
+            "peak": 11.91228441933192,
+            "over10_sites": 1,
+            "over10_nodes": 4
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 5.263143041174121,
+            "peak": 26.327011621404772,
+            "over10_sites": 2,
+            "over10_nodes": 41
+          }
+        },
+        "common": {
+          "base": {
+            "count": 2,
+            "nodes": 290,
+            "rmse": 2.7309961517666044,
+            "peak": 10.84851604896403,
+            "over10_sites": 1,
+            "over10_nodes": 1
+          },
+          "gapfill": {
+            "count": 2,
+            "nodes": 290,
+            "rmse": 3.714364118980548,
+            "peak": 11.91228441933192,
+            "over10_sites": 1,
+            "over10_nodes": 4
+          },
+          "vc": {
+            "count": 2,
+            "nodes": 290,
+            "rmse": 6.942338952392952,
+            "peak": 26.327011621404772,
+            "over10_sites": 2,
+            "over10_nodes": 41
+          },
+          "indices": [
+            77,
+            79
+          ],
+          "base_vs_gapfill": {
+            "wins": 2,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 2,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 2.2166514679019937,
+            "peak": 10.84851604896403,
+            "over10_sites": 1,
+            "over10_nodes": 1
+          },
+          "gapfill": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 3.806555023552236,
+            "peak": 11.91228441933192,
+            "over10_sites": 1,
+            "over10_nodes": 4
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 5.263143041174121,
+            "peak": 26.327011621404772,
+            "over10_sites": 2,
+            "over10_nodes": 41
+          }
+        },
+        "common": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 2.2166514679019937,
+            "peak": 10.84851604896403,
+            "over10_sites": 1,
+            "over10_nodes": 1
+          },
+          "gapfill": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 3.806555023552236,
+            "peak": 11.91228441933192,
+            "over10_sites": 1,
+            "over10_nodes": 4
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 5.263143041174121,
+            "peak": 26.327011621404772,
+            "over10_sites": 2,
+            "over10_nodes": 41
+          },
+          "indices": [
+            76,
+            77,
+            78,
+            79
+          ],
+          "base_vs_gapfill": {
+            "wins": 4,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 4,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "large/PHerc0800": {
+      "attempts": 1,
+      "vertices": 121,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 1.3134348374476283,
+            "peak": 4.022595511915296,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": null,
+          "vc": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 3.824838321623181,
+            "peak": 9.817636081149745,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          }
+        },
+        "common": {
+          "base": null,
+          "gapfill": null,
+          "vc": null,
+          "indices": [],
+          "base_vs_gapfill": {
+            "wins": 0,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 0,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 1.3134348374476283,
+            "peak": 4.022595511915296,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": null,
+          "vc": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 3.824838321623181,
+            "peak": 9.817636081149745,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          }
+        },
+        "common": {
+          "base": null,
+          "gapfill": null,
+          "vc": null,
+          "indices": [],
+          "base_vs_gapfill": {
+            "wins": 0,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 0,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "large/PHerc0841": {
+      "attempts": 4,
+      "vertices": 580,
+      "accepted": {
+        "own": {
+          "base": null,
+          "gapfill": null,
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 10.333502461905113,
+            "peak": 28.887604701530446,
+            "over10_sites": 4,
+            "over10_nodes": 191
+          }
+        },
+        "common": {
+          "base": null,
+          "gapfill": null,
+          "vc": null,
+          "indices": [],
+          "base_vs_gapfill": {
+            "wins": 0,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 0,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 7.323890776481486,
+            "peak": 26.14821130240433,
+            "over10_sites": 4,
+            "over10_nodes": 99
+          },
+          "gapfill": {
+            "count": 3,
+            "nodes": 459,
+            "rmse": 8.121272671962931,
+            "peak": 28.751264643530046,
+            "over10_sites": 3,
+            "over10_nodes": 81
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 10.333502461905113,
+            "peak": 28.887604701530446,
+            "over10_sites": 4,
+            "over10_nodes": 191
+          }
+        },
+        "common": {
+          "base": {
+            "count": 3,
+            "nodes": 459,
+            "rmse": 6.321452527376184,
+            "peak": 20.96450162565416,
+            "over10_sites": 3,
+            "over10_nodes": 54
+          },
+          "gapfill": {
+            "count": 3,
+            "nodes": 459,
+            "rmse": 8.121272671962931,
+            "peak": 28.751264643530046,
+            "over10_sites": 3,
+            "over10_nodes": 81
+          },
+          "vc": {
+            "count": 3,
+            "nodes": 459,
+            "rmse": 10.112198154959785,
+            "peak": 28.887604701530446,
+            "over10_sites": 3,
+            "over10_nodes": 134
+          },
+          "indices": [
+            80,
+            81,
+            82
+          ],
+          "base_vs_gapfill": {
+            "wins": 2,
+            "ties": 0,
+            "losses": 1
+          },
+          "base_vs_vc": {
+            "wins": 3,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "large/PHercParis4": {
+      "attempts": 4,
+      "vertices": 580,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 2.715531181779345,
+            "peak": 7.29749917867041,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 3.2528668065876474,
+            "peak": 9.553768091608445,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 8.216560991244085,
+            "peak": 25.35420291828039,
+            "over10_sites": 2,
+            "over10_nodes": 108
+          }
+        },
+        "common": {
+          "base": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 2.715531181779345,
+            "peak": 7.29749917867041,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 3.2528668065876474,
+            "peak": 9.553768091608445,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 1,
+            "nodes": 121,
+            "rmse": 4.442154805334914,
+            "peak": 9.271855284409861,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            92
+          ],
+          "base_vs_gapfill": {
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.453117002836548,
+            "peak": 21.162118748555837,
+            "over10_sites": 2,
+            "over10_nodes": 24
+          },
+          "gapfill": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.560053890590186,
+            "peak": 11.555140571511428,
+            "over10_sites": 1,
+            "over10_nodes": 15
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 8.216560991244085,
+            "peak": 25.35420291828039,
+            "over10_sites": 2,
+            "over10_nodes": 108
+          }
+        },
+        "common": {
+          "base": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.453117002836548,
+            "peak": 21.162118748555837,
+            "over10_sites": 2,
+            "over10_nodes": 24
+          },
+          "gapfill": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 4.560053890590186,
+            "peak": 11.555140571511428,
+            "over10_sites": 1,
+            "over10_nodes": 15
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 580,
+            "rmse": 8.216560991244085,
+            "peak": 25.35420291828039,
+            "over10_sites": 2,
+            "over10_nodes": 108
+          },
+          "indices": [
+            89,
+            90,
+            91,
+            92
+          ],
+          "base_vs_gapfill": {
+            "wins": 2,
+            "ties": 0,
+            "losses": 2
+          },
+          "base_vs_vc": {
+            "wins": 3,
+            "ties": 0,
+            "losses": 1
+          }
+        }
+      }
+    },
+    "spatial/PHerc0009B": {
+      "attempts": 1,
+      "vertices": 9,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 0.4289936976331723,
+            "peak": 0.7829213384624593,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 3.6527937963875696,
+            "peak": 6.6311573947863405,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 0.6379078460090175,
+            "peak": 0.9844818057291702,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          }
+        },
+        "common": {
+          "base": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 0.4289936976331723,
+            "peak": 0.7829213384624593,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 3.6527937963875696,
+            "peak": 6.6311573947863405,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 0.6379078460090175,
+            "peak": 0.9844818057291702,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            52
+          ],
+          "base_vs_gapfill": {
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 0.4289936976331723,
+            "peak": 0.7829213384624593,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 3.6527937963875696,
+            "peak": 6.6311573947863405,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 0.6379078460090175,
+            "peak": 0.9844818057291702,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          }
+        },
+        "common": {
+          "base": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 0.4289936976331723,
+            "peak": 0.7829213384624593,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 3.6527937963875696,
+            "peak": 6.6311573947863405,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 1,
+            "nodes": 9,
+            "rmse": 0.6379078460090175,
+            "peak": 0.9844818057291702,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            52
+          ],
+          "base_vs_gapfill": {
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 1,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "spatial/PHerc0211": {
+      "attempts": 15,
+      "vertices": 431,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 15,
+            "nodes": 431,
+            "rmse": 1.0287348915807915,
+            "peak": 4.207894225235245,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 14,
+            "nodes": 382,
+            "rmse": 1.8224046368096667,
+            "peak": 6.852509657313423,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 15,
+            "nodes": 431,
+            "rmse": 2.4843325164651184,
+            "peak": 12.26033149010114,
+            "over10_sites": 1,
+            "over10_nodes": 2
+          }
+        },
+        "common": {
+          "base": {
+            "count": 14,
+            "nodes": 382,
+            "rmse": 0.8794139266177357,
+            "peak": 4.207894225235245,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 14,
+            "nodes": 382,
+            "rmse": 1.8224046368096667,
+            "peak": 6.852509657313423,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 14,
+            "nodes": 382,
+            "rmse": 2.050087512886574,
+            "peak": 8.0043487649909,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "base_vs_gapfill": {
+            "wins": 14,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 13,
+            "ties": 0,
+            "losses": 1
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 15,
+            "nodes": 431,
+            "rmse": 1.0287348915807915,
+            "peak": 4.207894225235245,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 15,
+            "nodes": 431,
+            "rmse": 1.856766534644659,
+            "peak": 6.852509657313423,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 15,
+            "nodes": 431,
+            "rmse": 2.4843325164651184,
+            "peak": 12.26033149010114,
+            "over10_sites": 1,
+            "over10_nodes": 2
+          }
+        },
+        "common": {
+          "base": {
+            "count": 15,
+            "nodes": 431,
+            "rmse": 1.0287348915807915,
+            "peak": 4.207894225235245,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 15,
+            "nodes": 431,
+            "rmse": 1.856766534644659,
+            "peak": 6.852509657313423,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 15,
+            "nodes": 431,
+            "rmse": 2.4843325164651184,
+            "peak": 12.26033149010114,
+            "over10_sites": 1,
+            "over10_nodes": 2
+          },
+          "indices": [
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "base_vs_gapfill": {
+            "wins": 15,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 14,
+            "ties": 0,
+            "losses": 1
+          }
+        }
+      }
+    },
+    "spatial/PHerc0800": {
+      "attempts": 4,
+      "vertices": 52,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 4,
+            "nodes": 52,
+            "rmse": 1.3788258314425565,
+            "peak": 3.31717769964552,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 3,
+            "nodes": 27,
+            "rmse": 1.1925430325821378,
+            "peak": 2.9391594742900993,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 52,
+            "rmse": 0.9820815805370342,
+            "peak": 2.851352056811592,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          }
+        },
+        "common": {
+          "base": {
+            "count": 3,
+            "nodes": 27,
+            "rmse": 0.5912841900107206,
+            "peak": 1.7140878040876641,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 3,
+            "nodes": 27,
+            "rmse": 1.1925430325821378,
+            "peak": 2.9391594742900993,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 3,
+            "nodes": 27,
+            "rmse": 1.1028774030036177,
+            "peak": 2.851352056811592,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            49,
+            50,
+            51
+          ],
+          "base_vs_gapfill": {
+            "wins": 3,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 3,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 4,
+            "nodes": 52,
+            "rmse": 1.3788258314425565,
+            "peak": 3.31717769964552,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 3,
+            "nodes": 27,
+            "rmse": 1.1925430325821378,
+            "peak": 2.9391594742900993,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 4,
+            "nodes": 52,
+            "rmse": 0.9820815805370342,
+            "peak": 2.851352056811592,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          }
+        },
+        "common": {
+          "base": {
+            "count": 3,
+            "nodes": 27,
+            "rmse": 0.5912841900107206,
+            "peak": 1.7140878040876641,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 3,
+            "nodes": 27,
+            "rmse": 1.1925430325821378,
+            "peak": 2.9391594742900993,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 3,
+            "nodes": 27,
+            "rmse": 1.1028774030036177,
+            "peak": 2.851352056811592,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            49,
+            50,
+            51
+          ],
+          "base_vs_gapfill": {
+            "wins": 3,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 3,
+            "ties": 0,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "spatial/PHerc0841": {
+      "attempts": 9,
+      "vertices": 97,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 8,
+            "nodes": 88,
+            "rmse": 1.2155460035688526,
+            "peak": 3.568499014825566,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 8,
+            "nodes": 88,
+            "rmse": 1.9417253703365653,
+            "peak": 4.953975638054123,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 9,
+            "nodes": 97,
+            "rmse": 2.653282554473631,
+            "peak": 7.933747854008616,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          }
+        },
+        "common": {
+          "base": {
+            "count": 7,
+            "nodes": 79,
+            "rmse": 1.1387260485912747,
+            "peak": 3.1110701995857943,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 7,
+            "nodes": 79,
+            "rmse": 1.8144237333790805,
+            "peak": 4.953975638054123,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 7,
+            "nodes": 79,
+            "rmse": 2.3814732855588727,
+            "peak": 7.933747854008616,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            39,
+            40,
+            42,
+            43,
+            44,
+            45,
+            47
+          ],
+          "base_vs_gapfill": {
+            "wins": 7,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 5,
+            "ties": 0,
+            "losses": 2
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 9,
+            "nodes": 97,
+            "rmse": 1.2924335082498477,
+            "peak": 3.568499014825566,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 9,
+            "nodes": 97,
+            "rmse": 2.167725898118213,
+            "peak": 7.44951482920144,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 9,
+            "nodes": 97,
+            "rmse": 2.653282554473631,
+            "peak": 7.933747854008616,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          }
+        },
+        "common": {
+          "base": {
+            "count": 9,
+            "nodes": 97,
+            "rmse": 1.2924335082498477,
+            "peak": 3.568499014825566,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 9,
+            "nodes": 97,
+            "rmse": 2.167725898118213,
+            "peak": 7.44951482920144,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 9,
+            "nodes": 97,
+            "rmse": 2.653282554473631,
+            "peak": 7.933747854008616,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "indices": [
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47
+          ],
+          "base_vs_gapfill": {
+            "wins": 9,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 6,
+            "ties": 0,
+            "losses": 3
+          }
+        }
+      }
+    },
+    "spatial/PHercParis4": {
+      "attempts": 23,
+      "vertices": 719,
+      "accepted": {
+        "own": {
+          "base": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 2.1201259880925725,
+            "peak": 8.961680320808329,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 18,
+            "nodes": 538,
+            "rmse": 2.734854060245143,
+            "peak": 8.468101619696588,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 3.5365889802884145,
+            "peak": 14.970022892039397,
+            "over10_sites": 3,
+            "over10_nodes": 15
+          }
+        },
+        "common": {
+          "base": {
+            "count": 18,
+            "nodes": 538,
+            "rmse": 1.465400427037912,
+            "peak": 5.5690029579191735,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 18,
+            "nodes": 538,
+            "rmse": 2.734854060245143,
+            "peak": 8.468101619696588,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "vc": {
+            "count": 18,
+            "nodes": 538,
+            "rmse": 2.6992743636945,
+            "peak": 10.925592229228913,
+            "over10_sites": 1,
+            "over10_nodes": 3
+          },
+          "indices": [
+            54,
+            55,
+            56,
+            58,
+            59,
+            60,
+            61,
+            63,
+            64,
+            65,
+            66,
+            68,
+            69,
+            70,
+            71,
+            72,
+            74,
+            75
+          ],
+          "base_vs_gapfill": {
+            "wins": 18,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 14,
+            "ties": 0,
+            "losses": 4
+          }
+        }
+      },
+      "numeric": {
+        "own": {
+          "base": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 2.1201259880925725,
+            "peak": 8.961680320808329,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 3.1364478649528844,
+            "peak": 10.603607137065062,
+            "over10_sites": 1,
+            "over10_nodes": 2
+          },
+          "vc": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 3.5365889802884145,
+            "peak": 14.970022892039397,
+            "over10_sites": 3,
+            "over10_nodes": 15
+          }
+        },
+        "common": {
+          "base": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 2.1201259880925725,
+            "peak": 8.961680320808329,
+            "over10_sites": 0,
+            "over10_nodes": 0
+          },
+          "gapfill": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 3.1364478649528844,
+            "peak": 10.603607137065062,
+            "over10_sites": 1,
+            "over10_nodes": 2
+          },
+          "vc": {
+            "count": 23,
+            "nodes": 719,
+            "rmse": 3.5365889802884145,
+            "peak": 14.970022892039397,
+            "over10_sites": 3,
+            "over10_nodes": 15
+          },
+          "indices": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75
+          ],
+          "base_vs_gapfill": {
+            "wins": 23,
+            "ties": 0,
+            "losses": 0
+          },
+          "base_vs_vc": {
+            "wins": 17,
+            "ties": 0,
+            "losses": 6
+          }
+        }
+      }
+    }
+  },
+  "freeze": {
+    "masked": "f415459692fa4280de74569554d5f11ae8e7155bb6f5ef6fe10277081503f9df",
+    "pred": "a63df7f46e8bf6a476fce87b54fff8b471b82bf42bc890d9c4bed9ad9e5465a7",
+    "files": {
+      "docs/fiber/comparison-plan.md": "d000276dd16de1a7265c34d5ed771dc75c7160b18751ccd66b6370c78839100f",
+      "docs/fiber/extra.sha256": "9d4eda962a07fbce76259c5f87ec71892648dd2c86263a4dea4a4d817b7fe81a",
+      "docs/profiles/freeze.json": "947886a35c0711a6edabe8b9c3989276b13f5f0603486042cf6d65964fcdc891",
+      "fiber69_predict.py": "f8f3ffd0e0240ee407b23269b83d9313b35c0336acf249de5e64fbcd5aca5ec3",
+      "fiber69_worker.py": "d794777091aaf6076b233ff05758e3cd2624582a94641f8dc3adf4329d7c5d4b",
+      "fiber69_score.py": "72f5594331b1a6ff2c939df127366bf9cb14e8f06897278a0287c9c8cd3b3dcd",
+      "entry/check_matched.py": "136e6200183892996511bf57b1091f5947a34f730ebcc4970989de9e857ca72d"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "freeze": "f36af90",
+  "original": "45f1370de386410868cef2039811f4cd0fa359358557dad1a7470a791ec4ce4f",
+  "corrected": "72f5594331b1a6ff2c939df127366bf9cb14e8f06897278a0287c9c8cd3b3dcd",
+  "note": "First run stopped on the reason consistency check before any aggregate was displayed or saved. The historical reject field includes trial holds for jobs 077, 085 and 087. Use old_reasons for 2.1 instead. Original accepted flags, predictions, formula and cohorts unchanged."
+}

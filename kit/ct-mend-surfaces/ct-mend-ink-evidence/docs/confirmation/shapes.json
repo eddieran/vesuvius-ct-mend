@@ -1,0 +1,63 @@
+{
+  "gap1": [
+    "x..",
+    ".x.",
+    ".xx",
+    "xxx",
+    "xxx"
+  ],
+  "gap2": [
+    "..xx..",
+    "xxxxx.",
+    "xxxxxx",
+    "xxxxxx",
+    ".xxx..",
+    "xx....",
+    "x....."
+  ],
+  "gap3": [
+    "..xxxxxx....",
+    "xxxxxxxxx...",
+    "xxxxxxxxxx..",
+    ".xxxxxxxxxxx",
+    ".xxxxxxxxxx.",
+    ".xxxxxxxxxx.",
+    ".xxxxxxxx...",
+    ".xxxxxx.....",
+    "...xxx......"
+  ],
+  "gap4": [
+    ".x.xxxxx.",
+    "xxxxxxxxx",
+    ".xxxxxxxx"
+  ],
+  "gap5": [
+    ".........xxxxxxxx",
+    "xxxxxxxxxxxxxxxxx",
+    ".xxxxxxxxxxxxxxxx",
+    "..xxxxxxxxxxxxxx.",
+    "..xxxxxxxxxxxxxx.",
+    "..xxxxxxxxxxxxxx.",
+    "..xxxxxxxxxxxxxx.",
+    "...xxxxxxxxxxxxxx",
+    "....xxxxxxxxxxxxx",
+    "..........xxxxxx.",
+    "...........xxxx..",
+    "...........xxx..."
+  ],
+  "gap6": [
+    "xx.",
+    ".xx"
+  ],
+  "gap7": [
+    "..xx....",
+    "xxxxxxx.",
+    "xxxxxxxx",
+    "xx......",
+    "x......."
+  ],
+  "gap8": [
+    "..xx",
+    "xxx."
+  ]
+}

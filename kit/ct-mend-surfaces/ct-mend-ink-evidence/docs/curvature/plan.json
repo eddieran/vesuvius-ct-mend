@@ -1,0 +1,249 @@
+{
+  "family_id": "PHerc0139",
+  "counts": {
+    "w035": {
+      "tiles": 1800,
+      "prior": 144,
+      "invalid": 378,
+      "eligible": 1278
+    },
+    "w043": {
+      "tiles": 2961,
+      "prior": 0,
+      "invalid": 456,
+      "eligible": 2505
+    }
+  },
+  "sites": [
+    {
+      "segment": "w035",
+      "band": "low",
+      "y": 3200,
+      "x": 3328,
+      "target": 0.05,
+      "rank": 64,
+      "curvature": 0.4289781
+    },
+    {
+      "segment": "w035",
+      "band": "low",
+      "y": 4096,
+      "x": 2688,
+      "target": 0.15,
+      "rank": 192,
+      "curvature": 0.53963142
+    },
+    {
+      "segment": "w035",
+      "band": "low",
+      "y": 2560,
+      "x": 4096,
+      "target": 0.25,
+      "rank": 319,
+      "curvature": 0.616914
+    },
+    {
+      "segment": "w035",
+      "band": "low",
+      "y": 2432,
+      "x": 4608,
+      "target": 0.3,
+      "rank": 383,
+      "curvature": 0.65162016
+    },
+    {
+      "segment": "w035",
+      "band": "mid",
+      "y": 1408,
+      "x": 3712,
+      "target": 0.38,
+      "rank": 485,
+      "curvature": 0.71601502
+    },
+    {
+      "segment": "w035",
+      "band": "mid",
+      "y": 2432,
+      "x": 512,
+      "target": 0.46,
+      "rank": 587,
+      "curvature": 0.78458171
+    },
+    {
+      "segment": "w035",
+      "band": "mid",
+      "y": 2048,
+      "x": 1408,
+      "target": 0.54,
+      "rank": 690,
+      "curvature": 0.85347161
+    },
+    {
+      "segment": "w035",
+      "band": "mid",
+      "y": 3712,
+      "x": 3712,
+      "target": 0.62,
+      "rank": 792,
+      "curvature": 0.93517011
+    },
+    {
+      "segment": "w035",
+      "band": "high",
+      "y": 1792,
+      "x": 2944,
+      "target": 0.7,
+      "rank": 894,
+      "curvature": 1.0286996
+    },
+    {
+      "segment": "w035",
+      "band": "high",
+      "y": 4096,
+      "x": 1792,
+      "target": 0.8,
+      "rank": 1021,
+      "curvature": 1.17785401
+    },
+    {
+      "segment": "w035",
+      "band": "high",
+      "y": 3840,
+      "x": 2176,
+      "target": 0.9,
+      "rank": 1149,
+      "curvature": 1.3819321
+    },
+    {
+      "segment": "w035",
+      "band": "high",
+      "y": 5376,
+      "x": 896,
+      "target": 0.97,
+      "rank": 1239,
+      "curvature": 1.89717001
+    },
+    {
+      "segment": "w043",
+      "band": "low",
+      "y": 2560,
+      "x": 2688,
+      "target": 0.05,
+      "rank": 125,
+      "curvature": 0.36755113
+    },
+    {
+      "segment": "w043",
+      "band": "low",
+      "y": 1408,
+      "x": 3456,
+      "target": 0.15,
+      "rank": 376,
+      "curvature": 0.4572634
+    },
+    {
+      "segment": "w043",
+      "band": "low",
+      "y": 4608,
+      "x": 4864,
+      "target": 0.25,
+      "rank": 626,
+      "curvature": 0.52884452
+    },
+    {
+      "segment": "w043",
+      "band": "low",
+      "y": 2560,
+      "x": 3712,
+      "target": 0.3,
+      "rank": 751,
+      "curvature": 0.56405764
+    },
+    {
+      "segment": "w043",
+      "band": "mid",
+      "y": 768,
+      "x": 4864,
+      "target": 0.38,
+      "rank": 952,
+      "curvature": 0.62173569
+    },
+    {
+      "segment": "w043",
+      "band": "mid",
+      "y": 2816,
+      "x": 7168,
+      "target": 0.46,
+      "rank": 1152,
+      "curvature": 0.68618839
+    },
+    {
+      "segment": "w043",
+      "band": "mid",
+      "y": 3072,
+      "x": 2432,
+      "target": 0.54,
+      "rank": 1352,
+      "curvature": 0.76012987
+    },
+    {
+      "segment": "w043",
+      "band": "mid",
+      "y": 4992,
+      "x": 4224,
+      "target": 0.62,
+      "rank": 1552,
+      "curvature": 0.83244896
+    },
+    {
+      "segment": "w043",
+      "band": "high",
+      "y": 1408,
+      "x": 4096,
+      "target": 0.7,
+      "rank": 1753,
+      "curvature": 0.95807827
+    },
+    {
+      "segment": "w043",
+      "band": "high",
+      "y": 5248,
+      "x": 512,
+      "target": 0.8,
+      "rank": 2003,
+      "curvature": 1.13650781
+    },
+    {
+      "segment": "w043",
+      "band": "high",
+      "y": 3712,
+      "x": 1664,
+      "target": 0.9,
+      "rank": 2254,
+      "curvature": 1.47304082
+    },
+    {
+      "segment": "w043",
+      "band": "high",
+      "y": 3328,
+      "x": 1280,
+      "target": 0.97,
+      "rank": 2429,
+      "curvature": 1.96595642
+    }
+  ],
+  "anchors": [
+    {
+      "segment": "w035",
+      "y": 2816,
+      "x": 2560,
+      "band": "anchor"
+    },
+    {
+      "segment": "w035",
+      "y": 2944,
+      "x": 2560,
+      "band": "anchor"
+    }
+  ]
+}

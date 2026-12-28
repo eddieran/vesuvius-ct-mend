@@ -1,0 +1,13 @@
+{
+  "masked": "f415459692fa4280de74569554d5f11ae8e7155bb6f5ef6fe10277081503f9df",
+  "pred": "a63df7f46e8bf6a476fce87b54fff8b471b82bf42bc890d9c4bed9ad9e5465a7",
+  "files": {
+    "docs/fiber/comparison-plan.md": "d000276dd16de1a7265c34d5ed771dc75c7160b18751ccd66b6370c78839100f",
+    "docs/fiber/extra.sha256": "9d4eda962a07fbce76259c5f87ec71892648dd2c86263a4dea4a4d817b7fe81a",
+    "docs/profiles/freeze.json": "947886a35c0711a6edabe8b9c3989276b13f5f0603486042cf6d65964fcdc891",
+    "fiber69_predict.py": "f8f3ffd0e0240ee407b23269b83d9313b35c0336acf249de5e64fbcd5aca5ec3",
+    "fiber69_worker.py": "d794777091aaf6076b233ff05758e3cd2624582a94641f8dc3adf4329d7c5d4b",
+    "fiber69_score.py": "45f1370de386410868cef2039811f4cd0fa359358557dad1a7470a791ec4ce4f",
+    "entry/check_matched.py": "136e6200183892996511bf57b1091f5947a34f730ebcc4970989de9e857ca72d"
+  }
+}

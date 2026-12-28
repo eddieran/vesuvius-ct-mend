@@ -1,0 +1,1874 @@
+[
+  {
+    "id": 1,
+    "mesh": "20240711124827",
+    "shape": "square5",
+    "group": "large",
+    "target": 0.25,
+    "nodes": 121,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 16645.564476549112,
+        "rmse": 11.728880959687569,
+        "peak": 26.140721732124952
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 14128.832876112054,
+        "rmse": 10.805887925208449,
+        "peak": 25.30402059095302
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 29138.262833381807,
+        "rmse": 15.518121327405616,
+        "peak": 43.70748488932331
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 52549.133461971556,
+        "rmse": 20.839634334360273,
+        "peak": 52.62493178670689
+      }
+    }
+  },
+  {
+    "id": 2,
+    "mesh": "20240711124827",
+    "shape": "square5",
+    "group": "large",
+    "target": 0.5,
+    "nodes": 121,
+    "alert": true,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 55891.66036420341,
+        "rmse": 21.492197385667456,
+        "peak": 50.464950540427466
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 64576.27074798426,
+        "rmse": 23.101692318959447,
+        "peak": 51.01794652923184
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 79914.47752262362,
+        "rmse": 25.6992262035202,
+        "peak": 64.57508559161137
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 336295.9874465239,
+        "rmse": 52.719120643047816,
+        "peak": 139.6036724636405
+      }
+    }
+  },
+  {
+    "id": 3,
+    "mesh": "20240711124827",
+    "shape": "square5",
+    "group": "large",
+    "target": 0.95,
+    "nodes": 121,
+    "alert": null,
+    "methods": {
+      "base": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 209273.73363350093,
+        "rmse": 41.58767832792087,
+        "peak": 99.50529588485459
+      },
+      "arc": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 167174.61124259987,
+        "rmse": 37.16999270079103,
+        "peak": 87.74306590814092
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 207240.1290248263,
+        "rmse": 41.38512219443301,
+        "peak": 101.19778457102727
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 198047.78350258037,
+        "rmse": 40.45687260952877,
+        "peak": 103.18046758337852
+      }
+    }
+  },
+  {
+    "id": 4,
+    "mesh": "20240711124827",
+    "shape": "square5",
+    "group": "large",
+    "target": 0.995,
+    "nodes": 121,
+    "alert": null,
+    "methods": {
+      "base": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 503701.2338037566,
+        "rmse": 64.51992028885833,
+        "peak": 200.8644431364915
+      },
+      "arc": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 503701.2338037566,
+        "rmse": 64.51992028885833,
+        "peak": 200.8644431364915
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 540495.9941284893,
+        "rmse": 66.83493878492153,
+        "peak": 153.83140528141627
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1466207.6437418987,
+        "rmse": 110.07914672326216,
+        "peak": 265.68331466850407
+      }
+    }
+  },
+  {
+    "id": 5,
+    "mesh": "20240711124827",
+    "shape": "gap3",
+    "group": "large",
+    "target": 0.25,
+    "nodes": 73,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 43404.51743104119,
+        "rmse": 24.38406099406348,
+        "peak": 60.93164387763575
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 41584.508089674855,
+        "rmse": 23.86735837391668,
+        "peak": 57.12311910595836
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 44503.36950488834,
+        "rmse": 24.690791779469134,
+        "peak": 71.17578840805244
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 71038.05142067155,
+        "rmse": 31.19493535918922,
+        "peak": 75.63114809639764
+      }
+    }
+  },
+  {
+    "id": 6,
+    "mesh": "20240711124827",
+    "shape": "gap3",
+    "group": "large",
+    "target": 0.5,
+    "nodes": 73,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 15572.525624336688,
+        "rmse": 14.605556094395379,
+        "peak": 31.672807901052682
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 16464.181593023015,
+        "rmse": 15.017880481312941,
+        "peak": 32.223489684829296
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 15278.990729090967,
+        "rmse": 14.467247245563332,
+        "peak": 33.29602954837877
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 78680.24691248684,
+        "rmse": 32.8300411443683,
+        "peak": 103.53918610060546
+      }
+    }
+  },
+  {
+    "id": 7,
+    "mesh": "20240711124827",
+    "shape": "gap3",
+    "group": "large",
+    "target": 0.95,
+    "nodes": 73,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 13477.384331505462,
+        "rmse": 13.587556924307906,
+        "peak": 28.458218057130026
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 16753.957604421612,
+        "rmse": 15.149464299232521,
+        "peak": 36.37551344147058
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 20810.5429283228,
+        "rmse": 16.884191734429276,
+        "peak": 42.44140858013817
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 145548.5881072473,
+        "rmse": 44.65216988503184,
+        "peak": 88.46750655564784
+      }
+    }
+  },
+  {
+    "id": 8,
+    "mesh": "20240711124827",
+    "shape": "gap3",
+    "group": "large",
+    "target": 0.995,
+    "nodes": 73,
+    "alert": null,
+    "methods": {
+      "base": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 130801.38003195486,
+        "rmse": 42.32965540215435,
+        "peak": 106.56440865771317
+      },
+      "arc": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 130801.38003195486,
+        "rmse": 42.32965540215435,
+        "peak": 106.56440865771317
+      },
+      "gapfill": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 138656.4926614642,
+        "rmse": 43.582152414275654,
+        "peak": 132.7503831341063
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 179671.87751607693,
+        "rmse": 49.61107332149389,
+        "peak": 165.76657822091116
+      }
+    }
+  },
+  {
+    "id": 9,
+    "mesh": "20240711124827",
+    "shape": "disc3",
+    "group": "small",
+    "target": 0.25,
+    "nodes": 37,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 4854.094492869721,
+        "rmse": 11.4538964134714,
+        "peak": 22.882959672525068
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5204.846544466061,
+        "rmse": 11.86050286576469,
+        "peak": 23.551198590500487
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 4745.483990394662,
+        "rmse": 11.325030863742517,
+        "peak": 25.05087281886958
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 7913.486623739177,
+        "rmse": 14.624568946051559,
+        "peak": 26.474336566238662
+      }
+    }
+  },
+  {
+    "id": 10,
+    "mesh": "20240711124827",
+    "shape": "disc3",
+    "group": "small",
+    "target": 0.5,
+    "nodes": 37,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5422.91799997942,
+        "rmse": 12.106417775328717,
+        "peak": 24.061755814369025
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 7519.387344396957,
+        "rmse": 14.255759712610955,
+        "peak": 32.056074485793815
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 10037.477295531504,
+        "rmse": 16.47067606837983,
+        "peak": 42.52795076897044
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 51568.82053924766,
+        "rmse": 37.33298684094474,
+        "peak": 70.78402417601573
+      }
+    }
+  },
+  {
+    "id": 11,
+    "mesh": "20240711124827",
+    "shape": "disc3",
+    "group": "small",
+    "target": 0.95,
+    "nodes": 37,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 10379.798586499395,
+        "rmse": 16.749181978007645,
+        "peak": 45.44905314580799
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 11127.948993669008,
+        "rmse": 17.342300257095957,
+        "peak": 39.02536406381307
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 19748.595047335148,
+        "rmse": 23.102939468607435,
+        "peak": 75.73624989441879
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 23420.13429241303,
+        "rmse": 25.159026262907105,
+        "peak": 50.93596140848195
+      }
+    }
+  },
+  {
+    "id": 12,
+    "mesh": "20240711124827",
+    "shape": "disc3",
+    "group": "small",
+    "target": 0.995,
+    "nodes": 37,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 31819.163343231052,
+        "rmse": 29.325371057411928,
+        "peak": 66.76820644964937
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 29041.231045480155,
+        "rmse": 28.016033558737906,
+        "peak": 61.48425113127612
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 44088.34879957975,
+        "rmse": 34.51922644821631,
+        "peak": 80.7321900896116
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 37698.42111623259,
+        "rmse": 31.91984095174449,
+        "peak": 61.99898831441846
+      }
+    }
+  },
+  {
+    "id": 13,
+    "mesh": "20240711124827",
+    "shape": "gap2",
+    "group": "small",
+    "target": 0.25,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 924.4908566430776,
+        "rmse": 6.081088246829107,
+        "peak": 11.686414943422703
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1348.215207041725,
+        "rmse": 7.343610030609536,
+        "peak": 13.707016530244106
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2660.925650743101,
+        "rmse": 10.316832170279985,
+        "peak": 27.57251919073924
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 4469.261964583911,
+        "rmse": 13.370507790781787,
+        "peak": 24.841368113759508
+      }
+    }
+  },
+  {
+    "id": 14,
+    "mesh": "20240711124827",
+    "shape": "gap2",
+    "group": "small",
+    "target": 0.5,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 4014.5129672622884,
+        "rmse": 12.672036880095147,
+        "peak": 31.773468505263974
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 4253.0146044466655,
+        "rmse": 13.043028182821143,
+        "peak": 32.194102913801586
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 6037.139674198478,
+        "rmse": 15.539806529295632,
+        "peak": 30.456479067332165
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 12838.108294850443,
+        "rmse": 22.661075256792596,
+        "peak": 51.55422298196651
+      }
+    }
+  },
+  {
+    "id": 15,
+    "mesh": "20240711124827",
+    "shape": "gap2",
+    "group": "small",
+    "target": 0.95,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 710.5138013909735,
+        "rmse": 5.331092951322359,
+        "peak": 10.386162958832218
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 911.2382477577288,
+        "rmse": 6.037344607549676,
+        "peak": 11.634529543772905
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2565.911397358372,
+        "rmse": 10.13096520052926,
+        "peak": 19.95705250783336
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 4912.767359714657,
+        "rmse": 14.018227219894328,
+        "peak": 26.30948341632784
+      }
+    }
+  },
+  {
+    "id": 16,
+    "mesh": "20240711124827",
+    "shape": "gap2",
+    "group": "small",
+    "target": 0.995,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1161.210733749292,
+        "rmse": 6.815308455966735,
+        "peak": 15.15632126001343
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 538.568220411,
+        "rmse": 4.641414527537914,
+        "peak": 8.893170275745376
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 3343.466268914285,
+        "rmse": 11.564542825229687,
+        "peak": 25.44357524674723
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 33830.08195712379,
+        "rmse": 36.78591141027977,
+        "peak": 71.14530602553627
+      }
+    }
+  },
+  {
+    "id": 17,
+    "mesh": "20240711124827",
+    "shape": "square2",
+    "group": "small",
+    "target": 0.25,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1153.608748442593,
+        "rmse": 6.79296326632963,
+        "peak": 13.17739042482869
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1071.8991572993668,
+        "rmse": 6.547974212836721,
+        "peak": 14.448808767070446
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2226.301045790844,
+        "rmse": 9.43673894052568,
+        "peak": 18.460673203090785
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 3556.5738062133646,
+        "rmse": 11.927403416022056,
+        "peak": 24.177079366815814
+      }
+    }
+  },
+  {
+    "id": 18,
+    "mesh": "20240711124827",
+    "shape": "square2",
+    "group": "small",
+    "target": 0.5,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2461.6134499061054,
+        "rmse": 9.922929909872598,
+        "peak": 20.717221614888395
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2565.5475566341456,
+        "rmse": 10.13024690051362,
+        "peak": 22.947210343894838
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5509.8310189118,
+        "rmse": 14.845647198976271,
+        "peak": 29.330960365544847
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 11300.420078217394,
+        "rmse": 21.260686798142146,
+        "peak": 42.18359782623471
+      }
+    }
+  },
+  {
+    "id": 19,
+    "mesh": "20240711124827",
+    "shape": "square2",
+    "group": "small",
+    "target": 0.95,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 22482.824184926092,
+        "rmse": 29.988547270533857,
+        "peak": 70.13639370907005
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 23433.09100242448,
+        "rmse": 30.615741704178575,
+        "peak": 69.93577811957987
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 17953.611254826683,
+        "rmse": 26.79821729505654,
+        "peak": 54.28187103193793
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 26109.41429561195,
+        "rmse": 32.316815620114525,
+        "peak": 69.91577589296308
+      }
+    }
+  },
+  {
+    "id": 20,
+    "mesh": "20240711124827",
+    "shape": "square2",
+    "group": "small",
+    "target": 0.995,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 11776.916112842895,
+        "rmse": 21.704300138767795,
+        "peak": 43.092572804682135
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 9595.959821406279,
+        "rmse": 19.59179401831928,
+        "peak": 36.225251408691186
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 12530.496112830935,
+        "rmse": 22.387939711220355,
+        "peak": 55.44950631446762
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5027.182874848016,
+        "rmse": 14.180525906817442,
+        "peak": 23.76284685962088
+      }
+    }
+  },
+  {
+    "id": 21,
+    "mesh": "20240711124827",
+    "shape": "square1",
+    "group": "small",
+    "target": 0.25,
+    "nodes": 9,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 475.6298146997797,
+        "rmse": 7.269646290492021,
+        "peak": 17.57460051330686
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1001.8799936831315,
+        "rmse": 10.550829318026414,
+        "peak": 24.69681622650419
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 504.17657295427904,
+        "rmse": 7.484625522839611,
+        "peak": 10.621169364479437
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 4863.395315312915,
+        "rmse": 23.246015943748095,
+        "peak": 41.28575627092917
+      }
+    }
+  },
+  {
+    "id": 22,
+    "mesh": "20240711124827",
+    "shape": "square1",
+    "group": "small",
+    "target": 0.5,
+    "nodes": 9,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 683.8476644721036,
+        "rmse": 8.716827050609282,
+        "peak": 18.531786641291173
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 826.2026645980088,
+        "rmse": 9.581247103923655,
+        "peak": 19.5510735410525
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1431.3891809614952,
+        "rmse": 12.61123476623344,
+        "peak": 19.475101921871776
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 895.3479558630312,
+        "rmse": 9.974121826356617,
+        "peak": 18.379700711430022
+      }
+    }
+  },
+  {
+    "id": 23,
+    "mesh": "20240711124827",
+    "shape": "square1",
+    "group": "small",
+    "target": 0.95,
+    "nodes": 9,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2755.8996288241874,
+        "rmse": 17.498887675202507,
+        "peak": 24.089350157058046
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2181.1861697031704,
+        "rmse": 15.567723624727792,
+        "peak": 22.51756823358192
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 7797.894714106665,
+        "rmse": 29.435229674861578,
+        "peak": 55.60782593974275
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 869.5469902547787,
+        "rmse": 9.829360724407817,
+        "peak": 20.256000149336288
+      }
+    }
+  },
+  {
+    "id": 24,
+    "mesh": "20240711124827",
+    "shape": "square1",
+    "group": "small",
+    "target": 0.995,
+    "nodes": 9,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 3323.59947745329,
+        "rmse": 19.216889207885426,
+        "peak": 28.501867914513884
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 3950.439151149363,
+        "rmse": 20.950839683913397,
+        "peak": 28.050242945646332
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 3888.877753372481,
+        "rmse": 20.786955721136703,
+        "peak": 41.18467889567004
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2652.829993911799,
+        "rmse": 17.16854356701296,
+        "peak": 22.728725965713338
+      }
+    }
+  },
+  {
+    "id": 25,
+    "mesh": "20240828190516",
+    "shape": "square5",
+    "group": "large",
+    "target": 0.25,
+    "nodes": 121,
+    "alert": true,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 32362.643539743312,
+        "rmse": 16.354200193369923,
+        "peak": 50.6603447663148
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 48085.43819436006,
+        "rmse": 19.934901947485677,
+        "peak": 58.363715411795674
+      },
+      "gapfill": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 41398.9750432313,
+        "rmse": 18.497034616756327,
+        "peak": 53.97764773503295
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 156898.33341701858,
+        "rmse": 36.009449335736356,
+        "peak": 124.17221193724131
+      }
+    }
+  },
+  {
+    "id": 26,
+    "mesh": "20240828190516",
+    "shape": "square5",
+    "group": "large",
+    "target": 0.5,
+    "nodes": 121,
+    "alert": null,
+    "methods": {
+      "base": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 73237.63689153882,
+        "rmse": 24.602230109816343,
+        "peak": 77.06488387037427
+      },
+      "arc": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 81827.58777354388,
+        "rmse": 26.005019822713106,
+        "peak": 80.38839869267113
+      },
+      "gapfill": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 499521.9546807588,
+        "rmse": 64.25169738766715,
+        "peak": 160.8735573152851
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2711810.7837630804,
+        "rmse": 149.7052416248102,
+        "peak": 329.4557678929515
+      }
+    }
+  },
+  {
+    "id": 27,
+    "mesh": "20240828190516",
+    "shape": "square5",
+    "group": "large",
+    "target": 0.95,
+    "nodes": 121,
+    "alert": null,
+    "methods": {
+      "base": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 101493.05124873004,
+        "rmse": 28.961794618258132,
+        "peak": 98.02322574502199
+      },
+      "arc": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 101493.05124873004,
+        "rmse": 28.961794618258132,
+        "peak": 98.02322574502199
+      },
+      "gapfill": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 543045.5734018562,
+        "rmse": 66.9923872202647,
+        "peak": 207.66917989222162
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 905634.2391048259,
+        "rmse": 86.51346998282773,
+        "peak": 226.95727719059204
+      }
+    }
+  },
+  {
+    "id": 28,
+    "mesh": "20240828190516",
+    "shape": "square5",
+    "group": "large",
+    "target": 0.995,
+    "nodes": 121,
+    "alert": null,
+    "methods": {
+      "base": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 306576.0807613829,
+        "rmse": 50.33573897205313,
+        "peak": 151.10626591125381
+      },
+      "arc": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 306576.0807613829,
+        "rmse": 50.33573897205313,
+        "peak": 151.10626591125381
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 422206.5642314951,
+        "rmse": 59.070385542962,
+        "peak": 275.564225228963
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2900968.899573744,
+        "rmse": 154.83846286777094,
+        "peak": 392.0935200491273
+      }
+    }
+  },
+  {
+    "id": 29,
+    "mesh": "20240828190516",
+    "shape": "gap3",
+    "group": "large",
+    "target": 0.25,
+    "nodes": 73,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 7195.566151194042,
+        "rmse": 9.928212292826197,
+        "peak": 24.231485680636478
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 10804.073511319611,
+        "rmse": 12.165566448151036,
+        "peak": 26.888854901990555
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 15676.747172938742,
+        "rmse": 14.65434956840915,
+        "peak": 41.94469952490416
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 20232.043815706224,
+        "rmse": 16.64786127845438,
+        "peak": 36.869063344578365
+      }
+    }
+  },
+  {
+    "id": 30,
+    "mesh": "20240828190516",
+    "shape": "gap3",
+    "group": "large",
+    "target": 0.5,
+    "nodes": 73,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 16191.58231081506,
+        "rmse": 14.89303519798518,
+        "peak": 35.03257614419543
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 18053.86993957244,
+        "rmse": 15.726197469301283,
+        "peak": 39.816966132432555
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 23586.74005060188,
+        "rmse": 17.975150293959622,
+        "peak": 54.129237225013036
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 67628.69734745615,
+        "rmse": 30.437156759608616,
+        "peak": 73.68290388895974
+      }
+    }
+  },
+  {
+    "id": 31,
+    "mesh": "20240828190516",
+    "shape": "gap3",
+    "group": "large",
+    "target": 0.95,
+    "nodes": 73,
+    "alert": null,
+    "methods": {
+      "base": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 95517.46930001576,
+        "rmse": 36.17262063442266,
+        "peak": 106.85162912112852
+      },
+      "arc": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 100347.32135440058,
+        "rmse": 37.075879496934945,
+        "peak": 120.38716778630479
+      },
+      "gapfill": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 137694.20700321998,
+        "rmse": 43.430657532931036,
+        "peak": 116.91686558187132
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 184116.46481709153,
+        "rmse": 50.22094536803134,
+        "peak": 118.04605043134214
+      }
+    }
+  },
+  {
+    "id": 32,
+    "mesh": "20240828190516",
+    "shape": "gap3",
+    "group": "large",
+    "target": 0.995,
+    "nodes": 73,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 30933.08048928955,
+        "rmse": 20.584966082566297,
+        "peak": 44.11282691878543
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 23899.35207210735,
+        "rmse": 18.093876990557213,
+        "peak": 34.72463704687896
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 43878.711866528254,
+        "rmse": 24.51689712722559,
+        "peak": 45.58718914377924
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 48755.32500956253,
+        "rmse": 25.843396922899963,
+        "peak": 51.14715783245098
+      }
+    }
+  },
+  {
+    "id": 33,
+    "mesh": "20240828190516",
+    "shape": "disc3",
+    "group": "small",
+    "target": 0.25,
+    "nodes": 37,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5408.573346917945,
+        "rmse": 12.090395279924032,
+        "peak": 24.003703638520232
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 9101.552724554705,
+        "rmse": 15.684001768504475,
+        "peak": 29.392659789047165
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 10109.920448626626,
+        "rmse": 16.53000584410438,
+        "peak": 32.39353597990427
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 40050.236592269364,
+        "rmse": 32.90043809462256,
+        "peak": 59.66303392780208
+      }
+    }
+  },
+  {
+    "id": 34,
+    "mesh": "20240828190516",
+    "shape": "disc3",
+    "group": "small",
+    "target": 0.5,
+    "nodes": 37,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5175.557689967699,
+        "rmse": 11.827084914157611,
+        "peak": 30.591970923365235
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 6554.124542952497,
+        "rmse": 13.30933887016475,
+        "peak": 33.9618991098025
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 7050.79671473187,
+        "rmse": 13.804422239671302,
+        "peak": 29.000085777251964
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 8818.729101685438,
+        "rmse": 15.438394663153359,
+        "peak": 40.59008566138422
+      }
+    }
+  },
+  {
+    "id": 35,
+    "mesh": "20240828190516",
+    "shape": "disc3",
+    "group": "small",
+    "target": 0.95,
+    "nodes": 37,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 7394.044900520494,
+        "rmse": 14.136444084896977,
+        "peak": 29.37127492496202
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 6046.139370762999,
+        "rmse": 12.783159710446544,
+        "peak": 26.34117695269166
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 17695.536278832547,
+        "rmse": 21.86910462880784,
+        "peak": 38.17608621064429
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 10317.754465309526,
+        "rmse": 16.699048739139286,
+        "peak": 39.618066748762914
+      }
+    }
+  },
+  {
+    "id": 36,
+    "mesh": "20240828190516",
+    "shape": "disc3",
+    "group": "small",
+    "target": 0.995,
+    "nodes": 37,
+    "alert": true,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 187809.6326775585,
+        "rmse": 71.24560350163645,
+        "peak": 199.662271076163
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 150091.7724225169,
+        "rmse": 63.69092863036112,
+        "peak": 183.1497114894362
+      },
+      "gapfill": {
+        "accepted": false,
+        "numeric": true,
+        "sse": 242699.10238665054,
+        "rmse": 80.99034016251076,
+        "peak": 241.78318521169447
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 72651.9479074104,
+        "rmse": 44.31214460686529,
+        "peak": 105.91162488394973
+      }
+    }
+  },
+  {
+    "id": 37,
+    "mesh": "20240828190516",
+    "shape": "gap2",
+    "group": "small",
+    "target": 0.25,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 14486.670445086931,
+        "rmse": 24.07211701956181,
+        "peak": 59.856798354247154
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 16163.613823235915,
+        "rmse": 25.427240371881425,
+        "peak": 61.877971133846074
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 14118.58925266642,
+        "rmse": 23.764333992490865,
+        "peak": 60.88854275386887
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 13780.548938290258,
+        "rmse": 23.47811656695678,
+        "peak": 54.43418984053024
+      }
+    }
+  },
+  {
+    "id": 38,
+    "mesh": "20240828190516",
+    "shape": "gap2",
+    "group": "small",
+    "target": 0.5,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5154.1870306920855,
+        "rmse": 14.35853339403727,
+        "peak": 36.53889099858402
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5895.208292414075,
+        "rmse": 15.356051956690006,
+        "peak": 38.72178686903067
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 3952.011119360014,
+        "rmse": 12.573004604087306,
+        "peak": 23.51859295235995
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 8661.54338794085,
+        "rmse": 18.613482627322433,
+        "peak": 44.66681658820819
+      }
+    }
+  },
+  {
+    "id": 39,
+    "mesh": "20240828190516",
+    "shape": "gap2",
+    "group": "small",
+    "target": 0.95,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 7907.52031536014,
+        "rmse": 17.784847837819854,
+        "peak": 43.67253664559775
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5871.283380651158,
+        "rmse": 15.324860039362393,
+        "peak": 37.751246857601444
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 10802.794740769092,
+        "rmse": 20.787298757432715,
+        "peak": 46.724231938201505
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 13939.483911485671,
+        "rmse": 23.613118312908757,
+        "peak": 49.721706120513886
+      }
+    }
+  },
+  {
+    "id": 40,
+    "mesh": "20240828190516",
+    "shape": "gap2",
+    "group": "small",
+    "target": 0.995,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 8499.391280203658,
+        "rmse": 18.438428653444042,
+        "peak": 52.55994268957392
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 12671.752002759364,
+        "rmse": 22.513775341118926,
+        "peak": 59.41469552653126
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 13505.32337552532,
+        "rmse": 23.242481257839337,
+        "peak": 57.45600046326513
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 34728.380685961616,
+        "rmse": 37.27110445691762,
+        "peak": 85.68745426949008
+      }
+    }
+  },
+  {
+    "id": 41,
+    "mesh": "20240828190516",
+    "shape": "square2",
+    "group": "small",
+    "target": 0.25,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 4982.73909212598,
+        "rmse": 14.117703909809103,
+        "peak": 35.6591117849751
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 6518.488390602231,
+        "rmse": 16.147431239181337,
+        "peak": 40.25900515064463
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5223.590100376635,
+        "rmse": 14.45488166727993,
+        "peak": 27.12947149609335
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 20634.53725649411,
+        "rmse": 28.729453358178684,
+        "peak": 66.95091070130748
+      }
+    }
+  },
+  {
+    "id": 42,
+    "mesh": "20240828190516",
+    "shape": "square2",
+    "group": "small",
+    "target": 0.5,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1079.8414723800092,
+        "rmse": 6.572188288173154,
+        "peak": 14.502615769731149
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1200.8920426661525,
+        "rmse": 6.930777857257157,
+        "peak": 13.693040596204526
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2056.7214630123226,
+        "rmse": 9.070218217909252,
+        "peak": 17.2046966981036
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 5597.522007697564,
+        "rmse": 14.963317824196029,
+        "peak": 39.5163732892233
+      }
+    }
+  },
+  {
+    "id": 43,
+    "mesh": "20240828190516",
+    "shape": "square2",
+    "group": "small",
+    "target": 0.95,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 4603.224698932061,
+        "rmse": 13.569413692465952,
+        "peak": 34.20897675862645
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 6136.195296897759,
+        "rmse": 15.666774137515047,
+        "peak": 45.34888672471177
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 7461.396085338745,
+        "rmse": 17.275874606327456,
+        "peak": 33.337209662784666
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 28155.252407202162,
+        "rmse": 33.55905386461434,
+        "peak": 89.63158749056117
+      }
+    }
+  },
+  {
+    "id": 44,
+    "mesh": "20240828190516",
+    "shape": "square2",
+    "group": "small",
+    "target": 0.995,
+    "nodes": 25,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2912.6997927038997,
+        "rmse": 10.793886774844175,
+        "peak": 20.257107917310645
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2564.173648491672,
+        "rmse": 10.127534050284249,
+        "peak": 19.87808425444223
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 21965.21527027988,
+        "rmse": 29.64133281097858,
+        "peak": 49.05517250459616
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 66571.16779821384,
+        "rmse": 51.60277814157445,
+        "peak": 85.04685578654967
+      }
+    }
+  },
+  {
+    "id": 45,
+    "mesh": "20240828190516",
+    "shape": "square1",
+    "group": "small",
+    "target": 0.25,
+    "nodes": 9,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 397.94761929263916,
+        "rmse": 6.649541498752119,
+        "peak": 11.81776642238258
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 389.8134587429163,
+        "rmse": 6.5812313837906276,
+        "peak": 9.954779368453238
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2038.78615446582,
+        "rmse": 15.050973222374912,
+        "peak": 34.18429560766348
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 410.5126044973891,
+        "rmse": 6.753703547744823,
+        "peak": 10.484933592310485
+      }
+    }
+  },
+  {
+    "id": 46,
+    "mesh": "20240828190516",
+    "shape": "square1",
+    "group": "small",
+    "target": 0.5,
+    "nodes": 9,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1768.1533794534544,
+        "rmse": 14.016471974285803,
+        "peak": 22.06977265387295
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1046.747111279382,
+        "rmse": 10.7844904648573,
+        "peak": 14.79074255587881
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 4209.361691220569,
+        "rmse": 21.626531265555816,
+        "peak": 36.33950203161501
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 844.6463629152241,
+        "rmse": 9.687600109390836,
+        "peak": 13.365772751391532
+      }
+    }
+  },
+  {
+    "id": 47,
+    "mesh": "20240828190516",
+    "shape": "square1",
+    "group": "small",
+    "target": 0.95,
+    "nodes": 9,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 107.10662070391706,
+        "rmse": 3.4497442852722524,
+        "peak": 9.296809584410818
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 198.6310331662606,
+        "rmse": 4.697884076502014,
+        "peak": 11.395925185636559
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1161.6905315286608,
+        "rmse": 11.361193851237939,
+        "peak": 17.2887549533115
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1698.5894446977757,
+        "rmse": 13.737982403612804,
+        "peak": 21.604779479248393
+      }
+    }
+  },
+  {
+    "id": 48,
+    "mesh": "20240828190516",
+    "shape": "square1",
+    "group": "small",
+    "target": 0.995,
+    "nodes": 9,
+    "alert": false,
+    "methods": {
+      "base": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 349.64409838135145,
+        "rmse": 6.232924214571729,
+        "peak": 9.325929978246636
+      },
+      "arc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 365.8019056854478,
+        "rmse": 6.375316163710783,
+        "peak": 11.29779003565657
+      },
+      "gapfill": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 2321.119356658284,
+        "rmse": 16.059332200929443,
+        "peak": 27.043602353200622
+      },
+      "vc": {
+        "accepted": true,
+        "numeric": true,
+        "sse": 1123.1861637915604,
+        "rmse": 11.171323227062526,
+        "peak": 18.022990695298756
+      }
+    }
+  }
+]

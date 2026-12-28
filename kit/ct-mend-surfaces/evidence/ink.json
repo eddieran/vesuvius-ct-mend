@@ -1,0 +1,103 @@
+{
+  "core": {
+    "pixels": 265814,
+    "base_flips": 17223,
+    "trial_flips": 17092,
+    "base_mae": 0.03140784090311502,
+    "trial_mae": 0.03149301146876044,
+    "restored": 2152,
+    "introduced": 2021
+  },
+  "sites": [
+    {
+      "id": 1,
+      "pixels": 37402,
+      "base_flips": 947,
+      "trial_flips": 954,
+      "base_mae": 0.01868115522636334,
+      "trial_mae": 0.020064687574380197,
+      "restored": 117,
+      "introduced": 124
+    },
+    {
+      "id": 2,
+      "pixels": 30678,
+      "base_flips": 0,
+      "trial_flips": 0,
+      "base_mae": 0.0073225500749534485,
+      "trial_mae": 0.0068331978711445255,
+      "restored": 0,
+      "introduced": 0
+    },
+    {
+      "id": 3,
+      "pixels": 20449,
+      "base_flips": 83,
+      "trial_flips": 107,
+      "base_mae": 0.012762153214671232,
+      "trial_mae": 0.013303620802801777,
+      "restored": 0,
+      "introduced": 24
+    },
+    {
+      "id": 4,
+      "pixels": 30699,
+      "base_flips": 2726,
+      "trial_flips": 2799,
+      "base_mae": 0.04169761719829955,
+      "trial_mae": 0.038251900457688164,
+      "restored": 372,
+      "introduced": 445
+    },
+    {
+      "id": 5,
+      "pixels": 20449,
+      "base_flips": 652,
+      "trial_flips": 824,
+      "base_mae": 0.016678521641630247,
+      "trial_mae": 0.018555996157008516,
+      "restored": 42,
+      "introduced": 214
+    },
+    {
+      "id": 6,
+      "pixels": 37341,
+      "base_flips": 4766,
+      "trial_flips": 4017,
+      "base_mae": 0.046802280970197715,
+      "trial_mae": 0.04209767622563769,
+      "restored": 1171,
+      "introduced": 422
+    },
+    {
+      "id": 7,
+      "pixels": 20736,
+      "base_flips": 2003,
+      "trial_flips": 1907,
+      "base_mae": 0.04285832503982992,
+      "trial_mae": 0.04451567284981318,
+      "restored": 154,
+      "introduced": 58
+    },
+    {
+      "id": 8,
+      "pixels": 37402,
+      "base_flips": 1574,
+      "trial_flips": 1844,
+      "base_mae": 0.032139555394687755,
+      "trial_mae": 0.03534622153753419,
+      "restored": 188,
+      "introduced": 458
+    },
+    {
+      "id": 9,
+      "pixels": 30658,
+      "base_flips": 4472,
+      "trial_flips": 4640,
+      "base_mae": 0.05560521559565103,
+      "trial_mae": 0.05767946259199239,
+      "restored": 108,
+      "introduced": 276
+    }
+  ]
+}

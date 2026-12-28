@@ -1,0 +1,2386 @@
+{
+  "registered": {
+    "500": {
+      "method": "CT Mend 2.1 / selected patches v1",
+      "volume": "20250820143440-9.362um-1.2m-113keV-masked.zarr",
+      "review_manifest_sha256": "ea5f262d190bf4c8b64733e741a68019843ab31dc1766756f6776d12dce9cb34",
+      "notice": "Advisory only. Original 2.1 decisions are unchanged. Inspect flagged sites in adjacent CT slices. No CT was read. A low disagreement does not establish sheet identity.",
+      "rule": "Every 2.1 pass: flag non-convergence or peak disagreement > 10 voxels.",
+      "attempted": 14,
+      "accepted_21": 12,
+      "refused_21": 0,
+      "unsupported": 2,
+      "legacy_warn_ids": [],
+      "warn_ids": [
+        5
+      ],
+      "additional_ids": [
+        5
+      ],
+      "rows": [
+        {
+          "id": 1,
+          "at": [
+            247,
+            40
+          ],
+          "nodes": 169,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.009631444761612484,
+            "converged": true,
+            "peak": 4.6941780566394415,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 2,
+          "at": [
+            108,
+            55
+          ],
+          "nodes": 137,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.004757053630958796,
+            "converged": true,
+            "peak": 5.486591144034168,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 3,
+          "at": [
+            88,
+            90
+          ],
+          "nodes": 105,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0011116521255375433,
+            "converged": true,
+            "peak": 3.6396785010046493,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 4,
+          "at": [
+            236,
+            66
+          ],
+          "nodes": 73,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.0010902828864212122,
+            "converged": true,
+            "peak": 3.242350605921646,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 5,
+          "at": [
+            24,
+            93
+          ],
+          "nodes": 121,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.009049652043753242,
+            "converged": true,
+            "peak": 12.194178372995246,
+            "warn": true,
+            "legacy_warn": false
+          },
+          "status": "inspect",
+          "reasons": [
+            "peak disagreement above 10 voxels"
+          ]
+        },
+        {
+          "id": 6,
+          "at": [
+            300,
+            64
+          ],
+          "nodes": 89,
+          "accepted": false,
+          "elastic": null,
+          "status": "unsupported",
+          "reasons": [
+            "missing sampled CT"
+          ]
+        },
+        {
+          "id": 7,
+          "at": [
+            240,
+            152
+          ],
+          "nodes": 49,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.00023952531728477222,
+            "converged": true,
+            "peak": 1.392494338340461,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 8,
+          "at": [
+            243,
+            18
+          ],
+          "nodes": 21,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.003155259163286628,
+            "converged": true,
+            "peak": 0.7096843236357827,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 9,
+          "at": [
+            114,
+            90
+          ],
+          "nodes": 25,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.00092807567537595,
+            "converged": true,
+            "peak": 0.6992786513285351,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 10,
+          "at": [
+            259,
+            12
+          ],
+          "nodes": 23,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.01712497023990517,
+            "converged": true,
+            "peak": 3.2367483258559115,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 11,
+          "at": [
+            226,
+            101
+          ],
+          "nodes": 20,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.00028880835099132085,
+            "converged": true,
+            "peak": 1.1102340441280443,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 12,
+          "at": [
+            289,
+            38
+          ],
+          "nodes": 10,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.0003285182711907919,
+            "converged": true,
+            "peak": 0.6421007383292717,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 13,
+          "at": [
+            303,
+            35
+          ],
+          "nodes": 5,
+          "accepted": false,
+          "elastic": null,
+          "status": "unsupported",
+          "reasons": [
+            "missing sampled CT"
+          ]
+        },
+        {
+          "id": 14,
+          "at": [
+            141,
+            95
+          ],
+          "nodes": 4,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0009453210607910933,
+            "converged": true,
+            "peak": 0.28799493512487734,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        }
+      ]
+    },
+    "139": {
+      "method": "CT Mend 2.1 / selected patches v1",
+      "volume": "20250728140407-9.362um-1.2m-113keV-masked.zarr",
+      "review_manifest_sha256": "38fd6b97410fad074d025ccb94dfa44e09181abc6047a4c328cd99c76d4fc557",
+      "notice": "Advisory only. Original 2.1 decisions are unchanged. Inspect flagged sites in adjacent CT slices. No CT was read. A low disagreement does not establish sheet identity.",
+      "rule": "Every 2.1 pass: flag non-convergence or peak disagreement > 10 voxels.",
+      "attempted": 9,
+      "accepted_21": 9,
+      "refused_21": 0,
+      "unsupported": 0,
+      "legacy_warn_ids": [],
+      "warn_ids": [],
+      "additional_ids": [],
+      "rows": [
+        {
+          "id": 1,
+          "at": [
+            127,
+            108
+          ],
+          "nodes": 89,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0012064993128563795,
+            "converged": true,
+            "peak": 3.5232503855929065,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 2,
+          "at": [
+            127,
+            125
+          ],
+          "nodes": 73,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.006615757745297157,
+            "converged": true,
+            "peak": 5.254877804133108,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 3,
+          "at": [
+            127,
+            141
+          ],
+          "nodes": 49,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.003162296034644685,
+            "converged": true,
+            "peak": 3.0603088131798333,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 4,
+          "at": [
+            143,
+            108
+          ],
+          "nodes": 73,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0036688315152209605,
+            "converged": true,
+            "peak": 3.7091315454398774,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 5,
+          "at": [
+            143,
+            125
+          ],
+          "nodes": 49,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0006853574025126319,
+            "converged": true,
+            "peak": 3.1386810152001616,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 6,
+          "at": [
+            143,
+            141
+          ],
+          "nodes": 89,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0015064543158209154,
+            "converged": true,
+            "peak": 4.855786098904017,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 7,
+          "at": [
+            160,
+            108
+          ],
+          "nodes": 49,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.008505778495263572,
+            "converged": true,
+            "peak": 3.3259960084572002,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 8,
+          "at": [
+            160,
+            125
+          ],
+          "nodes": 89,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.003483495930571734,
+            "converged": true,
+            "peak": 3.0594920408635553,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 9,
+          "at": [
+            160,
+            141
+          ],
+          "nodes": 73,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0024784349783780746,
+            "converged": true,
+            "peak": 4.597557743961157,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        }
+      ]
+    },
+    "814": {
+      "method": "CT Mend 2.1 / selected patches v1",
+      "volume": "20250804134230-9.362um-1.2m-113keV-masked.zarr",
+      "review_manifest_sha256": "b2ec0d9c19c2a6e51c4adce2ea3ed85ca70131ee11ac91056c0c25b9e8dd6e85",
+      "notice": "Advisory only. Original 2.1 decisions are unchanged. Inspect flagged sites in adjacent CT slices. No CT was read. A low disagreement does not establish sheet identity.",
+      "rule": "Every 2.1 pass: flag non-convergence or peak disagreement > 10 voxels.",
+      "attempted": 34,
+      "accepted_21": 23,
+      "refused_21": 9,
+      "unsupported": 2,
+      "legacy_warn_ids": [
+        6,
+        12,
+        17
+      ],
+      "warn_ids": [
+        6,
+        11,
+        12,
+        16,
+        17
+      ],
+      "additional_ids": [
+        11,
+        16
+      ],
+      "rows": [
+        {
+          "id": 1,
+          "at": [
+            58,
+            198
+          ],
+          "nodes": 46,
+          "accepted": false,
+          "elastic": null,
+          "status": "refused_21",
+          "reasons": [
+            "irregular grid",
+            "visible rim prediction error",
+            "variable curvature over unsupported span"
+          ]
+        },
+        {
+          "id": 2,
+          "at": [
+            59,
+            1322
+          ],
+          "nodes": 16,
+          "accepted": false,
+          "elastic": null,
+          "status": "refused_21",
+          "reasons": [
+            "irregular grid",
+            "visible rim prediction error",
+            "variable curvature over unsupported span"
+          ]
+        },
+        {
+          "id": 3,
+          "at": [
+            68,
+            1320
+          ],
+          "nodes": 286,
+          "accepted": false,
+          "elastic": null,
+          "status": "unsupported",
+          "reasons": [
+            "CT extent outside input limits"
+          ]
+        },
+        {
+          "id": 4,
+          "at": [
+            69,
+            1240
+          ],
+          "nodes": 233,
+          "accepted": false,
+          "elastic": null,
+          "status": "refused_21",
+          "reasons": [
+            "visible rim prediction error"
+          ]
+        },
+        {
+          "id": 5,
+          "at": [
+            72,
+            274
+          ],
+          "nodes": 221,
+          "accepted": false,
+          "elastic": null,
+          "status": "refused_21",
+          "reasons": [
+            "irregular grid",
+            "visible rim prediction error",
+            "variable curvature over unsupported span"
+          ]
+        },
+        {
+          "id": 6,
+          "at": [
+            81,
+            1269
+          ],
+          "nodes": 37,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.03019931971363915,
+            "converged": true,
+            "peak": 13.13592993470905,
+            "warn": true,
+            "legacy_warn": true
+          },
+          "status": "inspect",
+          "reasons": [
+            "peak disagreement above 10 voxels"
+          ]
+        },
+        {
+          "id": 7,
+          "at": [
+            82,
+            1195
+          ],
+          "nodes": 35,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.0065475005547746545,
+            "converged": true,
+            "peak": 2.866477231205066,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 8,
+          "at": [
+            92,
+            1223
+          ],
+          "nodes": 64,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.004965149612584652,
+            "converged": true,
+            "peak": 6.873103932844804,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 9,
+          "at": [
+            94,
+            660
+          ],
+          "nodes": 43,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0042026004913646164,
+            "converged": true,
+            "peak": 2.254375030362652,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 10,
+          "at": [
+            95,
+            1243
+          ],
+          "nodes": 30,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.02225458223184451,
+            "converged": true,
+            "peak": 8.817324808439176,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 11,
+          "at": [
+            102,
+            806
+          ],
+          "nodes": 102,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.07409964358703969,
+            "converged": true,
+            "peak": 13.573633274647136,
+            "warn": true,
+            "legacy_warn": false
+          },
+          "status": "inspect",
+          "reasons": [
+            "peak disagreement above 10 voxels"
+          ]
+        },
+        {
+          "id": 12,
+          "at": [
+            107,
+            765
+          ],
+          "nodes": 87,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.03319251324576089,
+            "converged": true,
+            "peak": 29.250265527106063,
+            "warn": true,
+            "legacy_warn": true
+          },
+          "status": "inspect",
+          "reasons": [
+            "peak disagreement above 10 voxels"
+          ]
+        },
+        {
+          "id": 13,
+          "at": [
+            108,
+            888
+          ],
+          "nodes": 134,
+          "accepted": false,
+          "elastic": null,
+          "status": "refused_21",
+          "reasons": [
+            "visible rim prediction error"
+          ]
+        },
+        {
+          "id": 14,
+          "at": [
+            111,
+            159
+          ],
+          "nodes": 48,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.0031270412100258826,
+            "converged": true,
+            "peak": 7.046544633451444,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 15,
+          "at": [
+            113,
+            178
+          ],
+          "nodes": 107,
+          "accepted": false,
+          "elastic": null,
+          "status": "refused_21",
+          "reasons": [
+            "visible rim prediction error"
+          ]
+        },
+        {
+          "id": 16,
+          "at": [
+            122,
+            1148
+          ],
+          "nodes": 269,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.04366969706126944,
+            "converged": true,
+            "peak": 36.161789767831486,
+            "warn": true,
+            "legacy_warn": false
+          },
+          "status": "inspect",
+          "reasons": [
+            "peak disagreement above 10 voxels"
+          ]
+        },
+        {
+          "id": 17,
+          "at": [
+            124,
+            761
+          ],
+          "nodes": 28,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.034400588734848525,
+            "converged": true,
+            "peak": 11.597718244812064,
+            "warn": true,
+            "legacy_warn": true
+          },
+          "status": "inspect",
+          "reasons": [
+            "peak disagreement above 10 voxels"
+          ]
+        },
+        {
+          "id": 18,
+          "at": [
+            126,
+            770
+          ],
+          "nodes": 55,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.014236541896570254,
+            "converged": true,
+            "peak": 8.223789168714623,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 19,
+          "at": [
+            135,
+            619
+          ],
+          "nodes": 33,
+          "accepted": false,
+          "elastic": null,
+          "status": "refused_21",
+          "reasons": [
+            "low CT support",
+            "irregular grid",
+            "visible rim prediction error",
+            "variable curvature over unsupported span"
+          ]
+        },
+        {
+          "id": 20,
+          "at": [
+            136,
+            136
+          ],
+          "nodes": 44,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.010538060996250764,
+            "converged": true,
+            "peak": 3.2884586064587595,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 21,
+          "at": [
+            136,
+            582
+          ],
+          "nodes": 7,
+          "accepted": false,
+          "elastic": null,
+          "status": "refused_21",
+          "reasons": [
+            "low CT support",
+            "irregular grid",
+            "visible rim prediction error",
+            "variable curvature over unsupported span"
+          ]
+        },
+        {
+          "id": 22,
+          "at": [
+            137,
+            1052
+          ],
+          "nodes": 10,
+          "accepted": false,
+          "elastic": null,
+          "status": "unsupported",
+          "reasons": [
+            "Insufficient CT around curved seed"
+          ]
+        },
+        {
+          "id": 23,
+          "at": [
+            142,
+            1018
+          ],
+          "nodes": 24,
+          "accepted": false,
+          "elastic": null,
+          "status": "refused_21",
+          "reasons": [
+            "low CT support",
+            "irregular grid",
+            "visible rim prediction error",
+            "variable curvature over unsupported span"
+          ]
+        },
+        {
+          "id": 24,
+          "at": [
+            144,
+            443
+          ],
+          "nodes": 88,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.00372984328328535,
+            "converged": true,
+            "peak": 5.805294865404645,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 25,
+          "at": [
+            147,
+            896
+          ],
+          "nodes": 41,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.031700652128432205,
+            "converged": true,
+            "peak": 9.826005841722735,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 26,
+          "at": [
+            151,
+            945
+          ],
+          "nodes": 82,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.02228691027817542,
+            "converged": true,
+            "peak": 4.1740433092001625,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 27,
+          "at": [
+            160,
+            188
+          ],
+          "nodes": 93,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.010710666758564413,
+            "converged": true,
+            "peak": 6.842979740975637,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 28,
+          "at": [
+            161,
+            202
+          ],
+          "nodes": 71,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.014274284654798353,
+            "converged": true,
+            "peak": 6.408102904438509,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 29,
+          "at": [
+            162,
+            214
+          ],
+          "nodes": 39,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0034878620525806148,
+            "converged": true,
+            "peak": 1.2391762732035823,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 30,
+          "at": [
+            163,
+            1074
+          ],
+          "nodes": 41,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0028896976305781696,
+            "converged": true,
+            "peak": 1.2850208009941158,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 31,
+          "at": [
+            166,
+            649
+          ],
+          "nodes": 99,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.0445265674509393,
+            "converged": true,
+            "peak": 8.30688050384016,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 32,
+          "at": [
+            176,
+            1067
+          ],
+          "nodes": 38,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.007539800882131242,
+            "converged": true,
+            "peak": 5.5445399254555525,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 33,
+          "at": [
+            178,
+            684
+          ],
+          "nodes": 43,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.007575789597311144,
+            "converged": true,
+            "peak": 2.3641141734262314,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 34,
+          "at": [
+            183,
+            107
+          ],
+          "nodes": 43,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.0077087472653199485,
+            "converged": true,
+            "peak": 2.7922797063750404,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        }
+      ]
+    },
+    "1447": {
+      "method": "CT Mend 2.1 / selected patches v1",
+      "volume": "20250521151220-8.640um-1.2m-116keV-masked.zarr",
+      "review_manifest_sha256": "5e4fe711fb28dba704f3f9a761a7a9eeee35d5fd336b69bb4d0bfee50c9b80bb",
+      "notice": "Advisory only. Original 2.1 decisions are unchanged. Inspect flagged sites in adjacent CT slices. No CT was read. A low disagreement does not establish sheet identity.",
+      "rule": "Every 2.1 pass: flag non-convergence or peak disagreement > 10 voxels.",
+      "attempted": 8,
+      "accepted_21": 8,
+      "refused_21": 0,
+      "unsupported": 0,
+      "legacy_warn_ids": [
+        5
+      ],
+      "warn_ids": [
+        5
+      ],
+      "additional_ids": [],
+      "rows": [
+        {
+          "id": 1,
+          "at": [
+            31,
+            174
+          ],
+          "nodes": 10,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.049589183624808464,
+            "converged": true,
+            "peak": 5.417796667479151,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 2,
+          "at": [
+            47,
+            147
+          ],
+          "nodes": 25,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.036411033042268115,
+            "converged": true,
+            "peak": 1.140753952989863,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 3,
+          "at": [
+            48,
+            162
+          ],
+          "nodes": 73,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.01975323789203498,
+            "converged": true,
+            "peak": 1.9282856878556318,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 4,
+          "at": [
+            58,
+            129
+          ],
+          "nodes": 23,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.01863005523156641,
+            "converged": true,
+            "peak": 5.97144605746811,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 5,
+          "at": [
+            85,
+            115
+          ],
+          "nodes": 137,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.03568575954159198,
+            "converged": true,
+            "peak": 31.99091303212379,
+            "warn": true,
+            "legacy_warn": true
+          },
+          "status": "inspect",
+          "reasons": [
+            "peak disagreement above 10 voxels"
+          ]
+        },
+        {
+          "id": 6,
+          "at": [
+            105,
+            121
+          ],
+          "nodes": 4,
+          "accepted": true,
+          "elastic": {
+            "compression": -0.08249919619933671,
+            "converged": true,
+            "peak": 1.2352228204511977,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 7,
+          "at": [
+            134,
+            181
+          ],
+          "nodes": 20,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.012028884438410603,
+            "converged": true,
+            "peak": 6.513924756069842,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        },
+        {
+          "id": 8,
+          "at": [
+            143,
+            150
+          ],
+          "nodes": 5,
+          "accepted": true,
+          "elastic": {
+            "compression": 0.04574420602027529,
+            "converged": true,
+            "peak": 1.6962324799099493,
+            "warn": false,
+            "legacy_warn": false
+          },
+          "status": "no_alert",
+          "reasons": []
+        }
+      ]
+    }
+  },
+  "masks": [
+    {
+      "index": 1,
+      "panel": "dev",
+      "name": "500",
+      "id": 1,
+      "elastic": {
+        "compression": 0.009631444761612484,
+        "converged": true,
+        "peak": 4.6941780566394415,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 10.11410657834632
+    },
+    {
+      "index": 2,
+      "panel": "dev",
+      "name": "500",
+      "id": 2,
+      "elastic": {
+        "compression": 0.004757053630958796,
+        "converged": true,
+        "peak": 5.486591144034168,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.94759662965108
+    },
+    {
+      "index": 3,
+      "panel": "dev",
+      "name": "500",
+      "id": 3,
+      "elastic": {
+        "compression": 0.0011116521255375433,
+        "converged": true,
+        "peak": 3.6396785010046493,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 8.240135263704557
+    },
+    {
+      "index": 4,
+      "panel": "dev",
+      "name": "500",
+      "id": 4,
+      "elastic": {
+        "compression": -0.0010902828864212122,
+        "converged": true,
+        "peak": 3.242350605921646,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 6.353583200953151
+    },
+    {
+      "index": 5,
+      "panel": "dev",
+      "name": "500",
+      "id": 5,
+      "elastic": {
+        "compression": 0.009049652043753242,
+        "converged": true,
+        "peak": 12.194178372995246,
+        "warn": true,
+        "legacy_warn": false
+      },
+      "base_peak": 13.375576234151707
+    },
+    {
+      "index": 7,
+      "panel": "dev",
+      "name": "500",
+      "id": 7,
+      "elastic": {
+        "compression": 0.00023952531728477222,
+        "converged": true,
+        "peak": 1.392494338340461,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 2.3824505765618045
+    },
+    {
+      "index": 8,
+      "panel": "dev",
+      "name": "500",
+      "id": 8,
+      "elastic": {
+        "compression": 0.003155259163286628,
+        "converged": true,
+        "peak": 0.7096843236357827,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.113810074332748
+    },
+    {
+      "index": 9,
+      "panel": "dev",
+      "name": "500",
+      "id": 9,
+      "elastic": {
+        "compression": 0.00092807567537595,
+        "converged": true,
+        "peak": 0.6992786513285351,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 2.5026827425071625
+    },
+    {
+      "index": 10,
+      "panel": "dev",
+      "name": "500",
+      "id": 10,
+      "elastic": {
+        "compression": 0.01712497023990517,
+        "converged": true,
+        "peak": 3.2367483258559115,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.905992810842513
+    },
+    {
+      "index": 11,
+      "panel": "dev",
+      "name": "500",
+      "id": 11,
+      "elastic": {
+        "compression": 0.00028880835099132085,
+        "converged": true,
+        "peak": 1.1102340441280443,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.3120574716044522
+    },
+    {
+      "index": 12,
+      "panel": "dev",
+      "name": "500",
+      "id": 12,
+      "elastic": {
+        "compression": -0.0003285182711907919,
+        "converged": true,
+        "peak": 0.6421007383292717,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.9675349664437771
+    },
+    {
+      "index": 14,
+      "panel": "dev",
+      "name": "500",
+      "id": 14,
+      "elastic": {
+        "compression": 0.0009453210607910933,
+        "converged": true,
+        "peak": 0.28799493512487734,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.8152930687767058
+    },
+    {
+      "index": 15,
+      "panel": "dev",
+      "name": "139",
+      "id": 1,
+      "elastic": {
+        "compression": 0.0012064993128563795,
+        "converged": true,
+        "peak": 3.5232503855929065,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.177794418153161
+    },
+    {
+      "index": 16,
+      "panel": "dev",
+      "name": "139",
+      "id": 2,
+      "elastic": {
+        "compression": 0.006615757745297157,
+        "converged": true,
+        "peak": 5.254877804133108,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.006778643182425
+    },
+    {
+      "index": 17,
+      "panel": "dev",
+      "name": "139",
+      "id": 3,
+      "elastic": {
+        "compression": 0.003162296034644685,
+        "converged": true,
+        "peak": 3.0603088131798333,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.9134289044050705
+    },
+    {
+      "index": 18,
+      "panel": "dev",
+      "name": "139",
+      "id": 4,
+      "elastic": {
+        "compression": 0.0036688315152209605,
+        "converged": true,
+        "peak": 3.7091315454398774,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 5.215206525092659
+    },
+    {
+      "index": 19,
+      "panel": "dev",
+      "name": "139",
+      "id": 5,
+      "elastic": {
+        "compression": 0.0006853574025126319,
+        "converged": true,
+        "peak": 3.1386810152001616,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.8202242616787823
+    },
+    {
+      "index": 20,
+      "panel": "dev",
+      "name": "139",
+      "id": 6,
+      "elastic": {
+        "compression": 0.0015064543158209154,
+        "converged": true,
+        "peak": 4.855786098904017,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.271306373016531
+    },
+    {
+      "index": 21,
+      "panel": "dev",
+      "name": "139",
+      "id": 7,
+      "elastic": {
+        "compression": 0.008505778495263572,
+        "converged": true,
+        "peak": 3.3259960084572002,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 5.425690443516303
+    },
+    {
+      "index": 22,
+      "panel": "dev",
+      "name": "139",
+      "id": 8,
+      "elastic": {
+        "compression": 0.003483495930571734,
+        "converged": true,
+        "peak": 3.0594920408635553,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.936114748741688
+    },
+    {
+      "index": 23,
+      "panel": "dev",
+      "name": "139",
+      "id": 9,
+      "elastic": {
+        "compression": 0.0024784349783780746,
+        "converged": true,
+        "peak": 4.597557743961157,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.702594442002252
+    },
+    {
+      "index": 24,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 1,
+      "elastic": {
+        "compression": 0.0007253333002089635,
+        "converged": true,
+        "peak": 1.0423785545713737,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.7462019065454613
+    },
+    {
+      "index": 25,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 2,
+      "elastic": {
+        "compression": -7.109480258593592e-05,
+        "converged": true,
+        "peak": 1.8609558172433704,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.207894225235245
+    },
+    {
+      "index": 26,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 3,
+      "elastic": {
+        "compression": 0.0019810710003198007,
+        "converged": true,
+        "peak": 1.75039299848585,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.5168257410690538
+    },
+    {
+      "index": 27,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 4,
+      "elastic": {
+        "compression": -9.85363029672448e-05,
+        "converged": true,
+        "peak": 3.2182957499676053,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.1499807408005531
+    },
+    {
+      "index": 28,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 5,
+      "elastic": {
+        "compression": 1.3243966569598253e-05,
+        "converged": true,
+        "peak": 2.0205941617921184,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.542196365377343
+    },
+    {
+      "index": 29,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 6,
+      "elastic": {
+        "compression": -0.0003591373216835225,
+        "converged": true,
+        "peak": 2.3784946151827415,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.3176882017304103
+    },
+    {
+      "index": 30,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 7,
+      "elastic": {
+        "compression": 0.0009005430536633829,
+        "converged": true,
+        "peak": 8.186787145337965,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.122685339331492
+    },
+    {
+      "index": 31,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 8,
+      "elastic": {
+        "compression": -0.00061384614653337,
+        "converged": true,
+        "peak": 4.343261609149739,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 2.2371299805315834
+    },
+    {
+      "index": 32,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 9,
+      "elastic": {
+        "compression": 0.00014103036075263642,
+        "converged": true,
+        "peak": 0.5234013138645832,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.6098826812272935
+    },
+    {
+      "index": 33,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 10,
+      "elastic": {
+        "compression": 0.002947264134866401,
+        "converged": true,
+        "peak": 0.988370076623241,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.097367027977677
+    },
+    {
+      "index": 34,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 11,
+      "elastic": {
+        "compression": 0.0016102642397287092,
+        "converged": true,
+        "peak": 0.27668407611066237,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.8978908036498262
+    },
+    {
+      "index": 35,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 12,
+      "elastic": {
+        "compression": 0.0003860322955863138,
+        "converged": true,
+        "peak": 0.33957767667520045,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.6481455869724998
+    },
+    {
+      "index": 36,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 13,
+      "elastic": {
+        "compression": 0.00040025768130746986,
+        "converged": true,
+        "peak": 0.39111044259706135,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.14293303886941
+    },
+    {
+      "index": 37,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 14,
+      "elastic": {
+        "compression": 1.556799629626182e-05,
+        "converged": true,
+        "peak": 0.8054206492105457,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.8255382299345104
+    },
+    {
+      "index": 38,
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "id": 15,
+      "elastic": {
+        "compression": 0.00150309626258871,
+        "converged": true,
+        "peak": 0.7456405317391368,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.5530830604472466
+    },
+    {
+      "index": 39,
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "id": 16,
+      "elastic": {
+        "compression": -0.0009752450504459387,
+        "converged": true,
+        "peak": 2.1723223991660556,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 2.3262780178910214
+    },
+    {
+      "index": 40,
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "id": 17,
+      "elastic": {
+        "compression": -0.012999159417977357,
+        "converged": true,
+        "peak": 3.2295543488302707,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.1110701995857943
+    },
+    {
+      "index": 42,
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "id": 19,
+      "elastic": {
+        "compression": -0.006369152794315491,
+        "converged": true,
+        "peak": 3.0878397258471333,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 2.5410995645461822
+    },
+    {
+      "index": 43,
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "id": 20,
+      "elastic": {
+        "compression": -0.006702770595328311,
+        "converged": true,
+        "peak": 0.7486683688228472,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.8904541922626151
+    },
+    {
+      "index": 44,
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "id": 21,
+      "elastic": {
+        "compression": 0.002741423134568599,
+        "converged": true,
+        "peak": 0.42451811084407826,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.1778317438113715
+    },
+    {
+      "index": 45,
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "id": 22,
+      "elastic": {
+        "compression": -0.008948599289760106,
+        "converged": true,
+        "peak": 1.200959270078126,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.4817692824245532
+    },
+    {
+      "index": 46,
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "id": 23,
+      "elastic": {
+        "compression": 0.031214947356359046,
+        "converged": true,
+        "peak": 1.258102525345605,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.568499014825566
+    },
+    {
+      "index": 47,
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "id": 24,
+      "elastic": {
+        "compression": 0.005063260326407637,
+        "converged": true,
+        "peak": 0.8624749018492198,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.3187798853737636
+    },
+    {
+      "index": 48,
+      "panel": "spatial",
+      "name": "PHerc0800",
+      "id": 25,
+      "elastic": {
+        "compression": 0.0003260991496429333,
+        "converged": true,
+        "peak": 1.6483231667676685,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.31717769964552
+    },
+    {
+      "index": 49,
+      "panel": "spatial",
+      "name": "PHerc0800",
+      "id": 26,
+      "elastic": {
+        "compression": -0.0016927261248111947,
+        "converged": true,
+        "peak": 0.4806187285120056,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.2760057119896375
+    },
+    {
+      "index": 50,
+      "panel": "spatial",
+      "name": "PHerc0800",
+      "id": 27,
+      "elastic": {
+        "compression": 0.001151019407611309,
+        "converged": true,
+        "peak": 0.3727975512081884,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.7140878040876641
+    },
+    {
+      "index": 51,
+      "panel": "spatial",
+      "name": "PHerc0800",
+      "id": 28,
+      "elastic": {
+        "compression": 0.0006894866871400285,
+        "converged": true,
+        "peak": 0.3873670022433518,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.5254635104423779
+    },
+    {
+      "index": 52,
+      "panel": "spatial",
+      "name": "PHerc0009B",
+      "id": 29,
+      "elastic": {
+        "compression": -0.002698714438690686,
+        "converged": true,
+        "peak": 1.2313236118231183,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.7829213384624593
+    },
+    {
+      "index": 53,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 30,
+      "elastic": {
+        "compression": -0.001631838825319476,
+        "converged": true,
+        "peak": 8.488984308815176,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 8.961680320808329
+    },
+    {
+      "index": 54,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 31,
+      "elastic": {
+        "compression": 0.00017784851637980825,
+        "converged": true,
+        "peak": 2.795506934039689,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 5.5690029579191735
+    },
+    {
+      "index": 55,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 32,
+      "elastic": {
+        "compression": 0.006975319398797308,
+        "converged": true,
+        "peak": 7.801745094072743,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.934643390400093
+    },
+    {
+      "index": 56,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 33,
+      "elastic": {
+        "compression": 0.00012468006667415432,
+        "converged": true,
+        "peak": 1.4455767524521985,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.382496943272114
+    },
+    {
+      "index": 57,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 34,
+      "elastic": {
+        "compression": -0.0013945965486573675,
+        "converged": true,
+        "peak": 6.578955782511456,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 6.853515137971093
+    },
+    {
+      "index": 58,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 35,
+      "elastic": {
+        "compression": -0.0012182386538945877,
+        "converged": true,
+        "peak": 2.8257610295390134,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 2.3408486273449163
+    },
+    {
+      "index": 59,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 36,
+      "elastic": {
+        "compression": -0.001535609622602463,
+        "converged": true,
+        "peak": 2.0429725413620954,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 2.127684076147835
+    },
+    {
+      "index": 60,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 37,
+      "elastic": {
+        "compression": -0.00021700381890787934,
+        "converged": true,
+        "peak": 2.6051526380303693,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 2.2502822698918137
+    },
+    {
+      "index": 61,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 38,
+      "elastic": {
+        "compression": -0.00047750824983683327,
+        "converged": true,
+        "peak": 3.7505621569732015,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.863744408793729
+    },
+    {
+      "index": 62,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 39,
+      "elastic": {
+        "compression": -0.008091647402905855,
+        "converged": true,
+        "peak": 4.78894373605593,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 5.44966011037418
+    },
+    {
+      "index": 63,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 40,
+      "elastic": {
+        "compression": 0.00849100497794436,
+        "converged": true,
+        "peak": 3.0505564913853784,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.3095649815997934
+    },
+    {
+      "index": 64,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 41,
+      "elastic": {
+        "compression": -0.0031085355640594337,
+        "converged": true,
+        "peak": 3.5596461175870235,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.890936698365104
+    },
+    {
+      "index": 65,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 42,
+      "elastic": {
+        "compression": -0.004217142611024571,
+        "converged": true,
+        "peak": 1.8400171793164395,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.8382673049832314
+    },
+    {
+      "index": 66,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 43,
+      "elastic": {
+        "compression": -0.002695133683113249,
+        "converged": true,
+        "peak": 1.8062258313533024,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 2.6336592492689266
+    },
+    {
+      "index": 67,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 44,
+      "elastic": {
+        "compression": 0.0068000548235259695,
+        "converged": true,
+        "peak": 7.439014796090166,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.3728291629580056
+    },
+    {
+      "index": 68,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 45,
+      "elastic": {
+        "compression": 0.01895179853585821,
+        "converged": true,
+        "peak": 4.399484983677231,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.57790335160974
+    },
+    {
+      "index": 69,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 46,
+      "elastic": {
+        "compression": -0.0007260050853206135,
+        "converged": true,
+        "peak": 1.3071853346516713,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.890492836612507
+    },
+    {
+      "index": 70,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 47,
+      "elastic": {
+        "compression": -0.005704497913575413,
+        "converged": true,
+        "peak": 1.8612528667742398,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 1.4100291017816242
+    },
+    {
+      "index": 71,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 48,
+      "elastic": {
+        "compression": -0.0004958420137941566,
+        "converged": true,
+        "peak": 0.21617637740083906,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.7257666382073273
+    },
+    {
+      "index": 72,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 49,
+      "elastic": {
+        "compression": -0.002199296558918762,
+        "converged": true,
+        "peak": 1.4775822524143254,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.087680772989456
+    },
+    {
+      "index": 73,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 50,
+      "elastic": {
+        "compression": 0.0004957247784861396,
+        "converged": true,
+        "peak": 1.4168672763522248,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.46143792353402274
+    },
+    {
+      "index": 74,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 51,
+      "elastic": {
+        "compression": 0.00024881232635109995,
+        "converged": true,
+        "peak": 1.3365857341410634,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 2.144613295689765
+    },
+    {
+      "index": 75,
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "id": 52,
+      "elastic": {
+        "compression": -0.0017471488459617213,
+        "converged": true,
+        "peak": 0.3469295943845756,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 0.43165498597433566
+    },
+    {
+      "index": 76,
+      "panel": "large",
+      "name": "PHerc0211",
+      "id": 1,
+      "elastic": {
+        "compression": -0.00209408352930196,
+        "converged": true,
+        "peak": 9.837238852572565,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.3856685730551104
+    },
+    {
+      "index": 77,
+      "panel": "large",
+      "name": "PHerc0211",
+      "id": 2,
+      "elastic": {
+        "compression": 0.0031548953980495287,
+        "converged": false,
+        "peak": 8.896678224394577,
+        "warn": true,
+        "legacy_warn": false
+      },
+      "base_peak": 10.84851604896403
+    },
+    {
+      "index": 78,
+      "panel": "large",
+      "name": "PHerc0211",
+      "id": 3,
+      "elastic": {
+        "compression": -0.00046244733658185044,
+        "converged": true,
+        "peak": 3.4361408010694685,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.8430449606761616
+    },
+    {
+      "index": 79,
+      "panel": "large",
+      "name": "PHerc0211",
+      "id": 4,
+      "elastic": {
+        "compression": 0.0042187109948747525,
+        "converged": true,
+        "peak": 4.360093330497421,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 5.613568351055956
+    },
+    {
+      "index": 84,
+      "panel": "large",
+      "name": "PHerc0800",
+      "id": 9,
+      "elastic": {
+        "compression": 0.0022816514673584254,
+        "converged": true,
+        "peak": 3.9042754182699766,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 4.022595511915296
+    },
+    {
+      "index": 85,
+      "panel": "large",
+      "name": "PHerc0009B",
+      "id": 10,
+      "elastic": {
+        "compression": 0.010689236463291951,
+        "converged": true,
+        "peak": 12.092277543561947,
+        "warn": true,
+        "legacy_warn": true
+      },
+      "base_peak": 9.01618614632163
+    },
+    {
+      "index": 86,
+      "panel": "large",
+      "name": "PHerc0009B",
+      "id": 11,
+      "elastic": {
+        "compression": 0.003495472456215565,
+        "converged": true,
+        "peak": 4.581081506381699,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 5.880627594950385
+    },
+    {
+      "index": 87,
+      "panel": "large",
+      "name": "PHerc0009B",
+      "id": 12,
+      "elastic": {
+        "compression": 0.014798974409470755,
+        "converged": true,
+        "peak": 10.143324487091968,
+        "warn": true,
+        "legacy_warn": true
+      },
+      "base_peak": 10.772661531095588
+    },
+    {
+      "index": 88,
+      "panel": "large",
+      "name": "PHerc0009B",
+      "id": 13,
+      "elastic": {
+        "compression": -0.0010900184154045145,
+        "converged": true,
+        "peak": 7.187259202979043,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 3.504099224989836
+    },
+    {
+      "index": 92,
+      "panel": "large",
+      "name": "PHercParis4",
+      "id": 17,
+      "elastic": {
+        "compression": 0.002932341765303881,
+        "converged": true,
+        "peak": 5.420084164517982,
+        "warn": false,
+        "legacy_warn": false
+      },
+      "base_peak": 7.29749917867041
+    }
+  ]
+}

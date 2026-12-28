@@ -1,0 +1,962 @@
+{
+  "specs": {
+    "PHerc0211": {
+      "meshes": [
+        "PHerc0211/segments/20261028201525-crop1711-lines123-v9/mesh/20261028201525-on-20250821151803-9.362um.tifxyz"
+      ],
+      "volume": "PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr",
+      "micron": 9.362
+    },
+    "PHerc0841": {
+      "meshes": [
+        "PHerc0841/segments/20260220213127-w00/mesh/20260220213127-on-20250821151531-9.366um.tifxyz"
+      ],
+      "volume": "PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr",
+      "micron": 9.366
+    },
+    "PHerc0800": {
+      "meshes": [
+        "PHerc0800/segments/20251028213516-auto_grown_20251028213516907/mesh/20251028213516-on-20250521135224-8.64um.tifxyz",
+        "PHerc0800/segments/20251028220042-auto_grown_20251028220042762/mesh/20251028220042-on-20250521135224-8.64um.tifxyz",
+        "PHerc0800/segments/20251028220955-auto_grown_20251028220955262/mesh/20251028220955-on-20250521135224-8.64um.tifxyz",
+        "PHerc0800/segments/20251028222030-auto_grown_20251028222030940/mesh/20251028222030-on-20250521135224-8.64um.tifxyz",
+        "PHerc0800/segments/20251028225813-auto_grown_20251028225813045/mesh/20251028225813-on-20250521135224-8.64um.tifxyz",
+        "PHerc0800/segments/20251029010146-auto_grown_20251029010146642/mesh/20251029010146-on-20250521135224-8.64um.tifxyz"
+      ],
+      "volume": "PHerc0800/volumes/20250521135224-8.640um-1.2m-116keV-masked.zarr",
+      "micron": 8.64
+    },
+    "PHerc0009B": {
+      "meshes": [
+        "PHerc0009B/segments/20250919125754-auto_grown_20250919055754487_inp_hr/mesh/20250919125754-on-20250521125136-8.64um.tifxyz"
+      ],
+      "volume": "PHerc0009B/volumes/20250521125136-8.640um-1.2m-116keV-masked.zarr",
+      "micron": 8.64
+    },
+    "PHercParis4": {
+      "meshes": [
+        "PHercParis4/segments/20231221180251/mesh/20231221180251-on-20260411134726-2.4um.tifxyz"
+      ],
+      "volume": "PHercParis4/volumes/20260411134726-2.400um-0.2m-78keV-masked.zarr",
+      "micron": 2.4
+    },
+    "500": {
+      "volume": "PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr",
+      "meshes": [
+        "PHerc0500P2/segments/20250825181859--1/mesh/20250825181859-on-20250820143440-9.362um-t2.tifxyz"
+      ],
+      "micron": 9.362
+    },
+    "139": {
+      "volume": "PHerc0139/volumes/20250728140407-9.362um-1.2m-113keV-masked.zarr",
+      "meshes": [
+        "PHerc0139/segments/20260317000000-w035_2026031718/mesh/20260317000000-on-20250728140407-9.362um-t2.tifxyz"
+      ],
+      "micron": 9.362
+    }
+  },
+  "rows": [
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 1,
+      "at": [
+        247,
+        40
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 2,
+      "at": [
+        108,
+        55
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 3,
+      "at": [
+        88,
+        90
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 4,
+      "at": [
+        236,
+        66
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 5,
+      "at": [
+        24,
+        93
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 6,
+      "at": [
+        300,
+        64
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 7,
+      "at": [
+        240,
+        152
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 8,
+      "at": [
+        243,
+        18
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 9,
+      "at": [
+        114,
+        90
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 10,
+      "at": [
+        259,
+        12
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 11,
+      "at": [
+        226,
+        101
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 12,
+      "at": [
+        289,
+        38
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 13,
+      "at": [
+        303,
+        35
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "500",
+      "mesh": 0,
+      "id": 14,
+      "at": [
+        141,
+        95
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "139",
+      "mesh": 0,
+      "id": 1,
+      "at": [
+        127,
+        108
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "139",
+      "mesh": 0,
+      "id": 2,
+      "at": [
+        127,
+        125
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "139",
+      "mesh": 0,
+      "id": 3,
+      "at": [
+        127,
+        141
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "139",
+      "mesh": 0,
+      "id": 4,
+      "at": [
+        143,
+        108
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "139",
+      "mesh": 0,
+      "id": 5,
+      "at": [
+        143,
+        125
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "139",
+      "mesh": 0,
+      "id": 6,
+      "at": [
+        143,
+        141
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "139",
+      "mesh": 0,
+      "id": 7,
+      "at": [
+        160,
+        108
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "139",
+      "mesh": 0,
+      "id": 8,
+      "at": [
+        160,
+        125
+      ]
+    },
+    {
+      "panel": "dev",
+      "name": "139",
+      "mesh": 0,
+      "id": 9,
+      "at": [
+        160,
+        141
+      ]
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 27,
+      "x": 112,
+      "radius": 3,
+      "id": 1
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 37,
+      "x": 169,
+      "radius": 3,
+      "id": 2
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 60,
+      "x": 192,
+      "radius": 3,
+      "id": 3
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 28,
+      "x": 228,
+      "radius": 3,
+      "id": 4
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 26,
+      "x": 250,
+      "radius": 3,
+      "id": 5
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 57,
+      "x": 52,
+      "radius": 3,
+      "id": 6
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 73,
+      "x": 36,
+      "radius": 3,
+      "id": 7
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 42,
+      "x": 230,
+      "radius": 2,
+      "id": 8
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 11,
+      "x": 168,
+      "radius": 1,
+      "id": 9
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 51,
+      "x": 174,
+      "radius": 1,
+      "id": 10
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 41,
+      "x": 91,
+      "radius": 1,
+      "id": 11
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 62,
+      "x": 22,
+      "radius": 1,
+      "id": 12
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 40,
+      "x": 114,
+      "radius": 1,
+      "id": 13
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 37,
+      "x": 75,
+      "radius": 1,
+      "id": 14
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 73,
+      "x": 23,
+      "radius": 1,
+      "id": 15
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 55,
+      "x": 64,
+      "radius": 2,
+      "id": 16
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 165,
+      "x": 34,
+      "radius": 1,
+      "id": 17
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 28,
+      "x": 69,
+      "radius": 1,
+      "id": 18
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 168,
+      "x": 51,
+      "radius": 1,
+      "id": 19
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 89,
+      "x": 112,
+      "radius": 1,
+      "id": 20
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 102,
+      "x": 195,
+      "radius": 1,
+      "id": 21
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 81,
+      "x": 161,
+      "radius": 1,
+      "id": 22
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 128,
+      "x": 210,
+      "radius": 1,
+      "id": 23
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 146,
+      "x": 205,
+      "radius": 1,
+      "id": 24
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0800",
+      "mesh": 4,
+      "y": 50,
+      "x": 91,
+      "radius": 2,
+      "id": 25
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0800",
+      "mesh": 4,
+      "y": 56,
+      "x": 41,
+      "radius": 1,
+      "id": 26
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0800",
+      "mesh": 0,
+      "y": 78,
+      "x": 49,
+      "radius": 1,
+      "id": 27
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0800",
+      "mesh": 2,
+      "y": 58,
+      "x": 13,
+      "radius": 1,
+      "id": 28
+    },
+    {
+      "panel": "spatial",
+      "name": "PHerc0009B",
+      "mesh": 0,
+      "y": 128,
+      "x": 52,
+      "radius": 1,
+      "id": 29
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 46,
+      "x": 1435,
+      "radius": 3,
+      "id": 30
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 381,
+      "x": 284,
+      "radius": 3,
+      "id": 31
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 732,
+      "x": 1206,
+      "radius": 3,
+      "id": 32
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 406,
+      "x": 636,
+      "radius": 3,
+      "id": 33
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 55,
+      "x": 1419,
+      "radius": 3,
+      "id": 34
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 932,
+      "x": 199,
+      "radius": 3,
+      "id": 35
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 414,
+      "x": 330,
+      "radius": 3,
+      "id": 36
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 505,
+      "x": 1208,
+      "radius": 3,
+      "id": 37
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 249,
+      "x": 1565,
+      "radius": 3,
+      "id": 38
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 389,
+      "x": 1680,
+      "radius": 3,
+      "id": 39
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 281,
+      "x": 1747,
+      "radius": 2,
+      "id": 40
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 400,
+      "x": 325,
+      "radius": 2,
+      "id": 41
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 390,
+      "x": 1889,
+      "radius": 2,
+      "id": 42
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 521,
+      "x": 405,
+      "radius": 2,
+      "id": 43
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 372,
+      "x": 1065,
+      "radius": 2,
+      "id": 44
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 757,
+      "x": 88,
+      "radius": 2,
+      "id": 45
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 41,
+      "x": 1414,
+      "radius": 2,
+      "id": 46
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 363,
+      "x": 1856,
+      "radius": 1,
+      "id": 47
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 1202,
+      "x": 1289,
+      "radius": 1,
+      "id": 48
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 1204,
+      "x": 496,
+      "radius": 1,
+      "id": 49
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 1102,
+      "x": 1055,
+      "radius": 1,
+      "id": 50
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 354,
+      "x": 1837,
+      "radius": 1,
+      "id": 51
+    },
+    {
+      "panel": "spatial",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 502,
+      "x": 399,
+      "radius": 1,
+      "id": 52
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 70,
+      "x": 147,
+      "radius": 6,
+      "target": 0.97,
+      "rank": 4043,
+      "count": 4518,
+      "id": 1
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 71,
+      "x": 75,
+      "radius": 6,
+      "target": 0.7,
+      "rank": 3143,
+      "count": 4518,
+      "id": 2
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 73,
+      "x": 212,
+      "radius": 5,
+      "target": 0.97,
+      "rank": 5390,
+      "count": 5681,
+      "id": 3
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0211",
+      "mesh": 0,
+      "y": 45,
+      "x": 149,
+      "radius": 5,
+      "target": 0.7,
+      "rank": 3989,
+      "count": 5681,
+      "id": 4
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 117,
+      "x": 25,
+      "radius": 6,
+      "target": 0.97,
+      "rank": 17885,
+      "count": 18439,
+      "id": 5
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 45,
+      "x": 165,
+      "radius": 6,
+      "target": 0.7,
+      "rank": 12906,
+      "count": 18439,
+      "id": 6
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 86,
+      "x": 40,
+      "radius": 5,
+      "target": 0.97,
+      "rank": 19650,
+      "count": 20260,
+      "id": 7
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0841",
+      "mesh": 0,
+      "y": 15,
+      "x": 154,
+      "radius": 5,
+      "target": 0.7,
+      "rank": 14182,
+      "count": 20260,
+      "id": 8
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0800",
+      "mesh": 3,
+      "y": 65,
+      "x": 112,
+      "radius": 5,
+      "target": 0.97,
+      "rank": 1168,
+      "count": 12047,
+      "id": 9
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0009B",
+      "mesh": 0,
+      "y": 156,
+      "x": 198,
+      "radius": 6,
+      "target": 0.97,
+      "rank": 64800,
+      "count": 66805,
+      "id": 10
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0009B",
+      "mesh": 0,
+      "y": 41,
+      "x": 71,
+      "radius": 6,
+      "target": 0.7,
+      "rank": 46763,
+      "count": 66805,
+      "id": 11
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0009B",
+      "mesh": 0,
+      "y": 124,
+      "x": 266,
+      "radius": 5,
+      "target": 0.97,
+      "rank": 67209,
+      "count": 69289,
+      "id": 12
+    },
+    {
+      "panel": "large",
+      "name": "PHerc0009B",
+      "mesh": 0,
+      "y": 220,
+      "x": 52,
+      "radius": 5,
+      "target": 0.7,
+      "rank": 48502,
+      "count": 69289,
+      "id": 13
+    },
+    {
+      "panel": "large",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 131,
+      "x": 763,
+      "radius": 6,
+      "target": 0.97,
+      "rank": 2868707,
+      "count": 2957431,
+      "id": 14
+    },
+    {
+      "panel": "large",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 68,
+      "x": 1520,
+      "radius": 6,
+      "target": 0.7,
+      "rank": 2070201,
+      "count": 2957431,
+      "id": 15
+    },
+    {
+      "panel": "large",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 687,
+      "x": 1690,
+      "radius": 5,
+      "target": 0.97,
+      "rank": 2879600,
+      "count": 2968661,
+      "id": 16
+    },
+    {
+      "panel": "large",
+      "name": "PHercParis4",
+      "mesh": 0,
+      "y": 541,
+      "x": 874,
+      "radius": 5,
+      "target": 0.7,
+      "rank": 2078062,
+      "count": 2968661,
+      "id": 17
+    }
+  ]
+}

@@ -1,0 +1,1311 @@
+{
+  "814": {
+    "locations": 34,
+    "measured": 32,
+    "accepted": 23,
+    "accepted_nodes": 1520,
+    "box_tiles_numeric": 1223,
+    "used_tiles_numeric": 399,
+    "used_tiles_all": 399,
+    "missing_tiles": 0,
+    "uuid": "mend-32f02505a831c22a0e85d5e6.tifxyz",
+    "sites": [
+      {
+        "id": 1,
+        "index": 1,
+        "nodes": 46,
+        "accepted": false,
+        "reason": [
+          "irregular grid",
+          "visible rim prediction error",
+          "variable curvature over unsupported span"
+        ]
+      },
+      {
+        "id": 2,
+        "index": 2,
+        "nodes": 16,
+        "accepted": false,
+        "reason": [
+          "irregular grid",
+          "visible rim prediction error",
+          "variable curvature over unsupported span"
+        ]
+      },
+      {
+        "id": 3,
+        "index": 3,
+        "nodes": 286,
+        "accepted": false,
+        "reason": "CT extent outside input limits"
+      },
+      {
+        "id": 4,
+        "index": 4,
+        "nodes": 233,
+        "accepted": false,
+        "reason": [
+          "visible rim prediction error"
+        ]
+      },
+      {
+        "id": 5,
+        "index": 5,
+        "nodes": 221,
+        "accepted": false,
+        "reason": [
+          "irregular grid",
+          "visible rim prediction error",
+          "variable curvature over unsupported span"
+        ]
+      },
+      {
+        "id": 6,
+        "index": 6,
+        "nodes": 37,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 7,
+        "index": 7,
+        "nodes": 35,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 8,
+        "index": 8,
+        "nodes": 64,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 9,
+        "index": 9,
+        "nodes": 43,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 10,
+        "index": 10,
+        "nodes": 30,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 11,
+        "index": 11,
+        "nodes": 102,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 12,
+        "index": 12,
+        "nodes": 87,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 13,
+        "index": 13,
+        "nodes": 134,
+        "accepted": false,
+        "reason": [
+          "visible rim prediction error"
+        ]
+      },
+      {
+        "id": 14,
+        "index": 14,
+        "nodes": 48,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 15,
+        "index": 15,
+        "nodes": 107,
+        "accepted": false,
+        "reason": [
+          "visible rim prediction error"
+        ]
+      },
+      {
+        "id": 16,
+        "index": 16,
+        "nodes": 269,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 17,
+        "index": 17,
+        "nodes": 28,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 18,
+        "index": 18,
+        "nodes": 55,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 19,
+        "index": 19,
+        "nodes": 33,
+        "accepted": false,
+        "reason": [
+          "low CT support",
+          "irregular grid",
+          "visible rim prediction error",
+          "variable curvature over unsupported span"
+        ]
+      },
+      {
+        "id": 20,
+        "index": 20,
+        "nodes": 44,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 21,
+        "index": 21,
+        "nodes": 7,
+        "accepted": false,
+        "reason": [
+          "low CT support",
+          "irregular grid",
+          "visible rim prediction error",
+          "variable curvature over unsupported span"
+        ]
+      },
+      {
+        "id": 22,
+        "index": 22,
+        "nodes": 10,
+        "accepted": false,
+        "reason": "Insufficient CT around curved seed"
+      },
+      {
+        "id": 23,
+        "index": 23,
+        "nodes": 24,
+        "accepted": false,
+        "reason": [
+          "low CT support",
+          "irregular grid",
+          "visible rim prediction error",
+          "variable curvature over unsupported span"
+        ]
+      },
+      {
+        "id": 24,
+        "index": 24,
+        "nodes": 88,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 25,
+        "index": 25,
+        "nodes": 41,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 26,
+        "index": 26,
+        "nodes": 82,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 27,
+        "index": 27,
+        "nodes": 93,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 28,
+        "index": 28,
+        "nodes": 71,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 29,
+        "index": 29,
+        "nodes": 39,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 30,
+        "index": 30,
+        "nodes": 41,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 31,
+        "index": 31,
+        "nodes": 99,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 32,
+        "index": 32,
+        "nodes": 38,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 33,
+        "index": 33,
+        "nodes": 43,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 34,
+        "index": 34,
+        "nodes": 43,
+        "accepted": true,
+        "reason": []
+      }
+    ]
+  },
+  "1447": {
+    "locations": 8,
+    "measured": 8,
+    "accepted": 8,
+    "accepted_nodes": 297,
+    "box_tiles_numeric": 244,
+    "used_tiles_numeric": 64,
+    "used_tiles_all": 64,
+    "missing_tiles": 0,
+    "uuid": "mend-d6ae056d0bf5d085adbcea05.tifxyz",
+    "sites": [
+      {
+        "id": 1,
+        "index": 1,
+        "nodes": 10,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 2,
+        "index": 2,
+        "nodes": 25,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 3,
+        "index": 3,
+        "nodes": 73,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 4,
+        "index": 4,
+        "nodes": 23,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 5,
+        "index": 5,
+        "nodes": 137,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 6,
+        "index": 6,
+        "nodes": 4,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 7,
+        "index": 7,
+        "nodes": 20,
+        "accepted": true,
+        "reason": []
+      },
+      {
+        "id": 8,
+        "index": 8,
+        "nodes": 5,
+        "accepted": true,
+        "reason": []
+      }
+    ]
+  },
+  "500": {
+    "locations": 14,
+    "measured": 12,
+    "accepted": 12,
+    "accepted_nodes": 757,
+    "box_tiles_numeric": 339,
+    "used_tiles_numeric": 105,
+    "used_tiles_all": 111,
+    "missing_tiles": 10,
+    "uuid": "mend-1a16bdf989f054478754fbf2.tifxyz",
+    "sites": [
+      {
+        "id": 1,
+        "index": 28,
+        "nodes": 169,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 169,
+          "sse": 2019.336983807385,
+          "rmse": 3.4566948880623127,
+          "peak": 10.11410657834632,
+          "outliers": 35,
+          "surface_sse": 1882.591228587657,
+          "surface_rmse": 3.3376028925811436,
+          "forward_peak": 9.968849707896279,
+          "backward_peak": 10.092608188364942
+        },
+        "gapfill_status": {
+          "id": 1,
+          "accepted": true,
+          "numeric": true
+        },
+        "vc": {
+          "n": 169,
+          "sse": 12362.914018206298,
+          "rmse": 8.552972429853616,
+          "peak": 19.800307045336318,
+          "outliers": 92,
+          "surface_sse": 9842.447533365497,
+          "surface_rmse": 7.631470010224479,
+          "forward_peak": 18.78466449767696,
+          "backward_peak": 18.92508750415599
+        },
+        "gapfill": {
+          "n": 169,
+          "sse": 4054.9948820248246,
+          "rmse": 4.898372439531309,
+          "peak": 17.3505499428192,
+          "outliers": 54,
+          "surface_sse": 3703.847882036582,
+          "surface_rmse": 4.681480498412997,
+          "forward_peak": 16.6356195195242,
+          "backward_peak": 16.739075421410757
+        }
+      },
+      {
+        "id": 2,
+        "index": 29,
+        "nodes": 137,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 137,
+          "sse": 353.9819780290127,
+          "rmse": 1.6074234223147092,
+          "peak": 4.94759662965108,
+          "outliers": 2,
+          "surface_sse": 345.8881044955701,
+          "surface_rmse": 1.5889401152179041,
+          "forward_peak": 4.822674411349253,
+          "backward_peak": 4.946714940186656
+        },
+        "gapfill_status": {
+          "id": 2,
+          "accepted": true,
+          "numeric": true
+        },
+        "vc": {
+          "n": 137,
+          "sse": 2244.42285117507,
+          "rmse": 4.047548461565733,
+          "peak": 10.027679370127291,
+          "outliers": 41,
+          "surface_sse": 2167.8973087196564,
+          "surface_rmse": 3.9779477053951835,
+          "forward_peak": 9.910558392025186,
+          "backward_peak": 9.906982574915899
+        },
+        "gapfill": {
+          "n": 137,
+          "sse": 550.727437093854,
+          "rmse": 2.0049708975332132,
+          "peak": 5.396872742215619,
+          "outliers": 6,
+          "surface_sse": 535.163739386553,
+          "surface_rmse": 1.9764373673494262,
+          "forward_peak": 5.3271842091313415,
+          "backward_peak": 5.348245085668757
+        }
+      },
+      {
+        "id": 3,
+        "index": 30,
+        "nodes": 105,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 105,
+          "sse": 564.0164184719324,
+          "rmse": 2.317667995599872,
+          "peak": 8.240135263704557,
+          "outliers": 10,
+          "surface_sse": 550.0151652154364,
+          "surface_rmse": 2.288720094008536,
+          "forward_peak": 7.958915504432797,
+          "backward_peak": 8.235232666616003
+        },
+        "gapfill_status": {
+          "id": 3,
+          "accepted": true,
+          "numeric": true
+        },
+        "vc": {
+          "n": 105,
+          "sse": 450.6335881948471,
+          "rmse": 2.0716535567026026,
+          "peak": 5.703607146902601,
+          "outliers": 9,
+          "surface_sse": 438.63502363662735,
+          "surface_rmse": 2.0438875741064937,
+          "forward_peak": 5.6326326121422925,
+          "backward_peak": 5.669609783682139
+        },
+        "gapfill": {
+          "n": 105,
+          "sse": 772.6481999009848,
+          "rmse": 2.7126655313125654,
+          "peak": 7.961282099340015,
+          "outliers": 16,
+          "surface_sse": 747.8212219963766,
+          "surface_rmse": 2.668727576234781,
+          "forward_peak": 7.687536148358056,
+          "backward_peak": 7.938720436942355
+        }
+      },
+      {
+        "id": 4,
+        "index": 31,
+        "nodes": 73,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 73,
+          "sse": 360.10149800777435,
+          "rmse": 2.2210126593478052,
+          "peak": 6.353583200953151,
+          "outliers": 5,
+          "surface_sse": 264.11058730668844,
+          "surface_rmse": 1.902091809239647,
+          "forward_peak": 5.9308436605934824,
+          "backward_peak": 6.020721089172845
+        },
+        "gapfill_status": {
+          "id": 4,
+          "accepted": true,
+          "numeric": true
+        },
+        "vc": {
+          "n": 73,
+          "sse": 844.3151590824127,
+          "rmse": 3.400876516917473,
+          "peak": 7.371785147120553,
+          "outliers": 19,
+          "surface_sse": 813.1802089092798,
+          "surface_rmse": 3.337582196226106,
+          "forward_peak": 7.293227129416592,
+          "backward_peak": 7.3589656082263
+        },
+        "gapfill": {
+          "n": 73,
+          "sse": 640.9298999756575,
+          "rmse": 2.9630831313856447,
+          "peak": 7.278406793471362,
+          "outliers": 10,
+          "surface_sse": 382.7695614647963,
+          "surface_rmse": 2.2898512288362074,
+          "forward_peak": 7.096651071664062,
+          "backward_peak": 6.386025729246742
+        }
+      },
+      {
+        "id": 5,
+        "index": 32,
+        "nodes": 121,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 121,
+          "sse": 3528.5085206627846,
+          "rmse": 5.400113650979402,
+          "peak": 13.375576234151707,
+          "outliers": 44,
+          "surface_sse": 3397.844781048409,
+          "surface_rmse": 5.299185015343997,
+          "forward_peak": 12.807408684806596,
+          "backward_peak": 13.297540972910893
+        },
+        "gapfill_status": {
+          "id": 5,
+          "accepted": false,
+          "numeric": true,
+          "reason": "Weak or inconsistent sheet orientation"
+        },
+        "vc": {
+          "n": 121,
+          "sse": 765.7077751755714,
+          "rmse": 2.5155841133230012,
+          "peak": 6.250780250006663,
+          "outliers": 16,
+          "surface_sse": 724.6677756626482,
+          "surface_rmse": 2.447241279790264,
+          "forward_peak": 6.2451503721999835,
+          "backward_peak": 6.184195319927752
+        },
+        "gapfill": {
+          "n": 121,
+          "sse": 2363.1939692646265,
+          "rmse": 4.419335772670875,
+          "peak": 12.344706017859073,
+          "outliers": 34,
+          "surface_sse": 2218.366414375724,
+          "surface_rmse": 4.281776118665931,
+          "forward_peak": 11.857829526623107,
+          "backward_peak": 12.265380794449522
+        }
+      },
+      {
+        "id": 6,
+        "index": 33,
+        "nodes": 89,
+        "accepted": false,
+        "reason": "missing sampled CT",
+        "gapfill_status": {
+          "id": 6,
+          "accepted": false,
+          "numeric": false,
+          "missing": "50/14/10"
+        },
+        "vc": {
+          "n": 89,
+          "sse": 586.6624291241169,
+          "rmse": 2.567433092952537,
+          "peak": 5.880891110002985,
+          "outliers": 13,
+          "surface_sse": 567.3539941185506,
+          "surface_rmse": 2.524829495007558,
+          "forward_peak": 5.841535800793073,
+          "backward_peak": 5.797876257597812
+        }
+      },
+      {
+        "id": 7,
+        "index": 34,
+        "nodes": 49,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 49,
+          "sse": 56.125774800777435,
+          "rmse": 1.0702448203687183,
+          "peak": 2.3824505765618045,
+          "outliers": 0,
+          "surface_sse": 55.297072858063615,
+          "surface_rmse": 1.062314308941045,
+          "forward_peak": 2.3685453323772085,
+          "backward_peak": 2.3815688302152846
+        },
+        "gapfill_status": {
+          "id": 7,
+          "accepted": true,
+          "numeric": true
+        },
+        "vc": {
+          "n": 49,
+          "sse": 83.17714309692383,
+          "rmse": 1.3028786268351138,
+          "peak": 3.7179002672570713,
+          "outliers": 0,
+          "surface_sse": 81.94976000020246,
+          "surface_rmse": 1.2932300961688081,
+          "forward_peak": 3.69657296901604,
+          "backward_peak": 3.710073640447218
+        },
+        "gapfill": {
+          "n": 49,
+          "sse": 213.67081373929977,
+          "rmse": 2.08821187905405,
+          "peak": 4.572063325873931,
+          "outliers": 3,
+          "surface_sse": 208.26160074639967,
+          "surface_rmse": 2.0616102323005974,
+          "forward_peak": 4.5584157756331525,
+          "backward_peak": 4.560146428483631
+        }
+      },
+      {
+        "id": 8,
+        "index": 35,
+        "nodes": 21,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 21,
+          "sse": 38.556729447096586,
+          "rmse": 1.3550035924587167,
+          "peak": 3.113810074332748,
+          "outliers": 0,
+          "surface_sse": 36.805251602817336,
+          "surface_rmse": 1.3238697174214642,
+          "forward_peak": 2.9505918336329233,
+          "backward_peak": 3.109482767778367
+        },
+        "gapfill_status": {
+          "id": 8,
+          "accepted": true,
+          "numeric": true
+        },
+        "vc": {
+          "n": 21,
+          "sse": 62.9866046756506,
+          "rmse": 1.7318666598245758,
+          "peak": 3.782482366089016,
+          "outliers": 0,
+          "surface_sse": 60.42129687710774,
+          "surface_rmse": 1.6962324761646344,
+          "forward_peak": 3.7675847279815278,
+          "backward_peak": 3.7324419300220617
+        },
+        "gapfill": {
+          "n": 21,
+          "sse": 87.56577734276652,
+          "rmse": 2.0420085506882972,
+          "peak": 4.445952456975285,
+          "outliers": 1,
+          "surface_sse": 84.16101632015668,
+          "surface_rmse": 2.001915943244617,
+          "forward_peak": 4.233563514851491,
+          "backward_peak": 4.417126473096607
+        }
+      },
+      {
+        "id": 9,
+        "index": 36,
+        "nodes": 25,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 25,
+          "sse": 21.343130841851234,
+          "rmse": 0.9239725286360246,
+          "peak": 2.5026827425071625,
+          "outliers": 0,
+          "surface_sse": 20.822341984232867,
+          "surface_rmse": 0.9126300890115966,
+          "forward_peak": 2.4498374381345833,
+          "backward_peak": 2.5004876310378954
+        },
+        "gapfill_status": {
+          "id": 9,
+          "accepted": true,
+          "numeric": true
+        },
+        "vc": {
+          "n": 25,
+          "sse": 44.6996084600687,
+          "rmse": 1.337155315736638,
+          "peak": 3.6191851988351686,
+          "outliers": 0,
+          "surface_sse": 43.68139468078263,
+          "surface_rmse": 1.3218380336604425,
+          "forward_peak": 3.5434502465341207,
+          "backward_peak": 3.611692807701434
+        },
+        "gapfill": {
+          "n": 25,
+          "sse": 60.38549563288689,
+          "rmse": 1.5541620975031774,
+          "peak": 3.364013680734156,
+          "outliers": 0,
+          "surface_sse": 58.995620550574984,
+          "surface_rmse": 1.5361721329405111,
+          "forward_peak": 3.308519148274057,
+          "backward_peak": 3.3235851236776184
+        }
+      },
+      {
+        "id": 10,
+        "index": 37,
+        "nodes": 23,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 23,
+          "sse": 59.450809239409864,
+          "rmse": 1.6077368544067838,
+          "peak": 3.905992810842513,
+          "outliers": 0,
+          "surface_sse": 57.44131401129502,
+          "surface_rmse": 1.580331748486278,
+          "forward_peak": 3.8576861130104585,
+          "backward_peak": 3.866240117147825
+        },
+        "gapfill_status": {
+          "id": 10,
+          "accepted": true,
+          "numeric": true
+        },
+        "vc": {
+          "n": 23,
+          "sse": 158.13262869790196,
+          "rmse": 2.622085369036919,
+          "peak": 5.228893364708477,
+          "outliers": 2,
+          "surface_sse": 147.1136672171483,
+          "surface_rmse": 2.52908014913438,
+          "forward_peak": 5.1522526985815045,
+          "backward_peak": 5.010966532681041
+        },
+        "gapfill": {
+          "n": 23,
+          "sse": 115.77862790971994,
+          "rmse": 2.243625054990055,
+          "peak": 4.428657064141737,
+          "outliers": 2,
+          "surface_sse": 110.56186350736292,
+          "surface_rmse": 2.192495734043373,
+          "forward_peak": 4.379893675463215,
+          "backward_peak": 4.39245718756822
+        }
+      },
+      {
+        "id": 11,
+        "index": 38,
+        "nodes": 20,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 20,
+          "sse": 6.501387655735016,
+          "rmse": 0.5701485620316434,
+          "peak": 1.3120574716044522,
+          "outliers": 0,
+          "surface_sse": 6.456275819757426,
+          "surface_rmse": 0.5681670449681777,
+          "forward_peak": 1.3107299539878716,
+          "backward_peak": 1.3072322791035118
+        },
+        "gapfill_status": {
+          "id": 11,
+          "accepted": true,
+          "numeric": true
+        },
+        "vc": {
+          "n": 20,
+          "sse": 9.089938819408417,
+          "rmse": 0.6741638828730154,
+          "peak": 1.161247542915578,
+          "outliers": 0,
+          "surface_sse": 8.972422892153602,
+          "surface_rmse": 0.6697918666329714,
+          "forward_peak": 1.1609494052722904,
+          "backward_peak": 1.1558449753811393
+        },
+        "gapfill": {
+          "n": 20,
+          "sse": 69.25852265954018,
+          "rmse": 1.8608939069643409,
+          "peak": 3.8282696210051603,
+          "outliers": 0,
+          "surface_sse": 68.05128251209436,
+          "surface_rmse": 1.8446040565944546,
+          "forward_peak": 3.8261305385103905,
+          "backward_peak": 3.733679562035312
+        }
+      },
+      {
+        "id": 12,
+        "index": 39,
+        "nodes": 10,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 10,
+          "sse": 2.2032583355903625,
+          "rmse": 0.46938878721059824,
+          "peak": 0.9675349664437771,
+          "outliers": 0,
+          "surface_sse": 2.0799221200181233,
+          "surface_rmse": 0.45606163180190057,
+          "forward_peak": 0.9525136822511237,
+          "backward_peak": 0.9675230923661837
+        },
+        "gapfill_status": {
+          "id": 12,
+          "accepted": false,
+          "numeric": false,
+          "reason": "Another gap is inside the four-vertex rim"
+        },
+        "vc": {
+          "n": 10,
+          "sse": 5.181362748146057,
+          "rmse": 0.7198168342117359,
+          "peak": 1.0731889886835202,
+          "outliers": 0,
+          "surface_sse": 5.021462968676531,
+          "surface_rmse": 0.7086228170667758,
+          "forward_peak": 1.0687880462917776,
+          "backward_peak": 1.0654369144785203
+        }
+      },
+      {
+        "id": 13,
+        "index": 40,
+        "nodes": 5,
+        "accepted": false,
+        "reason": "missing sampled CT",
+        "gapfill_status": {
+          "id": 13,
+          "accepted": false,
+          "numeric": false,
+          "missing": "50/13/6"
+        },
+        "vc": {
+          "n": 5,
+          "sse": 9.209397654980421,
+          "rmse": 1.3571586241099765,
+          "peak": 1.6550195774997767,
+          "outliers": 0,
+          "surface_sse": 8.95369230814564,
+          "surface_rmse": 1.3381847636365944,
+          "forward_peak": 1.6535834649560517,
+          "backward_peak": 1.602553248326104
+        }
+      },
+      {
+        "id": 14,
+        "index": 41,
+        "nodes": 4,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 4,
+          "sse": 1.118112713098526,
+          "rmse": 0.528704244615675,
+          "peak": 0.8152930687767058,
+          "outliers": 0,
+          "surface_sse": 1.101049451964983,
+          "surface_rmse": 0.5246545177459598,
+          "forward_peak": 0.8091002521426868,
+          "backward_peak": 0.8099724478054974
+        },
+        "gapfill_status": {
+          "id": 14,
+          "accepted": true,
+          "numeric": true
+        },
+        "vc": {
+          "n": 4,
+          "sse": 1.9208367764949799,
+          "rmse": 0.6929712794364171,
+          "peak": 1.2131758951794827,
+          "outliers": 0,
+          "surface_sse": 1.891521778756465,
+          "surface_rmse": 0.6876630313526504,
+          "forward_peak": 1.2058231223590592,
+          "backward_peak": 1.2063356367761098
+        },
+        "gapfill": {
+          "n": 4,
+          "sse": 1.231625884771347,
+          "rmse": 0.5548932070163022,
+          "peak": 0.8098927719614406,
+          "outliers": 0,
+          "surface_sse": 1.2061809385336706,
+          "surface_rmse": 0.5491313455207394,
+          "forward_peak": 0.8079240912516127,
+          "backward_peak": 0.7916497218251548
+        }
+      }
+    ],
+    "accepted_metrics": {
+      "sites": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        41
+      ],
+      "n": 757,
+      "mend": {
+        "rmse": 3.0433340113934517,
+        "surface_rmse": 2.9573036324955453,
+        "peak": 13.375576234151707,
+        "over10": [
+          28,
+          32
+        ]
+      },
+      "vc": {
+        "rmse": 4.743511387586159,
+        "surface_rmse": 4.351752919214554,
+        "peak": 19.800307045336318,
+        "over10": [
+          28,
+          29
+        ]
+      }
+    },
+    "all_native": {
+      "sites": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "n": 851,
+      "vc": {
+        "rmse": 4.551449368450647,
+        "surface_rmse": 4.186064265421217,
+        "peak": 19.800307045336318,
+        "over10": [
+          28,
+          29
+        ]
+      }
+    },
+    "gapfill_accepted": {
+      "sites": [
+        28,
+        29,
+        30,
+        31,
+        34,
+        35,
+        36,
+        37,
+        38,
+        41
+      ],
+      "n": 626,
+      "gapfill": {
+        "rmse": 3.238938236216623,
+        "surface_rmse": 3.0702218050238357,
+        "peak": 17.3505499428192,
+        "over10": [
+          28
+        ]
+      }
+    },
+    "common_numeric": {
+      "sites": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        37,
+        38,
+        41
+      ],
+      "n": 747,
+      "mend": {
+        "rmse": 3.063155258681965,
+        "surface_rmse": 2.976564683057561,
+        "peak": 13.375576234151707,
+        "over10": [
+          28,
+          32
+        ]
+      },
+      "vc": {
+        "rmse": 4.774429905952641,
+        "surface_rmse": 4.380016980177098,
+        "peak": 19.800307045336318,
+        "over10": [
+          28,
+          29
+        ]
+      },
+      "gapfill": {
+        "rmse": 3.4576003725972897,
+        "surface_rmse": 3.29682951503182,
+        "peak": 17.3505499428192,
+        "over10": [
+          28,
+          32
+        ]
+      }
+    },
+    "common_accepted": {
+      "sites": [
+        28,
+        29,
+        30,
+        31,
+        34,
+        35,
+        36,
+        37,
+        38,
+        41
+      ],
+      "n": 626,
+      "mend": {
+        "rmse": 2.3579560187341198,
+        "surface_rmse": 2.2681741651962515,
+        "peak": 10.11410657834632,
+        "over10": [
+          28
+        ]
+      },
+      "vc": {
+        "rmse": 5.096871868014125,
+        "surface_rmse": 4.662094809857236,
+        "peak": 19.800307045336318,
+        "over10": [
+          28,
+          29
+        ]
+      },
+      "gapfill": {
+        "rmse": 3.238938236216623,
+        "surface_rmse": 3.0702218050238357,
+        "peak": 17.3505499428192,
+        "over10": [
+          28
+        ]
+      }
+    }
+  },
+  "139": {
+    "locations": 9,
+    "measured": 9,
+    "accepted": 9,
+    "accepted_nodes": 633,
+    "box_tiles_numeric": 251,
+    "used_tiles_numeric": 102,
+    "used_tiles_all": 102,
+    "missing_tiles": 0,
+    "uuid": "mend-3b56a50e0dd1a41a047cbb46.tifxyz",
+    "sites": [
+      {
+        "id": 1,
+        "index": 0,
+        "nodes": 89,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 89,
+          "sse": 183.27653336524963,
+          "rmse": 1.435021564905691,
+          "peak": 4.177794418153161,
+          "outliers": 1,
+          "surface_sse": 178.62821073506672,
+          "surface_rmse": 1.4167069377909531,
+          "forward_peak": 4.064658087227521,
+          "backward_peak": 4.172611611592943
+        }
+      },
+      {
+        "id": 2,
+        "index": 1,
+        "nodes": 73,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 73,
+          "sse": 105.30350196361542,
+          "rmse": 1.2010469289453174,
+          "peak": 4.006778643182425,
+          "outliers": 1,
+          "surface_sse": 94.57185394780888,
+          "surface_rmse": 1.138202463799882,
+          "forward_peak": 3.6936398975066767,
+          "backward_peak": 4.002484337276869
+        }
+      },
+      {
+        "id": 3,
+        "index": 2,
+        "nodes": 49,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 49,
+          "sse": 95.46403414011002,
+          "rmse": 1.3957956851545725,
+          "peak": 3.9134289044050705,
+          "outliers": 0,
+          "surface_sse": 93.17921818009081,
+          "surface_rmse": 1.3789911883521495,
+          "forward_peak": 3.791893108589978,
+          "backward_peak": 3.906114394829157
+        }
+      },
+      {
+        "id": 4,
+        "index": 3,
+        "nodes": 73,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 73,
+          "sse": 181.80382126569748,
+          "rmse": 1.578120180787748,
+          "peak": 5.215206525092659,
+          "outliers": 1,
+          "surface_sse": 174.28767947407573,
+          "surface_rmse": 1.5451545096038075,
+          "forward_peak": 5.039291057978415,
+          "backward_peak": 5.209436801347193
+        }
+      },
+      {
+        "id": 5,
+        "index": 4,
+        "nodes": 49,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 49,
+          "sse": 83.59588742256165,
+          "rmse": 1.306154094595193,
+          "peak": 3.8202242616787823,
+          "outliers": 0,
+          "surface_sse": 82.08902839593124,
+          "surface_rmse": 1.2943285107709384,
+          "forward_peak": 3.779039623555545,
+          "backward_peak": 3.8202242616787823
+        }
+      },
+      {
+        "id": 6,
+        "index": 5,
+        "nodes": 89,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 89,
+          "sse": 241.2922379374504,
+          "rmse": 1.6465566315405702,
+          "peak": 4.271306373016531,
+          "outliers": 1,
+          "surface_sse": 237.13490182637108,
+          "surface_rmse": 1.6323103562658385,
+          "forward_peak": 4.171694553247828,
+          "backward_peak": 4.256862951406345
+        }
+      },
+      {
+        "id": 7,
+        "index": 6,
+        "nodes": 49,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 49,
+          "sse": 284.4844109416008,
+          "rmse": 2.409523667642762,
+          "peak": 5.425690443516303,
+          "outliers": 4,
+          "surface_sse": 276.42789115272626,
+          "surface_rmse": 2.3751601069673405,
+          "forward_peak": 5.050944938951342,
+          "backward_peak": 5.368971689358649
+        }
+      },
+      {
+        "id": 8,
+        "index": 7,
+        "nodes": 89,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 89,
+          "sse": 190.24221241474152,
+          "rmse": 1.4620372596073747,
+          "peak": 3.936114748741688,
+          "outliers": 0,
+          "surface_sse": 182.65191620352283,
+          "surface_rmse": 1.4325741591233234,
+          "forward_peak": 3.9206740484785323,
+          "backward_peak": 3.9158437463700984
+        }
+      },
+      {
+        "id": 9,
+        "index": 8,
+        "nodes": 73,
+        "accepted": true,
+        "reason": [],
+        "mend": {
+          "n": 73,
+          "sse": 217.7222683429718,
+          "rmse": 1.7269906851561336,
+          "peak": 4.702594442002252,
+          "outliers": 3,
+          "surface_sse": 213.0176099328134,
+          "surface_rmse": 1.7082299175270377,
+          "forward_peak": 4.669656860080254,
+          "backward_peak": 4.701139740720764
+        }
+      }
+    ],
+    "accepted_metrics": {
+      "sites": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "n": 633,
+      "mend": {
+        "rmse": 1.5814809524095197,
+        "surface_rmse": 1.5557000678737267,
+        "peak": 5.425690443516303,
+        "over10": []
+      }
+    }
+  }
+}
