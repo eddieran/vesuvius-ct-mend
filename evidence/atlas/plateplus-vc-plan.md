@@ -1,0 +1,3 @@
+# Late comparison on the same 300 masks
+
+After seeing the 300 results, retain all estimates and add a supplementary baseline. Run the same native InpaintSurface binary as in the original ATLAS comparison (default method, unchanged native units, two rings). Independent stream hash for this batch is 611ced859621801c16029cd569e7483891f084334d8bbebb3f6bee880455f0c3. Freeze predictions before reading the reference. Compare all numerical pairs. Do not refit or recompute other proposals. The primary score file and its experimental protocol remain unchanged. Local outputs go to outputs/qa/plateplus01/native.json and the verification ledger.

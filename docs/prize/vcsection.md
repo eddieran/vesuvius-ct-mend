@@ -4,7 +4,7 @@ Use `vcsection.py` as the default handoff command for small holes on registered,
 
 ## Reproduce a stop and a successful handoff
 
-Run from the **public repository root** with Python 3.11 and the kit's locked environment. Use unused output directories. The setup downloads only the public examples and the pinned Gapfill modules with their license. The handoff commands themselves are offline.
+Run from the **public repository root** with Python 3.11 and the kit's locked environment. Use unused output directories. The README example stores each trial under outputs/ so these instructions also work after that trial. If you already created inspect-25 manually, use a new directory or reuse the matching plan and skip the generator below. The setup downloads only the public examples and the pinned Gapfill modules with their license. The handoff commands themselves are offline.
 
 ```sh
 python3.11 -m venv mend-env

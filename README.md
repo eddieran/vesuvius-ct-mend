@@ -16,11 +16,12 @@ Run from a new clone on a POSIX machine with CPython 3.11 and curl. No GPU or Do
 python3.11 -m venv mend-env
 P=mend-env/bin/python
 "$P" -I -m pip install --only-binary :all: -r kit/repair.lock
-"$P" -I -B sections/prize_natural.py inspect-25 --online --demo
-"$P" -I -B sections/test_prize_natural.py --atlas inspect-25
+"$P" -I -B try_mend.py --online
 ```
 
-Open **inspect-25/index.html**. Compare the unfolded fibers, step through Z 3157–3159 with the arrow keys and hide the contours to inspect the underlying scan. The check should report 720 matching CT bytes, 144 complete sections and one independently recomputed peak. Use a new output directory for each run.
+Open the local link printed at the end. Use the arrow keys to compare Z 3157–3159 near X 4317, Y 2985. Hide the contours and inspect the scan. **Would you keep this repair, redraw it or ask for another view?** [Tell us what you saw](https://github.com/eddieran/vesuvius-ct-mend/issues/new?template=trial.md). No files are uploaded by the demo.
+
+Expect 720 matching CT bytes, 144 complete sections, one independently recomputed peak and a **withheld export**. The wrapper checks that the refusal cites both the row/column and XY tests, then returns success. It saves the decision and viewer in a fresh `outputs/trial-*/` folder each time. After the first successful run, omit `--online` to repeat offline. If you want to try a repair that passes, see the second example in the [handoff guide](docs/prize/vcsection.md).
 
 ## Prepare a repair
 
@@ -32,11 +33,17 @@ The older commands inside the archived kit omit some checks. Use the root-level 
 
 ## Evidence
 
+Two new studies test separate questions. The [corrected thin plate](evidence/atlas/plateplus.md) is an experiment at two-voxel spacing. The [ink comparison](evidence/ink/inkplus.md) uses the existing 20-voxel workflow. The exporter continues to use the original CT Mend proposal.
+
+![All 300 masked holes across five evaluation families](evidence/atlas/plateplus.svg)
+
 | Experiment | Observation | Limit |
 | --- | --- | --- |
 | [PHerc. 814 and 1447](sections/natural.md) | 42 natural candidates. 30 paired estimates across 6,005 planes. 18 holes and 876 new vertices passed the combined review and native readback. | No known reference inside the gaps. Gapfill scored higher on the seam texture measure. |
 | [PHerc. 332](kit/holdout.md) | On all 32 small artificial gaps including a severe failure, XYZ RMSE was 21.724 µm for CT Mend, 25.806 for Gapfill and 27.001 for VC3D. | The transferred chart may contain registration errors. |
 | [Directional check](evidence/risk/risk.md) | Among 167 historical base passes, the extra rule caught one more large discrepancy and held seven more below the threshold. | Retrospective. The elastic check already caught the 199.662 µm case. |
+| [Dense correction](evidence/atlas/plateplus.md) | On 300 new masks in five held-out families, the point-weighted XYZ RMSE fell from 2.514 to 2.252 µm relative to a thin plate. | Peaks above one voxel rose from 11 to 13. [Retrospective review cost](evidence/atlas/platewarn.md). |
+| [Regional ink comparison](evidence/ink/inkplus.md) | 264 new holes in eight regions, 21 with supervision. Run F0.5 was 0.75897 for CT Mend, 0.75433 for VC3D and 0.73833 for a plate. | Only two regions had labels. The ranking against VC3D reversed by region. No new reading is claimed. |
 | [Dense ATLAS traces](evidence/atlas/atlas.md) | 600 masked holes on ten scrolls plus a separate 300-hole follow-up on five other objects. On all 600, XYZ RMSE was 3.733 µm for CT Mend, 3.571 for a thin plate and 6.447 for [VC3D, run later](evidence/atlas/vc-native.md). | Two-voxel experimental spacing. These coordinates are excluded from the export workflow. |
 | [Downstream ink](evidence/ink/ink.md) | In the annotated cores of PHerc. 139 w035, pixel F0.5 was 0.8653 after repair and 0.1427 for median-filled missing rays. | Only four holes had supervision. Rankings against VC3D are sensitive to individual holes. No claim of new legible text. |
 
@@ -45,6 +52,10 @@ The following checks read numerical reports and require only the standard librar
 ```sh
 python3.11 -I -B -S kit/check_delivery.py
 python3.11 -I -B -S sections/prize_plot.py
+python3.11 -I -B -S evidence/atlas/prize_plateplus_check.py
+python3.11 -I -B -S evidence/atlas/prize_plateplus_plot.py
+python3.11 -I -B -S evidence/atlas/prize_platewarn_check.py
+python3.11 -I -B -S evidence/ink/prize_inkplus_score.py --check evidence/ink/inkplus.json
 python3.11 -I -B -S evidence/atlas/prize_report.py
 python3.11 -I -B -S evidence/atlas/prize_vc.py check
 python3.11 -I -B -S evidence/risk/prize_risk_check.py evidence/risk/risk.json

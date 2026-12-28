@@ -1,0 +1,3 @@
+# Additional four diagonal blocks · 2026-12-28
+
+Frozen during the first masked run before scoring the new supervision. Extend to all four remaining neighbours of the existing 1024² centre, in NW, NE, SE, SW order. Keep the same lattice, same two-ring algorithms, same worker, same model, same metrics and all 36 complete windows per block. A metadata and visible support count found 144 sites, 927 raw chunks, 689 additional. Download no more than 1.5 GiB of new raw CT. Keep diagonal estimates separate from the 120 axial cases. Also report an aggregate over all 264 new cases. Retain the original 120-pair local audit without expanding it. No score-dependent site selection. Use outputs/qa/inkplus02.
