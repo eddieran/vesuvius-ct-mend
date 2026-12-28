@@ -1,0 +1,1251 @@
+{
+  "notice": "Prior examples, natural defects without a reference. Distance marks disagreement. Both surfaces can be wrong. Neither a clearance to export nor evidence of ink.",
+  "totals": {
+    "located": 42,
+    "mend": {
+      "inspect": 6,
+      "no_alert": 25,
+      "refused_21": 9,
+      "unsupported": 2
+    },
+    "gapfill_pass": 22,
+    "all_numeric": {
+      "pairs": 30,
+      "nodes": 1491,
+      "area_mm2": [
+        84.87832,
+        85.67961
+      ],
+      "planes": 6005,
+      "common": 6005,
+      "complete": 5848,
+      "high": 496,
+      "flagged": 5,
+      "charts": 26,
+      "seam_D": [
+        0.142152,
+        0.178679
+      ],
+      "higher_mend_D": 4
+    },
+    "both_clear": {
+      "pairs": 19,
+      "nodes": 917,
+      "area_mm2": [
+        41.1863,
+        41.4458
+      ],
+      "planes": 3024,
+      "common": 3024,
+      "complete": 2889,
+      "high": 3,
+      "flagged": 1,
+      "charts": 17,
+      "seam_D": [
+        0.115455,
+        0.153708
+      ],
+      "higher_mend_D": 3
+    }
+  },
+  "rows": [
+    {
+      "key": "814-01",
+      "micron": 9.362,
+      "at": [
+        58,
+        198
+      ],
+      "nodes": 46,
+      "mend": "refused_21",
+      "elastic": null,
+      "gapfill": "missing CT"
+    },
+    {
+      "key": "814-02",
+      "micron": 9.362,
+      "at": [
+        59,
+        1322
+      ],
+      "nodes": 16,
+      "mend": "refused_21",
+      "elastic": null,
+      "gapfill": "pass",
+      "area_mm2": [
+        4.8457624,
+        4.7903538
+      ],
+      "vertex_peak": 77.91815,
+      "panel": null,
+      "planes": 278,
+      "common": 278,
+      "max_xy": 9.37222,
+      "high": 0,
+      "complete": 264
+    },
+    {
+      "key": "814-03",
+      "micron": 9.362,
+      "at": [
+        68,
+        1320
+      ],
+      "nodes": 286,
+      "mend": "unsupported",
+      "elastic": null,
+      "gapfill": "Hole too large, touches an edge, or lacks a complete rim"
+    },
+    {
+      "key": "814-04",
+      "micron": 9.362,
+      "at": [
+        69,
+        1240
+      ],
+      "nodes": 233,
+      "mend": "refused_21",
+      "elastic": null,
+      "gapfill": "Hole too large, touches an edge, or lacks a complete rim"
+    },
+    {
+      "key": "814-05",
+      "micron": 9.362,
+      "at": [
+        72,
+        274
+      ],
+      "nodes": 221,
+      "mend": "refused_21",
+      "elastic": null,
+      "gapfill": "Hole too large, touches an edge, or lacks a complete rim"
+    },
+    {
+      "key": "814-06",
+      "micron": 9.362,
+      "at": [
+        81,
+        1269
+      ],
+      "nodes": 37,
+      "mend": "inspect",
+      "elastic": 13.13592993470905,
+      "gapfill": "Correction exceeds nine voxels",
+      "area_mm2": [
+        1.6175488,
+        1.6475686
+      ],
+      "vertex_peak": 8.91385,
+      "panel": {
+        "pairs": 371,
+        "D": [
+          0.3579513,
+          0.3974991
+        ],
+        "window": [
+          21.965955,
+          195.214186
+        ],
+        "shape": [
+          200,
+          180
+        ]
+      },
+      "planes": 148,
+      "common": 148,
+      "max_xy": 8.82197,
+      "high": 0,
+      "complete": 148
+    },
+    {
+      "key": "814-07",
+      "micron": 9.362,
+      "at": [
+        82,
+        1195
+      ],
+      "nodes": 35,
+      "mend": "no_alert",
+      "elastic": 2.866477231205066,
+      "gapfill": "pass",
+      "area_mm2": [
+        1.6910677,
+        1.7092393
+      ],
+      "vertex_peak": 4.1373,
+      "panel": {
+        "pairs": 394,
+        "D": [
+          0.1779698,
+          0.2848816
+        ],
+        "window": [
+          34.631249,
+          192.238937
+        ],
+        "shape": [
+          200,
+          180
+        ]
+      },
+      "planes": 162,
+      "common": 162,
+      "max_xy": 4.1013,
+      "high": 0,
+      "complete": 128
+    },
+    {
+      "key": "814-08",
+      "micron": 9.362,
+      "at": [
+        92,
+        1223
+      ],
+      "nodes": 64,
+      "mend": "no_alert",
+      "elastic": 6.873103932844804,
+      "gapfill": "pass",
+      "area_mm2": [
+        2.8518179,
+        2.8761531
+      ],
+      "vertex_peak": 3.95063,
+      "panel": null,
+      "planes": 163,
+      "common": 163,
+      "max_xy": 3.99629,
+      "high": 0,
+      "complete": 147
+    },
+    {
+      "key": "814-09",
+      "micron": 9.362,
+      "at": [
+        94,
+        660
+      ],
+      "nodes": 43,
+      "mend": "no_alert",
+      "elastic": 2.254375030362652,
+      "gapfill": "pass",
+      "area_mm2": [
+        1.9361194,
+        1.9565852
+      ],
+      "vertex_peak": 4.09485,
+      "panel": {
+        "pairs": 386,
+        "D": [
+          0.1258418,
+          0.1298373
+        ],
+        "window": [
+          20.733155,
+          195.936238
+        ],
+        "shape": [
+          200,
+          200
+        ]
+      },
+      "planes": 159,
+      "common": 159,
+      "max_xy": 4.30679,
+      "high": 0,
+      "complete": 148
+    },
+    {
+      "key": "814-10",
+      "micron": 9.362,
+      "at": [
+        95,
+        1243
+      ],
+      "nodes": 30,
+      "mend": "no_alert",
+      "elastic": 8.817324808439176,
+      "gapfill": "pass",
+      "area_mm2": [
+        1.324,
+        1.3370902
+      ],
+      "vertex_peak": 3.83122,
+      "panel": {
+        "pairs": 378,
+        "D": [
+          0.0659946,
+          0.0886446
+        ],
+        "window": [
+          22.257681,
+          191.796432
+        ],
+        "shape": [
+          180,
+          160
+        ]
+      },
+      "planes": 146,
+      "common": 146,
+      "max_xy": 3.80782,
+      "high": 0,
+      "complete": 146
+    },
+    {
+      "key": "814-11",
+      "micron": 9.362,
+      "at": [
+        102,
+        806
+      ],
+      "nodes": 102,
+      "mend": "inspect",
+      "elastic": 13.573633274647136,
+      "gapfill": "Correction exceeds nine voxels",
+      "area_mm2": [
+        5.2267636,
+        5.1810489
+      ],
+      "vertex_peak": 14.29673,
+      "panel": {
+        "pairs": 770,
+        "D": [
+          0.1011725,
+          0.0946984
+        ],
+        "window": [
+          30.74668,
+          215.310242
+        ],
+        "shape": [
+          340,
+          340
+        ]
+      },
+      "planes": 265,
+      "common": 265,
+      "max_xy": 14.1876,
+      "high": 59,
+      "complete": 265
+    },
+    {
+      "key": "814-12",
+      "micron": 9.362,
+      "at": [
+        107,
+        765
+      ],
+      "nodes": 87,
+      "mend": "inspect",
+      "elastic": 29.250265527106063,
+      "gapfill": "Correction exceeds nine voxels",
+      "area_mm2": [
+        3.4413309,
+        3.4643799
+      ],
+      "vertex_peak": 3.2888,
+      "panel": {
+        "pairs": 667,
+        "D": [
+          0.4586112,
+          0.4754229
+        ],
+        "window": [
+          23.661201,
+          188.492348
+        ],
+        "shape": [
+          300,
+          260
+        ]
+      },
+      "planes": 284,
+      "common": 284,
+      "max_xy": 3.24976,
+      "high": 0,
+      "complete": 284
+    },
+    {
+      "key": "814-13",
+      "micron": 9.362,
+      "at": [
+        108,
+        888
+      ],
+      "nodes": 134,
+      "mend": "refused_21",
+      "elastic": null,
+      "gapfill": "Hole too large, touches an edge, or lacks a complete rim"
+    },
+    {
+      "key": "814-14",
+      "micron": 9.362,
+      "at": [
+        111,
+        159
+      ],
+      "nodes": 48,
+      "mend": "no_alert",
+      "elastic": 7.046544633451444,
+      "gapfill": "Correction exceeds nine voxels",
+      "area_mm2": [
+        2.2031361,
+        2.2432331
+      ],
+      "vertex_peak": 4.90269,
+      "panel": {
+        "pairs": 451,
+        "D": [
+          0.3838911,
+          0.4356667
+        ],
+        "window": [
+          20.404045,
+          192.541519
+        ],
+        "shape": [
+          220,
+          200
+        ]
+      },
+      "planes": 158,
+      "common": 158,
+      "max_xy": 7.05507,
+      "high": 0,
+      "complete": 150
+    },
+    {
+      "key": "814-15",
+      "micron": 9.362,
+      "at": [
+        113,
+        178
+      ],
+      "nodes": 107,
+      "mend": "refused_21",
+      "elastic": null,
+      "gapfill": "Another gap is inside the four-vertex rim"
+    },
+    {
+      "key": "814-16",
+      "micron": 9.362,
+      "at": [
+        122,
+        1148
+      ],
+      "nodes": 269,
+      "mend": "inspect",
+      "elastic": 36.161789767831486,
+      "gapfill": "Hole too large, touches an edge, or lacks a complete rim"
+    },
+    {
+      "key": "814-17",
+      "micron": 9.362,
+      "at": [
+        124,
+        761
+      ],
+      "nodes": 28,
+      "mend": "inspect",
+      "elastic": 11.597718244812064,
+      "gapfill": "pass",
+      "area_mm2": [
+        1.3040878,
+        1.307294
+      ],
+      "vertex_peak": 2.54744,
+      "panel": {
+        "pairs": 322,
+        "D": [
+          0.2932077,
+          0.3406693
+        ],
+        "window": [
+          28.595845,
+          184.499589
+        ],
+        "shape": [
+          200,
+          160
+        ]
+      },
+      "planes": 162,
+      "common": 162,
+      "max_xy": 2.55395,
+      "high": 0,
+      "complete": 162
+    },
+    {
+      "key": "814-18",
+      "micron": 9.362,
+      "at": [
+        126,
+        770
+      ],
+      "nodes": 55,
+      "mend": "no_alert",
+      "elastic": 8.223789168714623,
+      "gapfill": "Correction exceeds nine voxels",
+      "area_mm2": [
+        2.5840779,
+        2.6096019
+      ],
+      "vertex_peak": 4.84094,
+      "panel": {
+        "pairs": 602,
+        "D": [
+          0.1093803,
+          0.1687539
+        ],
+        "window": [
+          28.357151,
+          182.802872
+        ],
+        "shape": [
+          360,
+          220
+        ]
+      },
+      "planes": 275,
+      "common": 275,
+      "max_xy": 4.78674,
+      "high": 0,
+      "complete": 275
+    },
+    {
+      "key": "814-19",
+      "micron": 9.362,
+      "at": [
+        135,
+        619
+      ],
+      "nodes": 33,
+      "mend": "refused_21",
+      "elastic": null,
+      "gapfill": "Weak or inconsistent sheet orientation",
+      "area_mm2": [
+        6.1747299,
+        6.4280384
+      ],
+      "vertex_peak": 132.2919,
+      "panel": {
+        "pairs": 331,
+        "D": [
+          0.0443111,
+          0.0849494
+        ],
+        "window": [
+          22.687613,
+          186.724012
+        ],
+        "shape": [
+          180,
+          180
+        ]
+      },
+      "planes": 405,
+      "common": 405,
+      "max_xy": 16.1693,
+      "high": 141,
+      "complete": 405
+    },
+    {
+      "key": "814-20",
+      "micron": 9.362,
+      "at": [
+        136,
+        136
+      ],
+      "nodes": 44,
+      "mend": "no_alert",
+      "elastic": 3.2884586064587595,
+      "gapfill": "pass",
+      "area_mm2": [
+        2.1773732,
+        2.1969912
+      ],
+      "vertex_peak": 3.31589,
+      "panel": {
+        "pairs": 427,
+        "D": [
+          -0.0076254,
+          0.0888326
+        ],
+        "window": [
+          27.308422,
+          189.151215
+        ],
+        "shape": [
+          220,
+          220
+        ]
+      },
+      "planes": 155,
+      "common": 155,
+      "max_xy": 4.10779,
+      "high": 0,
+      "complete": 155
+    },
+    {
+      "key": "814-21",
+      "micron": 9.362,
+      "at": [
+        136,
+        582
+      ],
+      "nodes": 7,
+      "mend": "refused_21",
+      "elastic": null,
+      "gapfill": "Weak or inconsistent sheet orientation",
+      "area_mm2": [
+        4.2302998,
+        4.4235126
+      ],
+      "vertex_peak": 177.77396,
+      "panel": null,
+      "planes": 274,
+      "common": 274,
+      "max_xy": 20.52854,
+      "high": 106,
+      "complete": 274
+    },
+    {
+      "key": "814-22",
+      "micron": 9.362,
+      "at": [
+        137,
+        1052
+      ],
+      "nodes": 10,
+      "mend": "unsupported",
+      "elastic": null,
+      "gapfill": "Another gap is inside the four-vertex rim"
+    },
+    {
+      "key": "814-23",
+      "micron": 9.362,
+      "at": [
+        142,
+        1018
+      ],
+      "nodes": 24,
+      "mend": "refused_21",
+      "elastic": null,
+      "gapfill": "Weak or inconsistent sheet orientation",
+      "area_mm2": [
+        7.4981313,
+        7.5408949
+      ],
+      "vertex_peak": 182.87605,
+      "panel": {
+        "pairs": 338,
+        "D": [
+          -0.18038,
+          -0.1625412
+        ],
+        "window": [
+          26.936828,
+          188.50009
+        ],
+        "shape": [
+          180,
+          140
+        ]
+      },
+      "planes": 390,
+      "common": 390,
+      "max_xy": 18.16284,
+      "high": 187,
+      "complete": 390
+    },
+    {
+      "key": "814-24",
+      "micron": 9.362,
+      "at": [
+        144,
+        443
+      ],
+      "nodes": 88,
+      "mend": "no_alert",
+      "elastic": 5.805294865404645,
+      "gapfill": "pass",
+      "area_mm2": [
+        3.8783485,
+        3.8992365
+      ],
+      "vertex_peak": 4.4138,
+      "panel": {
+        "pairs": 313,
+        "D": [
+          0.2276486,
+          0.2263689
+        ],
+        "window": [
+          47.941728,
+          180.948848
+        ],
+        "shape": [
+          300,
+          320
+        ]
+      },
+      "planes": 146,
+      "common": 146,
+      "max_xy": 5.79688,
+      "high": 0,
+      "complete": 146
+    },
+    {
+      "key": "814-25",
+      "micron": 9.362,
+      "at": [
+        147,
+        896
+      ],
+      "nodes": 41,
+      "mend": "no_alert",
+      "elastic": 9.826005841722735,
+      "gapfill": "pass",
+      "area_mm2": [
+        2.0435152,
+        2.0417026
+      ],
+      "vertex_peak": 5.55345,
+      "panel": {
+        "pairs": 419,
+        "D": [
+          -0.0039548,
+          -0.0144784
+        ],
+        "window": [
+          31.26414,
+          204.026401
+        ],
+        "shape": [
+          240,
+          180
+        ]
+      },
+      "planes": 144,
+      "common": 144,
+      "max_xy": 23.54102,
+      "high": 3,
+      "complete": 144
+    },
+    {
+      "key": "814-26",
+      "micron": 9.362,
+      "at": [
+        151,
+        945
+      ],
+      "nodes": 82,
+      "mend": "no_alert",
+      "elastic": 4.1740433092001625,
+      "gapfill": "pass",
+      "area_mm2": [
+        3.7603318,
+        3.7605008
+      ],
+      "vertex_peak": 3.18504,
+      "panel": {
+        "pairs": 287,
+        "D": [
+          0.0026919,
+          0.0587199
+        ],
+        "window": [
+          22.930873,
+          189.453537
+        ],
+        "shape": [
+          320,
+          300
+        ]
+      },
+      "planes": 154,
+      "common": 154,
+      "max_xy": 3.73028,
+      "high": 0,
+      "complete": 154
+    },
+    {
+      "key": "814-27",
+      "micron": 9.362,
+      "at": [
+        160,
+        188
+      ],
+      "nodes": 93,
+      "mend": "no_alert",
+      "elastic": 6.842979740975637,
+      "gapfill": "pass",
+      "area_mm2": [
+        3.8207347,
+        3.8466049
+      ],
+      "vertex_peak": 4.36958,
+      "panel": {
+        "pairs": 613,
+        "D": [
+          0.1433772,
+          0.1638292
+        ],
+        "window": [
+          25.899935,
+          173.41657
+        ],
+        "shape": [
+          320,
+          220
+        ]
+      },
+      "planes": 267,
+      "common": 267,
+      "max_xy": 4.34882,
+      "high": 0,
+      "complete": 267
+    },
+    {
+      "key": "814-28",
+      "micron": 9.362,
+      "at": [
+        161,
+        202
+      ],
+      "nodes": 71,
+      "mend": "no_alert",
+      "elastic": 6.408102904438509,
+      "gapfill": "pass",
+      "area_mm2": [
+        3.0079763,
+        3.0469023
+      ],
+      "vertex_peak": 6.76364,
+      "panel": {
+        "pairs": 478,
+        "D": [
+          0.2241127,
+          0.2553616
+        ],
+        "window": [
+          27.665767,
+          175.997044
+        ],
+        "shape": [
+          300,
+          220
+        ]
+      },
+      "planes": 262,
+      "common": 262,
+      "max_xy": 6.93147,
+      "high": 0,
+      "complete": 188
+    },
+    {
+      "key": "814-29",
+      "micron": 9.362,
+      "at": [
+        162,
+        214
+      ],
+      "nodes": 39,
+      "mend": "no_alert",
+      "elastic": 1.2391762732035823,
+      "gapfill": "pass",
+      "area_mm2": [
+        1.8079614,
+        1.8260091
+      ],
+      "vertex_peak": 3.6998,
+      "panel": {
+        "pairs": 388,
+        "D": [
+          0.0001363,
+          0.1395739
+        ],
+        "window": [
+          26.869613,
+          174.855284
+        ],
+        "shape": [
+          180,
+          220
+        ]
+      },
+      "planes": 155,
+      "common": 155,
+      "max_xy": 3.69385,
+      "high": 0,
+      "complete": 155
+    },
+    {
+      "key": "814-30",
+      "micron": 9.362,
+      "at": [
+        163,
+        1074
+      ],
+      "nodes": 41,
+      "mend": "no_alert",
+      "elastic": 1.2850208009941158,
+      "gapfill": "pass",
+      "area_mm2": [
+        1.8780323,
+        1.8891918
+      ],
+      "vertex_peak": 3.18853,
+      "panel": {
+        "pairs": 371,
+        "D": [
+          0.3952062,
+          0.4134823
+        ],
+        "window": [
+          36.022817,
+          180.294512
+        ],
+        "shape": [
+          200,
+          200
+        ]
+      },
+      "planes": 157,
+      "common": 157,
+      "max_xy": 3.23247,
+      "high": 0,
+      "complete": 157
+    },
+    {
+      "key": "814-31",
+      "micron": 9.362,
+      "at": [
+        166,
+        649
+      ],
+      "nodes": 99,
+      "mend": "no_alert",
+      "elastic": 8.30688050384016,
+      "gapfill": "Hole too large, touches an edge, or lacks a complete rim"
+    },
+    {
+      "key": "814-32",
+      "micron": 9.362,
+      "at": [
+        176,
+        1067
+      ],
+      "nodes": 38,
+      "mend": "no_alert",
+      "elastic": 5.5445399254555525,
+      "gapfill": "pass",
+      "area_mm2": [
+        1.7091043,
+        1.7192367
+      ],
+      "vertex_peak": 3.28811,
+      "panel": null,
+      "planes": 148,
+      "common": 148,
+      "max_xy": 3.29468,
+      "high": 0,
+      "complete": 148
+    },
+    {
+      "key": "814-33",
+      "micron": 9.362,
+      "at": [
+        178,
+        684
+      ],
+      "nodes": 43,
+      "mend": "no_alert",
+      "elastic": 2.3641141734262314,
+      "gapfill": "pass",
+      "area_mm2": [
+        2.0880142,
+        2.1120755
+      ],
+      "vertex_peak": 6.16642,
+      "panel": {
+        "pairs": 372,
+        "D": [
+          0.1822446,
+          0.1354164
+        ],
+        "window": [
+          23.715253,
+          176.978287
+        ],
+        "shape": [
+          240,
+          200
+        ]
+      },
+      "planes": 157,
+      "common": 157,
+      "max_xy": 7.32088,
+      "high": 0,
+      "complete": 157
+    },
+    {
+      "key": "814-34",
+      "micron": 9.362,
+      "at": [
+        183,
+        107
+      ],
+      "nodes": 43,
+      "mend": "no_alert",
+      "elastic": 2.7922797063750404,
+      "gapfill": "pass",
+      "area_mm2": [
+        1.9491654,
+        1.9590437
+      ],
+      "vertex_peak": 3.39155,
+      "panel": {
+        "pairs": 443,
+        "D": [
+          0.0272773,
+          0.1019839
+        ],
+        "window": [
+          20.643366,
+          178.716256
+        ],
+        "shape": [
+          220,
+          180
+        ]
+      },
+      "planes": 145,
+      "common": 145,
+      "max_xy": 4.47152,
+      "high": 0,
+      "complete": 145
+    },
+    {
+      "key": "1447-01",
+      "micron": 8.64,
+      "at": [
+        31,
+        174
+      ],
+      "nodes": 10,
+      "mend": "no_alert",
+      "elastic": 5.417796667479151,
+      "gapfill": "Another gap is inside the four-vertex rim"
+    },
+    {
+      "key": "1447-02",
+      "micron": 8.64,
+      "at": [
+        47,
+        147
+      ],
+      "nodes": 25,
+      "mend": "no_alert",
+      "elastic": 1.140753952989863,
+      "gapfill": "pass",
+      "area_mm2": [
+        1.1799885,
+        1.1843717
+      ],
+      "vertex_peak": 3.06104,
+      "panel": {
+        "pairs": 153,
+        "D": [
+          0.0914835,
+          0.1128157
+        ],
+        "window": [
+          43.155659,
+          154.944753
+        ],
+        "shape": [
+          200,
+          180
+        ]
+      },
+      "planes": 122,
+      "common": 122,
+      "max_xy": 3.04282,
+      "high": 0,
+      "complete": 122
+    },
+    {
+      "key": "1447-03",
+      "micron": 8.64,
+      "at": [
+        48,
+        162
+      ],
+      "nodes": 73,
+      "mend": "no_alert",
+      "elastic": 1.9282856878556318,
+      "gapfill": "pass",
+      "area_mm2": [
+        2.8446222,
+        2.860867
+      ],
+      "vertex_peak": 3.46301,
+      "panel": {
+        "pairs": 358,
+        "D": [
+          0.1580711,
+          0.2090099
+        ],
+        "window": [
+          56.673759,
+          158.253924
+        ],
+        "shape": [
+          240,
+          300
+        ]
+      },
+      "planes": 205,
+      "common": 205,
+      "max_xy": 3.40914,
+      "high": 0,
+      "complete": 205
+    },
+    {
+      "key": "1447-04",
+      "micron": 8.64,
+      "at": [
+        58,
+        129
+      ],
+      "nodes": 23,
+      "mend": "no_alert",
+      "elastic": 5.97144605746811,
+      "gapfill": "Another gap is inside the four-vertex rim"
+    },
+    {
+      "key": "1447-05",
+      "micron": 8.64,
+      "at": [
+        85,
+        115
+      ],
+      "nodes": 137,
+      "mend": "inspect",
+      "elastic": 31.99091303212379,
+      "gapfill": "pass",
+      "area_mm2": [
+        4.5661507,
+        4.597889
+      ],
+      "vertex_peak": 5.37822,
+      "panel": {
+        "pairs": 684,
+        "D": [
+          0.1650663,
+          0.1974878
+        ],
+        "window": [
+          60.820915,
+          156.0858
+        ],
+        "shape": [
+          300,
+          400
+        ]
+      },
+      "planes": 342,
+      "common": 342,
+      "max_xy": 5.29606,
+      "high": 0,
+      "complete": 342
+    },
+    {
+      "key": "1447-06",
+      "micron": 8.64,
+      "at": [
+        105,
+        121
+      ],
+      "nodes": 4,
+      "mend": "no_alert",
+      "elastic": 1.2352228204511977,
+      "gapfill": "pass",
+      "area_mm2": [
+        0.3217626,
+        0.3233436
+      ],
+      "vertex_peak": 2.41888,
+      "panel": {
+        "pairs": 74,
+        "D": [
+          0.2456172,
+          0.2963269
+        ],
+        "window": [
+          38.764399,
+          162.118851
+        ],
+        "shape": [
+          100,
+          120
+        ]
+      },
+      "planes": 82,
+      "common": 82,
+      "max_xy": 2.499,
+      "high": 0,
+      "complete": 82
+    },
+    {
+      "key": "1447-07",
+      "micron": 8.64,
+      "at": [
+        134,
+        181
+      ],
+      "nodes": 20,
+      "mend": "no_alert",
+      "elastic": 6.513924756069842,
+      "gapfill": "pass",
+      "area_mm2": [
+        0.9163613,
+        0.9006521
+      ],
+      "vertex_peak": 7.84356,
+      "panel": {
+        "pairs": 244,
+        "D": [
+          -0.0933593,
+          -0.0775623
+        ],
+        "window": [
+          40.472713,
+          166.124069
+        ],
+        "shape": [
+          160,
+          220
+        ]
+      },
+      "planes": 95,
+      "common": 95,
+      "max_xy": 8.74579,
+      "high": 0,
+      "complete": 95
+    },
+    {
+      "key": "1447-08",
+      "micron": 8.64,
+      "at": [
+        143,
+        150
+      ],
+      "nodes": 5,
+      "mend": "no_alert",
+      "elastic": 1.6962324799099493,
+      "gapfill": "Another gap is inside the four-vertex rim"
+    }
+  ]
+}

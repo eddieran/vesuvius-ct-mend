@@ -1,0 +1,5 @@
+# Irregular gaps · planned support extension
+
+28 December 2026. First hold list and review-only alternatives sealed as 75f4c24720deb854cf2e1107f48f5fd90641d5a2a44cf2a3815ce4b84bec343e. Many directional estimates were unavailable where two missing runs meet a lone valid anchor. This motivated an amendment before scoring the alternative. Prior outcomes and the first holds were already known. Retain the original protocol and all original holds as a comparator.
+
+For runs separated by exactly one visible knot, solve one clamped cubic spline through the outer endpoints and every intervening known knot. Keep the two exterior slopes unchanged. This uses both continuous derivatives at a shared interior knot and reproduces every original anchor. Ordinary one-span cases keep the original Hermite interpolation. Missing outer anchors still trigger a hold. No other rule or parameter changes. Repeat the same masked comparison and retain the complete elastic gate in both versions. Call this mode the linked screen.

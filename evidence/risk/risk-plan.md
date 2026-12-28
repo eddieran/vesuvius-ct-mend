@@ -1,0 +1,11 @@
+# CT Mend · a two-direction support check
+
+28 December 2026. Retrospective diagnostic. The aggregate results, PHerc. 332 gap 36 and PHerc. 500P2 gap 1 are already known. The new ATLAS cohort is excluded.
+
+For every original 2.1 pass, retain the complete elastic check (non-convergence or peak disagreement above 10 solver units). Estimate a second pair of surfaces from the masked chart alone. Across each interrupted row and column use cubic Hermite interpolation with both observed endpoints and exterior one-step tangents. At each missing node take the largest of three distances between the original proposal, the row estimate and the column estimate. If this exceeds 20 solver units, a single point cannot lie within 10 units of all three estimates. Hold the entire gap. Require consecutive outer anchors, finite coordinates and complete coverage. Never lift an existing hold. Do not use external truth, competitor coordinates, filenames or scores to choose parameters or infer geometry.
+
+As a separate diagnostic, consider a review-only alternative on every held gap where elastic fitting converged and directional anchors exist. Take a pointwise smoothed geometric median of the original, elastic, row and column estimates. Start at their mean, then use 50 inverse-distance iterations with 0.001-unit smoothing. Evaluate it on the fixed eligible set, retaining the original everywhere else. Never export the alternative.
+
+Freeze the holds and candidate coordinates first. Then compare each with the original reference at the same nodes across the recorded profile, Arc and PHerc. 332 studies (92, 48, 48 attempts). Use the previous large-error definition, strictly over 10 native voxels in the profile study or 10 L2 voxels for Arc and PHerc. 332. Keep the original pitch adaptation for inference. Report coverage, worst errors and counts exceeding these criteria for both screens, all new holds, the tradeoff on known good cases, and per-gap outcomes. Distinguish lower risk by declining cases from changes in the estimate. These masks cannot establish physical layer identity or transferable sensitivity.
+
+Local directory outputs/qa/prize-risk01. Run .venv/bin/python -B prize_risk_lab.py predict and .venv/bin/python -B prize_risk_lab.py score in order.
